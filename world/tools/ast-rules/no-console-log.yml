@@ -1,0 +1,14 @@
+id: no-console-log
+language: TypeScript
+severity: error
+message: 世界运行时里不要留 console.log（用 console.info/warn/error，日志级别可筛）。调试完请删掉。
+note: |
+  为什么禁的是 log 而不是全部 console：本仓大量使用 console.info/warn/error 做启动与降级提示，
+  它们有明确用途；而 console.log 基本是"调试完忘了删"，留下来会污染生产日志。
+rule:
+  pattern: console.log($$$ARGS)
+files:
+  - 'src/**/*.ts'
+  - 'src/**/*.tsx'
+ignores:
+  - 'src/**/*.test.ts'

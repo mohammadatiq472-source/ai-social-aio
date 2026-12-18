@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>胡桃奶霜公寓</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; background: #1b1713; color: #f6efe4; }
+    body { font-family: "Microsoft YaHei UI", "PingFang SC", sans-serif; }
+    .stage { position: relative; width: 100%; height: 100%; height: 100dvh; overflow: hidden; isolation: isolate; }
+    .stage canvas { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+    .stage canvas:active { cursor: grabbing; }
+    .top, .bottom { position: absolute; display: flex; gap: 8px; align-items: center; max-width: calc(100% - 30px); pointer-events: none; }
+    .top { top: max(16px, env(safe-area-inset-top)); left: max(16px, env(safe-area-inset-left)); }
+    .bottom { bottom: max(16px, env(safe-area-inset-bottom)); left: max(16px, env(safe-area-inset-left)); align-items: flex-start; flex-direction: column; }
+    .chip, button {
+      border: 1px solid #fff1db44; background: #252018df; color: inherit;
+      padding: 8px 11px; border-radius: 6px; font: inherit; font-size: 13px;
+    }
+    button { min-height: 42px; cursor: pointer; pointer-events: auto; }
+    button:focus-visible { outline: 2px solid #f4d6a0; outline-offset: 3px; }
+    .location { font-weight: 600; }
+    .hint { font-size: 12px; line-height: 1.4; }
+    .controls { display: flex; flex-wrap: wrap; gap: 5px; }
+    #household-prompt { background: #392b22ee; border-color: #f4d6a077; }
+    .household {
+      width: min(560px, calc(100% - 28px)); margin: auto auto max(34px, env(safe-area-inset-bottom));
+      padding: clamp(16px, 4vw, 26px); border: 1px solid #d6b58a88; border-radius: 12px;
+      color: #f6efe4; background: #251e18; box-shadow: 0 14px 50px #0008;
+      max-height: min(75dvh, 500px); overflow: auto;
+    }
+    .household::backdrop { background: #17110b40; }
+    .household h2 { margin: 0 0 10px; font-size: 18px; }
+    .household-controls { margin-bottom: 8px; }
+    .household-controls fieldset { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; padding: 7px; border: 1px solid #d6b58a44; border-radius: 6px; }
+    .household-controls legend { padding-inline: 4px; color: #f0d1ad; font-size: 13px; }
+    .household-controls button { background: #49372a; }
+    .household-controls button:disabled { opacity: .56; cursor: default; }
+    #household-status { margin: 0 0 10px; font-size: 13px; }
+    .interaction-index { max-height: min(79dvh, 665px); }
+    .interaction-index p { font-size: 13px; line-height: 1.45; margin: 0 0 12px; }
+    .interaction-index dl { margin: 0 0 12px; }
+    .interaction-index dl div { display: grid; grid-template-columns: minmax(70px, 6em) 1fr; gap: 10px; border-top: 1px solid #d6b58a44; padding: 8px 0; font-size: 13px; line-height: 1.45; }
+    .interaction-index dt { color: #f0d1ad; font-weight: 600; }
+    .interaction-index dt[aria-current] { text-decoration: underline; text-underline-offset: 3px; }
+    .interaction-index dd { margin: 0; }
+    #interaction-handoff { color: #f0d1ad; }
+    .reticle { position: absolute; left: 50%; top: 50%; width: 7px; height: 7px; border: 1px solid #fff9; border-radius: 50%; transform: translate(-50%, -50%); pointer-events: none; }
+    .mobile-move {
+      display: none; position: absolute; right: max(13px, env(safe-area-inset-right));
+      bottom: max(13px, env(safe-area-inset-bottom)); grid-template-columns: repeat(3, 43px); gap: 4px; touch-action: none;
+    }
+    .mobile-move button:first-child { grid-column: 2; }
+    .mobile-move button:nth-child(2) { grid-column: 1; }
+    .fallback { position: absolute; top: 27%; left: 50%; transform: translateX(-50%); max-width: 90%; text-align: center; padding: 20px; background: #252018; }
+    [hidden] { display: none !important; }
+    @media (pointer: coarse) {
+      .mobile-move { display: grid; }
+      .bottom { max-width: calc(100% - 151px); }
+    }
+  </style>
+</head>
+<body>
+  <main id="stage" class="stage" data-mode="walk" data-walk-only="true" aria-label="胡桃奶霜公寓漫游">
+    <div class="top">
+      <span id="location" class="chip location">电梯厅</span>
+      <button type="button" id="show-interactions" aria-haspopup="dialog">互动点</button>
+      <button type="button" id="reset">回电梯厅</button>
+    </div>
+    <div id="crosshair" class="reticle" aria-hidden="true"></div>
+    <div class="bottom">
+      <button type="button" id="household-prompt" hidden></button>
+      <span id="plate-carry-status" class="chip" role="status" hidden></span>
+      <div class="controls" id="display-controls" hidden>
+        <button type="button" id="move-display">移动显示屏</button>
+        <button type="button" id="cast-display">投放本地媒体</button>
+      </div>
+      <span id="media-feedback" class="chip" role="status" hidden></span>
+      <span id="dock-feedback" class="chip" role="status" hidden>已接入充电底座</span>
+      <span id="hint" class="chip hint">WASD 或方向键移动 · 拖动画面转头</span>
+    </div>
+    <input id="media-file" type="file" accept="image/*,video/*" hidden>
+    <div class="mobile-move" aria-label="漫游方向">
+      <button type="button" data-key="KeyW" aria-label="前进">↑</button>
+      <button type="button" data-key="KeyA" aria-label="向左">←</button>
+      <button type="button" data-key="KeyS" aria-label="后退">↓</button>
+      <button type="button" data-key="KeyD" aria-label="向右">→</button>
+    </div>
+    <p id="fallback" class="fallback" hidden>无法载入公寓。请在启用了硬件加速的 Chrome 或 Edge 里重新打开。</p>
+  </main>
+  <dialog class="household interaction-index" id="interaction-index" aria-labelledby="interaction-index-title">
+    <h2 id="interaction-index-title">公寓互动点</h2>
+    <p>走到物件附近，按 R 或点击操作提示。</p>
+    <dl id="interaction-rooms"></dl>
+    <p id="interaction-handoff"></p>
+    <form method="dialog"><button type="submit" id="interaction-index-close">返回漫游</button></form>
+  </dialog>
+  <dialog class="household" id="household-dialog" aria-labelledby="household-title">
+    <h2 id="household-title">操作附近物件</h2>
+    <div class="household-controls" id="household-controls"></div>
+    <p id="household-status" role="status"></p>
+    <form method="dialog"><button type="submit" id="household-close">返回漫游</button></form>
+  </dialog>
+  <script type="module" src="./preview.mjs"></script>
+</body>
+</html>

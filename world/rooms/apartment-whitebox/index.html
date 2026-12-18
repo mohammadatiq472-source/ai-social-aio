@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>高层公寓白模</title>
+  <style>
+    :root {
+      font-family: "Microsoft YaHei UI", "PingFang SC", sans-serif;
+      color: #1d3041;
+      background: #edf2f5;
+      --paper: #f8fafb;
+      --line: #cbd6df;
+      --accent: #215674;
+      --muted: #536b7b;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    button { font: inherit; cursor: pointer; }
+    button:focus-visible { outline: 2px solid #137eb4; outline-offset: 2px; }
+    .shell { max-width: 1600px; margin: auto; padding: 26px 30px 24px; }
+    header { display: flex; justify-content: space-between; align-items: end; gap: 18px; margin: 0 0 18px; }
+    h1 { font-size: clamp(24px, 3.5vw, 39px); line-height: 1.15; margin: 0 0 9px; letter-spacing: .055em; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 13px; }
+    .tabs { display: flex; padding: 3px; border: 1px solid var(--line); background: var(--paper); border-radius: 8px; white-space: nowrap; }
+    .tabs button, .reset {
+      min-height: 40px;
+      padding: 0 15px;
+      border: 0;
+      border-radius: 5px;
+      background: transparent;
+      color: var(--accent);
+    }
+    .tabs button[aria-pressed="true"] { color: white; background: var(--accent); }
+    main { display: grid; grid-template-columns: minmax(0, 1fr) 264px; gap: 14px; }
+    .stage {
+      position: relative; min-width: 0; height: clamp(510px, calc(100vh - 147px), 850px); overflow: hidden;
+      background-color: #dbe5ec;
+      background-image: linear-gradient(90deg, #7c96a722 1px, transparent 1px), linear-gradient(#7c96a722 1px, transparent 1px);
+      background-size: 26px 26px;
+      border: 1px solid #bccbd7; border-radius: 8px;
+    }
+    .stage canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    .stage[data-mode="walk"] canvas { cursor: grab; }
+    .stage[data-mode="walk"] canvas:active { cursor: grabbing; }
+    .labels { pointer-events: none; position: absolute; inset: 0; }
+    .map-label {
+      pointer-events: auto; position: absolute; transform: translate(-50%, -50%);
+      padding: 4px 7px; color: #1e4054; background: #f8fbf1eb; white-space: nowrap;
+      border: 1px solid #aec0cd; border-radius: 4px; font-size: 12px; line-height: 1.1;
+      box-shadow: 0 2px 4px #254a5a1c;
+    }
+    .map-label[aria-pressed="true"] { color: white; background: var(--accent); border-color: var(--accent); }
+    .stage-note {
+      position: absolute; bottom: 13px; left: 13px; border-radius: 5px; padding: 7px 10px;
+      color: #244556; background: #f9fcfeee; border: 1px solid #bdcdd8; font-size: 12px; pointer-events: none;
+    }
+    .reset {
+      position: absolute; top: 12px; left: 12px; border: 1px solid #adc0ce;
+      background: #f9fcfeee;
+    }
+    .crosshair { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #fafafa; text-shadow: 0 0 3px #203447; pointer-events: none; }
+    .fallback { position: absolute; inset: 30% 16% auto; text-align: center; padding: 20px; background: var(--paper); border: 1px solid var(--line); }
+    aside { display: flex; flex-direction: column; min-width: 0; padding: 17px 15px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
+    aside h2 { font-size: 17px; margin: 0 0 9px; }
+    .details { min-height: 103px; padding: 11px 12px 10px; border: 1px solid #c9d8e1; border-radius: 6px; background: #eaf2f7; }
+    .details-line { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+    .details-line strong { font-size: 16px; }
+    .details-line span { font-size: 12px; color: var(--accent); white-space: nowrap; }
+    .details p { margin: 9px 0 0; line-height: 1.55; font-size: 12px; color: var(--muted); }
+    .rooms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; margin-top: 12px; }
+    .rooms button { text-align: left; min-height: 40px; padding: 4px 6px; font-size: 12px; border: 1px solid var(--line); border-radius: 4px; color: #28495b; background: #fff; }
+    .rooms button[aria-pressed="true"] { border-color: #52809a; background: #e5f0f7; color: #153f59; }
+    .walk-location { margin: auto 0 0; padding: 10px 0 1px; color: var(--muted); font-size: 12px; }
+    .mobile-move { display: none; position: absolute; right: 10px; bottom: 11px; grid-template-columns: repeat(3, 42px); gap: 3px; touch-action: none; }
+    .mobile-move button { height: 42px; color: #153f59; background: #f7fdffeb; border: 1px solid #9bb2c0; border-radius: 5px; touch-action: none; }
+    .mobile-move button:first-child { grid-column: 2; }
+    .mobile-move button:nth-child(2) { grid-column: 1; }
+    [hidden] { display: none !important; }
+    @media (pointer: coarse) { .stage[data-mode="walk"] .mobile-move { display: grid; } }
+    @media (max-width: 760px) {
+      .shell { padding: 15px 11px; }
+      header { align-items: start; flex-wrap: wrap; gap: 10px; }
+      main { grid-template-columns: 1fr; gap: 9px; }
+      .stage { height: min(64vh, 620px); min-height: 385px; }
+      aside { padding: 12px; }
+      .rooms { grid-template-columns: repeat(auto-fit, minmax(78px, 1fr)); }
+      .map-label { font-size: 10px; padding: 3px 4px; }
+      .stage-note { max-width: 55%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div>
+        <h1>高层公寓白模</h1>
+        <p class="subtitle">三室两卫 · 健身房 · 双工位书房</p>
+      </div>
+      <div class="tabs" aria-label="视角">
+        <button type="button" id="overview" aria-pressed="true">户型俯看</button>
+        <button type="button" id="walk" aria-pressed="false">进屋漫游</button>
+      </div>
+    </header>
+    <main>
+      <section id="stage" class="stage" data-mode="overview" aria-label="3D 公寓预览">
+        <div id="labels" class="labels"></div>
+        <button type="button" id="reset" class="reset" hidden>回电梯厅</button>
+        <div id="crosshair" class="crosshair" aria-hidden="true" hidden>+</div>
+        <div id="hint" class="stage-note">点房间查看面积 · 拖动旋转 · 滚轮缩放</div>
+        <div class="mobile-move" aria-label="漫游方向">
+          <button data-key="KeyW" aria-label="前进">↑</button>
+          <button data-key="KeyA" aria-label="向左">←</button>
+          <button data-key="KeyS" aria-label="后退">↓</button>
+          <button data-key="KeyD" aria-label="向右">→</button>
+        </div>
+        <p id="fallback" class="fallback" hidden>浏览器无法启动 3D。请启用硬件加速后刷新。</p>
+      </section>
+      <aside aria-labelledby="rooms-heading">
+        <h2 id="rooms-heading">空间</h2>
+        <div class="details" aria-live="polite">
+          <div class="details-line"><strong id="room-name"></strong><span id="room-area"></span></div>
+          <p id="room-note"></p>
+        </div>
+        <div class="rooms" id="room-buttons"></div>
+        <p class="walk-location" id="location" hidden></p>
+      </aside>
+    </main>
+  </div>
+  <script type="module" src="./preview.mjs"></script>
+</body>
+</html>

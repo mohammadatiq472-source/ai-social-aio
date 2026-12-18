@@ -1,0 +1,22 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.mjs text eol=lf
+*.sql text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.svg text eol=lf
+*.mp3 binary
+*.png binary
+
+# ── git-lfs（2026-12-14）：大件世界资产进 LFS ────────────────────────────────
+# 为什么：城市资产（33 个 scene json，合计 278MB）与 build-city 的源裁剪（109MB）
+# 单个就 8–38MB，pre-commit 的 8MB 闸一直靠 `--no-verify` 绕过（澳门/潮州/阳江都干过）。
+# 进 LFS 后 HEAD 里的这些文件是指针（~130B），8MB 闸自然不再被触发。
+# 注意：**历史提交里的旧 blob 不动**（没有 rewrite / force push），所以 .git 体积不会立刻变小；
+# 全新 clone 需要 `git lfs install`（或 git 已自动调用），否则这些文件只有指针。
+world/assets/city/*.json filter=lfs diff=lfs merge=lfs -text
+world/tools/build-city/source/*.geojson filter=lfs diff=lfs merge=lfs -text
+world/tools/build-city/source/*.json filter=lfs diff=lfs merge=lfs -text

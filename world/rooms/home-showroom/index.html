@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>卧室装配样间</title>
+<style>
+  :root{color-scheme:dark;--ink:#fbf1e1;--muted:#ccbca6;--panel:#241d18f2;--line:#f4d8ad35;--gold:#efc690;--feature:#46382b;--ground:#29231e}
+  *{box-sizing:border-box}
+  html,body,main{margin:0;width:100%;height:100%;overflow:hidden}
+  body{font:14px/1.45 "Microsoft YaHei UI","PingFang SC",sans-serif;background:var(--ground);color:var(--ink)}
+  main{position:relative}
+  canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+  canvas:active{cursor:grabbing}
+  header,.controls,.movement{position:absolute}
+  header{left:18px;top:16px;border-left:2px solid var(--gold);padding:6px 12px;background:var(--panel);border-radius:0 6px 6px 0}
+  h1{font-family:SimSun,serif;font-size:23px;line-height:1.3;margin:0}
+  header p{margin:2px 0 0;color:var(--muted);font-size:12px}
+  .controls{bottom:18px;left:18px;max-width:min(660px,calc(100% - 36px));padding:12px 14px;border:1px solid var(--line);background:var(--panel);border-radius:9px}
+  .buttons{display:flex;flex-wrap:wrap;gap:6px}
+  button{min-height:42px;padding:5px 11px;border:1px solid var(--line);border-radius:6px;background:var(--ground);color:var(--ink);font:inherit;cursor:pointer;touch-action:manipulation}
+  button[aria-pressed=true]{border-color:var(--gold);background:var(--feature);color:var(--gold)}
+  button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  button:disabled{opacity:.5;cursor:default}
+  .details{font-size:12px;color:var(--muted);margin:8px 0 0}
+  #feedback:empty{display:none}
+  #feedback{color:var(--gold);margin:4px 0 0}
+  .movement{right:12px;bottom:12px;display:none;gap:4px;grid-template-columns:repeat(3,42px)}
+  .movement button{padding:0}
+  .movement button:first-child{grid-column:2}
+  .movement button:nth-child(2){grid-column:1}
+  @media(pointer:coarse){.movement{display:grid}.controls{bottom:106px}}
+  @media(max-width:520px){header{left:10px;top:10px}.controls{left:10px;max-width:calc(100% - 20px);padding:8px}.buttons{gap:4px}button{font-size:12px}}
+</style>
+</head>
+<body>
+<main id="stage">
+  <header><h1>卧室装配样间</h1><p>WASD 或方向键走动 · 拖动画面转头</p></header>
+  <section class="controls" aria-label="样间操作">
+    <div class="buttons">
+      <button id="single" type="button" aria-pressed="true">橡木单床</button>
+      <button id="double" type="button" aria-pressed="false">软包双人床</button>
+      <button id="bedding" type="button" aria-pressed="true">腰枕 · 毯子</button>
+      <button id="shift" type="button" aria-pressed="false">挪床</button>
+      <button id="lamp" type="button" aria-pressed="true">落地灯</button>
+      <button id="view" type="button" aria-pressed="false">俯视</button>
+      <button id="reset" type="button">回门口</button>
+    </div>
+    <p class="details" id="measurements">正在载入家具…</p>
+    <p class="details" id="feedback" role="status"></p>
+  </section>
+  <div class="movement" aria-label="触屏走动">
+    <button type="button" data-key="KeyW" aria-label="前进">↑</button>
+    <button type="button" data-key="KeyA" aria-label="向左">←</button>
+    <button type="button" data-key="KeyS" aria-label="后退">↓</button>
+    <button type="button" data-key="KeyD" aria-label="向右">→</button>
+  </div>
+</main>
+<!-- LOCAL_ASSETS -->
+<!-- SHOWROOM_SCRIPT -->
+</body>
+</html>

@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "note": "用户 2026-11-23 给的 21 栋实景参考建筑的绑定表。它解决两类问题：(1) OSM 里这栋楼只有「1号楼/南塔」这类名字，或只有 official_name 才有全名；(2) 场景裁片里根本没有它的轮廓（裁片时点早于 OSM 编辑，或它在 bbox 外）。status: bound=能绑、out-of-scene=实测坐标在场景 bbox 外、unresolved=OSM 与本地都没有可信坐标。锚点绑定只改名字，绝不改几何。",
+  "referenceDir": "local:workbuddy/shenzhen-refs\\深圳南山福田高楼参考图",
+  "referenceManifest": "local:workbuddy/shenzhen-refs\\深圳南山福田高楼参考图\\清单.md",
+  "buildings": [
+    {
+      "id": "pafc", "scene": "futian", "name": "平安金融中心", "nameEn": "Ping An Finance Center",
+      "status": "bound", "osmIds": ["way/535860513"],
+      "reference": {"prefix": "福田_平安金融中心", "count": 4},
+      "evidence": "OSM way/535860513（name=平安金融中心，height=599.1 由 build_city.py 地标配置用 CTBUH 覆盖）；场景 JSON 里它是 id=way/535860513 的地标体块，rings 直接来自 OSM。",
+      "note": "场景里以 landmarks[0] 收分塔呈现；ident 的 identity 匹配把 OSM 标签（wikidata Q1077308 在场景配置里）带给 T6。"
+    },
+    {
+      "id": "dabaihui", "scene": "futian", "name": "深圳中心·大百汇广场", "nameEn": "Shenzhen Center · Great China Plaza",
+      "status": "bound", "osmIds": ["way/612997286"],
+      "reference": {"prefix": "福田_深圳中心·大百汇广场", "count": 1},
+      "evidence": "OSM way/612997286（name=大百汇广场，height=375.6，levels=77，addr:street=金田路）；质心局部坐标 (479.3, 94.5)。",
+      "note": "OSM 名不带「深圳中心·」前缀，参考图清单元数据用的是全名，这里保留全名便于 T2 对图。"
+    },
+    {
+      "id": "sege", "scene": "futian", "name": "赛格广场", "nameEn": "SEG Plaza",
+      "status": "out-of-scene", "osmIds": ["way/64896107"], "center": [114.08234, 22.54406],
+      "reference": {"prefix": "福田_赛格广场", "count": 3},
+      "evidence": "OSM way/64896107 center=22.54406,114.08234（height=291.6）。",
+      "note": "实测在福田样区 bbox 东沿（114.064）以东约 1.7km（华强北），三个场景都不含。不伪造坐标，只登记。"
+    },
+    {
+      "id": "szse", "scene": "futian", "name": "深圳证券交易所", "nameEn": "Shenzhen Stock Exchange",
+      "status": "bound", "osmIds": ["way/923157986"],
+      "reference": {"prefix": "福田_深圳证券交易所", "count": 3},
+      "evidence": "OSM way/923157986（name=深圳证券交易所，short_name=深交所，height=245.8，levels=46，wikidata=Q517750）。实测与 globfp:2265:100104:0 的 overlap=1.000、质心距 9.74m（3 个 GloBFP 碎片共同覆盖）。",
+      "note": "悬挑裙楼被 GloBFP 切成多块，三块都继承名字（shared 规则）。"
+    },
+    {
+      "id": "civic-center", "scene": "futian", "name": "深圳市民中心", "nameEn": "Shenzhen Civic Center",
+      "status": "bound", "osmIds": ["relation/10837975"],
+      "reference": {"prefix": "福田_深圳市民中心", "count": 4},
+      "evidence": "OSM relation/10837975（name=市民中心，official_name=深圳市民中心，building=civic，wikidata=Q11059491，面积 70,663m²）。",
+      "note": "场景里另以 landmarks[0]=roofwave/civic-center 呈现「大鹏展翅」大屋顶（长轴按 90° 转成南北以装进样区，见 build_city.py 注释），ident 的 6 个体块只是其占地内的普通楼。"
+    },
+    {
+      "id": "excellence", "scene": "futian", "name": "卓越世纪中心", "nameEn": "Excellence Century Center",
+      "status": "bound", "osmIds": ["way/546581818", "way/546581820", "way/546581821", "way/546581823"],
+      "reference": {"prefix": "福田_卓越世纪中心", "count": 5},
+      "evidence": "OSM 四栋塔的 official_name 均为「卓越世纪中心N号楼」：way/546581818(1号楼 280m)、way/546581820(2号楼/皇岗商务中心 250m)、way/546581821(3号楼 185m)、way/546581823(4号楼 156m)。",
+      "note": "OSM name 是「1号楼/皇岗商务中心/3号楼/4号楼」，单独看没有信息量；manual 名给楼组名，单栋全名保留在 officialName 字段里。"
+    },
+    {
+      "id": "cmb", "scene": "futian", "name": "招商银行大厦", "nameEn": "China Merchants Bank Tower",
+      "status": "bound", "osmIds": ["way/529086139"],
+      "reference": {"prefix": "福田_招商银行大厦", "count": 4},
+      "evidence": "OSM way/529086139（name=招商银行深圳分行大厦，height=178.9，levels=35）。",
+      "note": "OSM 名带「深圳分行」后缀，参考图与用户口径是「招商银行大厦」；altNames 保留 OSM 原名。"
+    },
+    {
+      "id": "upperhills", "scene": "futian", "name": "深业上城", "nameEn": "UpperHills",
+      "status": "out-of-scene", "osmIds": ["way/674566923"], "center": [114.06511, 22.56012],
+      "reference": {"prefix": "福田_深业上城", "count": 2},
+      "evidence": "OSM way/674566923 center=22.56012,114.06511（另有 way/684494959 大厦2 299.3m、way/684494961 大厦1 388.1m）。",
+      "note": "在福田样区 bbox 北沿（22.549）以北 1.2km、东沿以东 100m；三个场景都不含（wide 东沿 113.98）。"
+    },
+    {
+      "id": "energy-mansion", "scene": "futian", "name": "深圳能源大厦", "nameEn": "Shenzhen Energy Mansion",
+      "status": "bound", "osmIds": ["way/776897365", "way/776897366"],
+      "reference": {"prefix": "福田_深圳能源大厦", "count": 1},
+      "evidence": "OSM `way/776897369` 是 **`landuse=commercial` 的场地多边形**（name=能源大厦，official_name=深圳能源大厦），不是建筑；真正的两栋塔是 `way/776897365`（北塔 219.1m / 43 层）与 `way/776897366`（南塔 111.3m / 20 层），同一地址金田路 2026 号。BIG 设计的深圳能源大厦正是「北塔 220m + 南塔 110m」双塔，与 OSM 两条 way 的高度吻合。",
+      "note": "2026-11-23 复核修正：早先按场地多边形质心锚点绑到了 49.9m 外一栋 112m² 的小体块（globfp:2265:91918:0），那是错的——场地里已经有北塔/南塔两条 OSM 建筑轮廓。现在按 way id 绑定双塔（manual 名覆盖 OSM 的「北塔/南塔」，原名进 altNames）。"
+    },
+    {
+      "id": "zhongzhou", "scene": "futian", "name": "中洲控股金融中心", "nameEn": "Zhongzhou Holdings Financial Center",
+      "status": "bound", "osmIds": ["way/270044910"],
+      "reference": {"prefix": "福田_中洲控股金融中心", "count": 1},
+      "evidence": "OSM way/270044910（name=中洲大厦，height=200，levels=43，addr:street=金田路）；中心 `contained` 匹配，IoU 0.548、overlap 0.822。",
+      "note": "OSM 名「中洲大厦」= 参考图清单里的中洲控股金融中心塔楼。"
+    },
+    {
+      "id": "concert-hall-library", "scene": "futian", "name": "深圳音乐厅·图书馆", "nameEn": "Shenzhen Concert Hall & Library",
+      "status": "bound", "osmIds": ["way/146867406"],
+      "reference": {"prefix": "福田_深圳音乐厅·图书馆", "count": 3},
+      "evidence": "OSM way/146867406（name=深圳图书馆，building=yes）；音乐厅本体 way/146867409 center=22.55014,114.05204。",
+      "note": "参考图是「音乐厅+图书馆」建筑群。图书馆在样区内（局部 z=-952），音乐厅本体 `way/146867409` 的轮廓 z∈[-1193.2,-1052.7]，**整栋在样区北沿（z=-996.64）外 56m 起**，场景里没有它的体块（GloBFP 裁片也只有旧 bbox），所以只能把这一组图绑到图书馆体块。音乐厅需扩 bbox 才能独立成楼——**当前决定不扩**，因为 3D-GloBFP 是下载数据集、本机没有按新 bbox 重抓的工具，扩了只会多出一片没有体块的空地。别按这条目去补一栋楼。"
+    },
+    {
+      "id": "mocape", "scene": "futian", "name": "当代艺术与城市规划馆 MOCAPE", "nameEn": "Museum of Contemporary Art & Planning Exhibition",
+      "status": "bound", "osmIds": ["way/456331569"],
+      "reference": {"prefix": "福田_当代艺术与城市规划馆MOCAPE", "count": 5},
+      "evidence": "OSM way/456331569（name=深圳市当代艺术与城市规划馆，height=40，levels=5，wikidata=Q17498976，wikimedia_commons=Category:…MOCAPE…）。",
+      "note": "OSM 有完整 commons 分类，T2 可以直接抓图；本地参考图是版权受限的 ArchDaily 图，仅作对照。"
+    },
+    {
+      "id": "crt", "scene": "nanshan", "name": "春笋（中国华润大厦）", "nameEn": "China Resources Tower",
+      "status": "bound", "osmIds": ["way/529272473"],
+      "reference": {"prefix": "南山_中国华润大厦-春笋", "count": 4},
+      "evidence": "OSM way/529272473（name=中国华润大厦，height=392.5，levels=68，wikidata=Q18111159）；场景 JSON 里 id=way/529272473、heightSource=ctbuh（CTBUH 392.5m）。",
+      "note": "ident 的 identity 匹配 → 质心距 0.00m（rings 直接来自 OSM）。"
+    },
+    {
+      "id": "tencent-seafront", "scene": "nanshan", "name": "腾讯滨海大厦", "nameEn": "Tencent Seafront Towers",
+      "status": "bound", "osmIds": ["way/694152192", "way/694152193"],
+      "reference": {"prefix": "南山_腾讯滨海大厦", "count": 6},
+      "evidence": "OSM way/694152192（南塔 245.8m，levels=50）、way/694152193（北塔 194.8m，levels=38）；场景 JSON 的 extraBuildings 用它们的轮廓与高度。",
+      "note": "两塔在场景 JSON 里已有名字（腾讯滨海大厦·南塔/北塔，nameSource=landmark-file），manual 名只作组名兜底。"
+    },
+    {
+      "id": "dji-sky-city", "scene": "nanshan", "name": "大疆天空之城", "nameEn": "DJI Sky City",
+      "status": "out-of-scene", "osmIds": ["way/1019891882"], "center": [113.93798, 22.58038],
+      "reference": {"prefix": "南山_大疆天空之城", "count": 5},
+      "evidence": "OSM way/1019891882（name=大疆天空之城 DJI Sky City，height=undefined）center=22.58038,113.93798；连桥 way/1110959408、东/西塔 relation/14781210。",
+      "note": "在 wide 外框北沿（22.57）以北 1.2km（留仙洞总部基地），三个场景都不含。"
+    },
+    {
+      "id": "shenzhen-bay-1", "scene": "nanshan", "name": "深圳湾1号", "nameEn": "One Shenzhen Bay",
+      "status": "out-of-globfp", "center": [113.93773, 22.51009],
+      "osmIds": ["way/571169591", "way/571169593", "way/571169595", "way/571169597",
+                 "way/571169602", "way/571169604", "way/571169606", "way/571169608",
+                 "way/571169610", "way/571169612", "way/571169614", "way/571169616"],
+      "reference": {"prefix": "南山_深圳湾1号", "count": 3},
+      "evidence": "OSM `way/560519734` 是 **`landuse=commercial` 的园区多边形**（55,141m²，name=深圳湾一号，wikidata Q19573470），不是单栋楼；园区里有 **12 条 `building` way**：T1 104.1m/21F、T2 125.4m/32F、T3 75.6m/18F、T4 84.5m/18F、T5 196m/51F、T6 136m/35F、T7 **341.4m/71F**、T8 125.4m/29F，另有 4 条无名字的裙房/商业体（523/2,752/760/6,816m²），合计 20,450m²。",
+      "note": "**2026-11-23 复核修正**：早先写「OSM 没有这栋楼」是错的——错的是把 landuse 园区多边形当成了楼。真实情况是：OSM 有 12 条塔楼轮廓，但 **GloBFP 在这一带是空洞**（最近体块 520–643m），所以场景里这块地是空的、没有任何体块可命名，ident 只能记 `out-of-globfp`。**解法 = 走 extraBuildings**（与春茧同一套做法：GloBFP 0 栋相交 → 直接用 OSM 轮廓 + OSM height，不存在裁切冲突）。给 pipeline 的清单见本条目 `extraBuildings` 字段。",
+      "extraBuildings": [
+        {"id": "way/571169591", "name": "T7", "height": 341.4, "levels": 71, "areaM2": 3023},
+        {"id": "way/571169593", "name": "T8", "height": 125.4, "levels": 29, "areaM2": 873},
+        {"id": "way/571169595", "name": "T5", "height": 196.0, "levels": 51, "areaM2": 1290},
+        {"id": "way/571169597", "name": "T6", "height": 136.0, "levels": 35, "areaM2": 932},
+        {"id": "way/571169602", "height": null, "areaM2": 523},
+        {"id": "way/571169604", "height": null, "areaM2": 2752},
+        {"id": "way/571169606", "height": null, "areaM2": 760},
+        {"id": "way/571169608", "height": null, "areaM2": 6816},
+        {"id": "way/571169610", "name": "T1", "height": 104.1, "levels": 21, "areaM2": 918},
+        {"id": "way/571169612", "name": "T3", "height": 75.6, "levels": 18, "areaM2": 810},
+        {"id": "way/571169614", "name": "T4", "height": 84.5, "levels": 18, "areaM2": 695},
+        {"id": "way/571169616", "name": "T2", "height": 125.4, "levels": 32, "areaM2": 1058}
+      ]
+    },
+    {
+      "id": "spring-cocoon", "scene": "nanshan", "name": "深圳湾体育中心（春茧）", "nameEn": "Shenzhen Bay Sports Center",
+      "status": "bound", "osmIds": ["way/665408865", "way/665408866"],
+      "reference": {"prefix": "南山_深圳湾体育中心-春茧", "count": 5},
+      "evidence": "OSM way/665408865（深圳湾体育馆 40m）、way/665408866（深圳湾游泳馆 40m），均为 building=stadium；场景 JSON 里名字是「春茧·深圳湾体育馆/游泳馆」。",
+      "note": "春茧壳体本身是 landmarks[] 里的 shell/spring-cocoon（无楼体），两馆是壳体下的实体；参考图拍的是壳体外观。"
+    },
+    {
+      "id": "hanking", "scene": "nanshan", "name": "汉京中心", "nameEn": "Hanking Center",
+      "status": "bound", "osmIds": ["way/707365790"],
+      "reference": {"prefix": "南山_汉京中心", "count": 4},
+      "evidence": "OSM way/707365790（name=汉京中心，building=commercial）。",
+      "note": "质心局部坐标 (-870.3, -1497.4)。"
+    },
+    {
+      "id": "qianhai-shimao", "scene": "nanshan", "name": "前海世茂金融中心", "nameEn": "Qianhai Shimao Financial Center",
+      "status": "out-of-scene", "osmIds": ["way/773895107"], "center": [113.88458, 22.50441],
+      "reference": {"prefix": "南山_前海世茂金融中心", "count": 5},
+      "evidence": "OSM way/773895107（name=世茂前海中心，height=330）center=22.50441,113.88458。",
+      "note": "在 wide 外框西沿（113.90）以西约 1.5km（前海），三个场景都不含。"
+    },
+    {
+      "id": "sic-ruiyun", "scene": "nanshan", "name": "SIC深湾睿云中心", "nameEn": "SIC Shenzhen Bay Ruiyun Center",
+      "status": "unresolved",
+      "reference": {"prefix": "南山_SIC深湾睿云中心", "count": 3},
+      "evidence": "本地三个场景的 OSM 建筑集里没有该名字的要素；Overpass 全城 name~「睿云」也只返回深湾汇云中心公交站（node/12086520851）。",
+      "note": "缺可信坐标来源（参考图是版权受限的片区鸟瞰，无 EXIF GPS）。不猜坐标：宁可留 unresolved，也不把一栋楼绑到邻栋上。缺的是「这栋楼在深圳湾超总的哪个地块」这一条外部事实，给一个带坐标的出处即可补。"
+    },
+    {
+      "id": "shenwan-huiyun", "scene": "nanshan", "name": "深湾汇云中心", "nameEn": "Shenwan Huiyun Center",
+      "status": "bound", "anchor": [113.96326, 22.52781], "anchorRadius": 120,
+      "reference": {"prefix": "南山_深湾汇云中心", "count": 1},
+      "evidence": "OSM node/12086520851（name=深湾汇云中心公交首末站，center=22.52781,113.96326）是该建筑群的落客点；周边 OSM 只有 C/D/E 座等无名塔楼（way/1169311434/5/8）。",
+      "anchorNote": "没有建筑级 OSM 要素，只有交通站点名；按站点坐标就近绑定最近的体块，距离写进输出。这是「楼名已确知、轮廓未测绘」的兜底，不是测绘位置。",
+      "note": "若日后 OSM 补了这栋楼的轮廓，把 way id 填进 osmIds 即可自动优先使用。"
+    }
+  ],
+  "podiums": [
+    {
+      "id": "globfp:2265:95407:0", "scene": "futian",
+      "name": "深圳中心·大百汇广场（裙房碎片）",
+      "evidence": "体块 globfp:2265:95407:0，面积 458.4m²，GloBFP estimate 93.9m；它匹配到 OSM way/612997286（大百汇广场，height=375.6，levels=77），但 IoU 仅 0.052（同 way 主碎片 globfp:2265:95396:0 面积 1030.4m²、IoU 0.298 才是真塔）。",
+      "note": "人工判定为 375.6m 大百汇广场塔的裙房碎片，不继承塔高（名字仍继承）。结构判据（IoU/面积比/主碎片/estimate-osm 比值）实测都无法区分它与合法多碎片楼，故用人工事实表。2026-12-11 W-036。"
+    }
+  ]
+}

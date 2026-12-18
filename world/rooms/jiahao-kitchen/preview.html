@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嘉好食坊后厨 · GLB 道具预览</title>
+<!--
+  为什么单独一个预览页，而不是挂进主场景：
+
+  1. 主场景的入口在 `src/main.ts` / `src/render/scene.ts`，那是 Lead 维护的公共脊柱，
+     接线由 Lead 统一做（本项目「一个改动一个 commit」的规矩）。
+  2. 道具层要能在**不启动物理**的情况下被看见：物理不参与，画面里就是
+     「房间几何 + GLB 道具」，出问题时一眼能分清是渲染错还是物理错。
+  3. 这个页面也是 `tools/verify-kitchen-render.mjs` 的人工复核入口 ——
+     脚本只能证明"尺寸对、能解析"，证明不了"看起来像一间后厨"。
+
+  打开方式（需要 dev server）：
+      cd world && npx vite --port 5200
+      http://127.0.0.1:5200/rooms/jiahao-kitchen/preview.html
+  参数：
+      ?lod=near|far    加载档位（默认 near）
+      ?props=0         不加载 GLB（对照：只看房间几何）
+      ?bust=1          额外放真人半身像（默认关，它需要显式 opt-in）
+      ?time=day|dusk|night|storm   光照预设
+-->
+<style>
+  :root { color-scheme: dark; font-family: system-ui, "Microsoft YaHei", sans-serif; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0f1218; color: #e8ecf2; }
+  #stage { position: fixed; inset: 0; }
+  #stage canvas { display: block; width: 100%; height: 100%; }
+
+  #hud {
+    position: fixed; left: 12px; top: 12px; z-index: 2;
+    max-width: min(360px, calc(100vw - 24px));
+    padding: 10px 12px; border-radius: 8px;
+    background: rgba(16, 20, 27, 0.86); border: 1px solid #2c3442;
+    font-size: 12px; line-height: 1.65; backdrop-filter: blur(6px);
+  }
+  #hud h1 { margin: 0 0 6px; font-size: 13px; font-weight: 600; letter-spacing: .02em; }
+  #hud .row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  #hud button {
+    min-height: 28px; padding: 3px 9px; cursor: pointer;
+    border: 1px solid #3a4554; border-radius: 5px;
+    background: #1b222c; color: inherit; font: inherit;
+  }
+  #hud button:hover { background: #26303d; border-color: #4d5b6e; }
+  #hud button[aria-pressed="true"] { background: #2f4a63; border-color: #5b86a8; }
+  #hud output { display: block; margin-top: 8px; color: #9fb0c4; font-size: 11px; white-space: pre-wrap; }
+  #hud output .warn { color: #ffb37a; }
+  #hud output .err { color: #ff8f7a; }
+
+  #legend {
+    position: fixed; right: 12px; bottom: 12px; z-index: 2;
+    padding: 8px 10px; border-radius: 8px;
+    background: rgba(16, 20, 27, 0.86); border: 1px solid #2c3442;
+    font-size: 11px; line-height: 1.7; color: #9fb0c4;
+  }
+  #legend b { color: #e8ecf2; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+
+<div id="hud">
+  <h1>嘉好食坊后厨 · GLB 道具预览</h1>
+  <div>拖动旋转 · 滚轮缩放 · WASD 平移</div>
+  <div class="row" role="group" aria-label="档位">
+    <button type="button" data-lod="near" aria-pressed="true">近景（9 件）</button>
+    <button type="button" data-lod="far" aria-pressed="false">远景（2 件）</button>
+  </div>
+  <div class="row" role="group" aria-label="对照">
+    <button type="button" data-toggle="props" aria-pressed="true">GLB 道具</button>
+    <button type="button" data-toggle="grid" aria-pressed="false">网格</button>
+    <button type="button" data-toggle="bust" aria-pressed="false">半身像</button>
+  </div>
+  <output id="status">启动中…</output>
+</div>
+
+<div id="legend">
+  <b>这份预览证明什么</b><br>
+  房间几何走 <code>roomSolids()</code>（与物理同一份）<br>
+  GLB 只进视觉层，<b>不参与碰撞</b><br>
+  缩放 = realSize / 包围盒最长边<br>
+  底面高度 = restY
+</div>
+
+<script type="module" src="./preview.ts"></script>
+</body>
+</html>

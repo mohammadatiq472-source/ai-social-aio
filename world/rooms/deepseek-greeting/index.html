@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeepSeek 娘 · 招呼测试场</title>
+  <style>
+    :root { font-family: "Microsoft YaHei", system-ui, sans-serif; color: #f3f4f1; background: #27363b }
+    body { margin: 0; overflow: hidden }
+    main, canvas { display: block; width: 100vw; height: 100vh }
+    aside { position: fixed; top: 24px; left: 24px; padding: 16px 19px; width: 236px; box-sizing: border-box;
+      background: #122027ed; border: 1px solid #aec8c536; border-radius: 13px }
+    h1 { margin: 0 0 13px; font-size: 17px; font-weight: 650 }
+    p { margin: 0 }
+    #status { color: #f2dfb6; font-size: 14px; margin-bottom: 10px }
+    #telemetry { display: flex; justify-content: space-between; gap: 16px; font-size: 13px; color: #b9d0d0; font-variant-numeric: tabular-nums }
+    .motions:not([hidden]) { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 14px;
+      padding-top: 12px; border-top: 1px solid #aec8c536 }
+    .motions button { min-height: 42px; padding: 6px; border: 1px solid #789598; color: #f3f4f1;
+      background: #203740; border-radius: 6px; font: inherit; font-size: 13px; cursor: pointer }
+    .motions button:hover { background: #304b54 }
+    .motions button[aria-pressed="true"] { color: #122027; background: #f2dfb6; border-color: #f2dfb6; font-weight: 650 }
+    .motions button:focus-visible { outline: 2px solid #f2dfb6; outline-offset: 2px }
+    footer { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); padding: 9px 15px;
+      border-radius: 10px; background: #122027e0; font-size: 13px; white-space: nowrap }
+    @media (max-width: 620px) {
+      aside { top: auto; bottom: 12px; left: 12px; right: 12px; width: auto; padding: 11px 13px }
+      .motions:not([hidden]) { grid-template-columns: repeat(4, 1fr); margin-top: 8px; padding-top: 8px }
+      footer { display: none }
+      h1 { margin-bottom: 6px }
+      #status { margin-bottom: 5px }
+    }
+  </style>
+</head>
+<body>
+  <main id="view" aria-label="第一人称测试场"></main>
+  <aside>
+    <h1>DeepSeek 娘 · 招呼测试</h1>
+    <p id="status" role="status">正在加载角色…</p>
+    <div id="telemetry"><span>距离 <b id="distance">—</b></span><span>招呼 <b id="count">0</b> 次</span></div>
+    <div class="motions" role="group" aria-label="切换动作" hidden>
+      <button type="button" data-motion="nod" aria-pressed="false">点头</button>
+      <button type="button" data-motion="shake" aria-pressed="false">轻摇头</button>
+      <button type="button" data-motion="thinking" aria-pressed="false">嘴角旁思考</button>
+      <button type="button" data-motion="idle" aria-pressed="true">回到待机</button>
+    </div>
+  </aside>
+  <footer>WASD 或方向键移动 · 拖动画面转头</footer>
+  <script type="module" src="./scene.mjs"></script>
+</body>
+</html>

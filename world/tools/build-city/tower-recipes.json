@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "source": "D2-pilot-A tower recipe (2026-12-15)",
+  "notes": [
+    "D2 档 A 试点：给 futian 前十栋地标级高楼（height>=150 && name，按高度降序、同名碎片取主片）补“配方化” massing/facade。",
+    "这不是照片级逐栋建模：每栋只写“退台数 / 冠型 / 冠高比 / 裙房 / 幕墙密度(bay) / 取色(palette)”几个参数，由 build_city.apply_tower_recipes 用同一条规则拼出 tiers+crown。",
+    "选数据表而非纯规则：前十栋是固定、可复核的试点集，每栋的冠型/退台节奏需要设计判断；纯规则对 926 栋会产生千塔一面。表里没写的字段回落到按 (height,kind,footprint) 的规则缺省，所以推广到另外 39 栋只需加行（或改 SCENES['futian'].towerRecipe.topN）。",
+    "keepMassing=true 表示该栋已有照片分析 massing（overrides/landmarks.json），本表只登记、不覆盖；keepFacade=true 表示已有参考图 palette 的 facade，不覆盖。",
+    "tiers 由规则保证：从 0 起、相邻段 top==下一段 bottom、末段 top==height-crown.height；crown 计在 height 之内。"
+  ],
+  "scenes": {
+    "futian": {
+      "minHeight": 150,
+      "topN": 10,
+      "towers": [
+        {
+          "name": "平安金融中心",
+          "id": "way/535860513",
+          "keepMassing": true,
+          "keepFacade": true,
+          "note": "599.1m，已有照片分析 massing（4 段收分 + slope 塔冠）与参考图 palette facade；本表只登记，不覆盖。"
+        },
+        {
+          "name": "深圳中心·大百汇广场",
+          "id": "globfp:2265:95396:0",
+          "keepMassing": true,
+          "keepFacade": true,
+          "note": "375.6m，主片 95396 已有照片 massing（3 段 + flat 冠）；95394 为同栋裙房碎片，只做 facade。"
+        },
+        {
+          "name": "平安金融中心南塔",
+          "id": "globfp:2265:92207:0",
+          "setbacks": 3,
+          "crown": "flat",
+          "crownRatio": 0.045,
+          "crownScale": 0.9,
+          "podiumHeight": 22.0,
+          "podiumScale": 1.03,
+          "bay": 3.6,
+          "palette": [0.40, 0.47, 0.55],
+          "groundband": 4.5,
+          "note": "286m 方塔，真实是等截面、平顶（照片无塔冠无桅杆），三段轻微收分 + flat 压顶；蓝灰玻璃。"
+        },
+        {
+          "name": "卓越世纪中心·1 号楼",
+          "id": "way/546581818",
+          "keepMassing": true,
+          "keepFacade": true,
+          "note": "280m，已有照片 massing（2 段 + slope 斜切冠）与 palette facade；本表只登记。"
+        },
+        {
+          "name": "皇岗商务中心",
+          "id": "way/546581820",
+          "keepFacade": true,
+          "setbacks": 3,
+          "crown": "step",
+          "crownRatio": 0.05,
+          "crownScale": 0.8,
+          "podiumHeight": 20.0,
+          "podiumScale": 1.06,
+          "note": "250m 办公塔（卓越世纪中心塔群之一），矩形板楼、顶部台阶收分；已有 palette facade，只补 massing。"
+        },
+        {
+          "name": "深圳证券交易所",
+          "id": "globfp:2265:100106:0",
+          "keepMassing": true,
+          "keepFacade": true,
+          "note": "245.8m，主片 100106 已有照片 massing（抬升基座 + flat 平顶）；100104/100105 只做 facade。"
+        },
+        {
+          "name": "广电金融中心",
+          "id": "globfp:2265:100116:0",
+          "setbacks": 2,
+          "crown": "step",
+          "crownRatio": 0.04,
+          "crownScale": 0.7,
+          "podiumHeight": 0.0,
+          "podiumScale": 1.0,
+          "bay": 3.4,
+          "palette": [0.45, 0.48, 0.52],
+          "groundband": 4.5,
+          "note": "230m；GloBFP 实体只是 27m² 细高碎片（细长比 44），几何侧 footprintScale 会按 high/8 把它撑到 ~29m 见方；只给两段轻收分 + 小台阶冠，不做裙房。"
+        },
+        {
+          "name": "太平金融大厦",
+          "id": "globfp:2265:100128:0",
+          "setbacks": 3,
+          "crown": "flat",
+          "crownRatio": 0.035,
+          "crownScale": 0.95,
+          "podiumHeight": 20.0,
+          "podiumScale": 1.05,
+          "bay": 3.6,
+          "palette": [0.46, 0.52, 0.60],
+          "groundband": 4.5,
+          "note": "228m；主片 100128（53×52m 方塔）+ 100127（12.7×51.7m 侧翼碎片）同栋，两片都给 facade、主片给 massing。"
+        },
+        {
+          "name": "平安财险大厦",
+          "id": "globfp:2265:51629:0",
+          "setbacks": 3,
+          "crown": "step",
+          "crownRatio": 0.045,
+          "crownScale": 0.85,
+          "podiumHeight": 18.0,
+          "podiumScale": 1.06,
+          "bay": 3.6,
+          "palette": [0.42, 0.50, 0.58],
+          "groundband": 4.5,
+          "note": "220m；两片 51629/51630 是同一栋的两翼（各 ~600m²），主片 51629 给 massing，两片都给 facade。"
+        },
+        {
+          "name": "深圳能源大厦",
+          "id": "globfp:2265:91924:0",
+          "keepFacade": true,
+          "setbacks": 2,
+          "crown": "flat",
+          "crownRatio": 0.03,
+          "crownScale": 0.97,
+          "podiumHeight": 18.0,
+          "podiumScale": 1.05,
+          "fin": { "count": 40, "depth": 1.2 },
+          "note": "219.1m（北塔主片 91924；南塔 91902 111.3m 不在 >=150 范围）；BIG 褶皱立面，用 40 条竖鳍近似；已有 palette facade，只补 massing+fin。"
+        }
+      ]
+    }
+  }
+}

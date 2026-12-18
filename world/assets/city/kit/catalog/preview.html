@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>kit preview</title>
+<style>
+  html, body { margin: 0; width: 512px; height: 512px; overflow: hidden; background: #e9e6e0; }
+  #stage { position: absolute; inset: 0; }
+  #meta { position: absolute; left: 0; right: 0; bottom: 0; padding: 8px 12px 10px;
+    font: 500 15px/1.35 -apple-system, "SF Pro Text", "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+    color: #1c1c1e; background: rgba(250, 248, 243, 0.92); border-top: 1px solid #cfcac1; }
+  #meta b { font-weight: 700; }
+  #meta span { color: #5b5f64; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "/node_modules/three/build/three.module.js",
+               "three/addons/": "/node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="meta"><b id="m-id">—</b><br><span id="m-size">—</span></div>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(512, 512);
+stage.append(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xe9e6e0);
+
+// B 风格的哑光照明：半球天光 + 一盏主光 + 一盏弱补光，不投影。
+scene.add(new THREE.HemisphereLight(0xffffff, 0xbfb9ad, 1.05));
+const key = new THREE.DirectionalLight(0xffffff, 1.7);
+key.position.set(6, 10, 7);
+scene.add(key);
+const fill = new THREE.DirectionalLight(0xffffff, 0.45);
+fill.position.set(-7, 4, -5);
+scene.add(fill);
+
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(400, 400),
+  new THREE.MeshStandardMaterial({ color: 0xe4e0d8, roughness: 1, metalness: 0 }));
+ground.rotation.x = -Math.PI / 2;
+ground.position.y = -0.002;
+scene.add(ground);
+scene.add(new THREE.GridHelper(60, 60, 0xb6b0a4, 0xd3cec4));
+
+const camera = new THREE.PerspectiveCamera(32, 1, 0.05, 500);
+const loader = new GLTFLoader();
+let current = null;
+
+function matte(mesh) {
+  const source = mesh.material;
+  const color = source && source.color ? source.color.getHex() : 0xdad5cc;
+  const vertexColors = !!mesh.geometry.getAttribute('color');
+  const material = new THREE.MeshStandardMaterial({ color, vertexColors, roughness: 1, metalness: 0 });
+  mesh.material = material;
+}
+
+function triangles(root) {
+  let sum = 0;
+  root.traverse((node) => {
+    if (!node.isMesh) return;
+    const geometry = node.geometry;
+    const indexed = geometry.index ? geometry.index.count : geometry.getAttribute('position').count;
+    sum += indexed / 3;
+  });
+  return sum;
+}
+
+/** 3/4 视角、贴地居中：宽×深×高 用渲染空间的包围盒，单位米。 */
+window.renderKit = async (id, variant, file) => {
+  if (current) { scene.remove(current); current = null; }
+  const gltf = await loader.loadAsync(file);
+  const root = gltf.scene;
+  root.traverse((node) => { if (node.isMesh) matte(node); });
+  scene.add(root);
+  current = root;
+
+  const box = new THREE.Box3().setFromObject(root);
+  const size = box.getSize(new THREE.Vector3());
+  root.position.x -= (box.min.x + box.max.x) / 2;
+  root.position.z -= (box.min.z + box.max.z) / 2;
+  root.position.y -= box.min.y;
+  const center = new THREE.Vector3(0, size.y / 2, 0);
+  const radius = Math.max(size.x, size.y, size.z, 0.4);
+  const azimuth = THREE.MathUtils.degToRad(38);
+  const elevation = THREE.MathUtils.degToRad(26);
+  const distance = radius * 2.4 + 1.2;
+  camera.position.set(
+    Math.sin(azimuth) * Math.cos(elevation) * distance,
+    center.y + Math.sin(elevation) * distance,
+    Math.cos(azimuth) * Math.cos(elevation) * distance,
+  );
+  camera.lookAt(center);
+  camera.near = Math.max(0.05, radius / 50);
+  camera.far = radius * 40;
+  camera.updateProjectionMatrix();
+
+  document.getElementById('m-id').textContent = `${id} · ${variant}`;
+  document.getElementById('m-size').textContent =
+    `宽 ${size.x.toFixed(1)} × 深 ${size.z.toFixed(1)} × 高 ${size.y.toFixed(1)} m · 三角 ${triangles(root)}`;
+
+  renderer.render(scene, camera);
+  return { width: size.x, depth: size.z, height: size.y, triangles: triangles(root) };
+};
+
+window.__previewReady = true;
+</script>
+</body>
+</html>

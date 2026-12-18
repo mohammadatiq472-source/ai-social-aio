@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <!--
+      内联空 favicon：浏览器会自动请求 /favicon.ico，没有就产生一次 404。
+      用 data: 空图标消掉这次请求，比塞一个二进制文件进仓库干净。
+    -->
+    <link rel="icon" href="data:," />
+    <title>AIO 的 3D 世界</title>
+    <style>
+      /* 全屏画布 + 不出现滚动条：3D 世界的 canvas 占满视口，滚动条会让 resize 反复抖动 */
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #0f1218;
+        color: #e8ecf3;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      #app {
+        position: fixed;
+        inset: 0;
+      }
+      /*
+       * 开发浮层（2026-11-25）：场景切换、城市导航、街区说明卡、点楼信息卡、鸟瞰提示、调试面板、
+       * 圆形雷达默认都不显示——画面只留交互提示与按键提示，地图/设置都在手机里（V / Tab / P）。
+       * 加 ?debug=1（或 ?dev=1）才出现：main.ts 据此给 :root 打 data-dev-ui。代码与调试口全部保留，
+       * 依赖这些元素的验收脚本带 ?debug=1 打开即可。
+       */
+      :root:not([data-dev-ui]) #world-scenes,
+      :root:not([data-dev-ui]) #city-nav,
+      :root:not([data-dev-ui]) #city-info,
+      :root:not([data-dev-ui]) #city-info-reopen,
+      :root:not([data-dev-ui]) #city-pick:not([data-plaque]),
+      :root:not([data-dev-ui]) #fly-hint,
+      :root:not([data-dev-ui]) #aio-nav,
+      :root:not([data-dev-ui]) #aio-debug-panel { display: none !important; }
+      /*
+       * 城市浮层的颜色全部来自 HUD 主题（src/render/hud-theme.ts 注入 --hud-*）：
+       * 白天浅米色、黄昏/夜/暴雨自动深色。变量没注入前（启动失败页）用后面的回退值。
+       */
+      #world-scenes, #city-info, #city-nav, #city-pick {
+        position: fixed;
+        z-index: 2;
+        padding: 12px 16px;
+        color: var(--hud-ink, #1c1c1e);
+        background: var(--hud-surface, rgba(255, 255, 255, 0.9));
+        border: 1px solid var(--hud-edge, rgba(0, 0, 0, 0.08));
+        border-radius: 14px;
+        box-shadow: var(--hud-shadow, 0 10px 30px rgba(0, 0, 0, 0.16));
+        backdrop-filter: blur(16px) saturate(1.2);
+        -webkit-backdrop-filter: blur(16px) saturate(1.2);
+        font: 13px/1.6 -apple-system, 'SF Pro Text', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif;
+        transition: background-color var(--hud-dur-slow, 480ms) ease, color var(--hud-dur-slow, 480ms) ease;
+      }
+      /* 城市导航（v3.3）：左上角，与右上角的场景切页分开；收起后只留一个小按钮。 */
+      /* top 200px：左上角是 dev HUD（?debug=1 时约 190px 高），压上去会挡读数 */
+      #city-nav { top: 200px; left: 16px; width: min(380px, calc(100vw - 32px)); }
+      #city-nav[data-collapsed='true'] .city-nav-row,
+      #city-nav[data-collapsed='true'] .city-nav-hint { display: none; }
+      #city-nav .city-nav-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      #city-nav .city-nav-row { display: flex; gap: 8px; margin-top: 8px; }
+      #city-nav select {
+        flex: 1; min-height: 36px; padding: 4px 8px;
+        border: 0; border-radius: 10px;
+        background: var(--hud-control, #eef1f5); color: var(--hud-ink, #1c1c1e); font: inherit;
+      }
+      #city-nav button, #city-pick button, #city-info button, #fly-hint button {
+        min-height: 36px; padding: 4px 12px; border: 0; border-radius: 10px;
+        background: var(--hud-control, #eef1f5); color: var(--hud-accent, #0a84ff); cursor: pointer;
+        font: 600 13px/1.4 -apple-system, 'PingFang SC', system-ui, sans-serif;
+        transition: background-color var(--hud-dur-fast, 160ms) ease;
+      }
+      #city-nav button:hover, #city-pick button:hover, #city-info button:hover, #fly-hint button:hover {
+        background: var(--hud-control-hover, #e3e8ee);
+      }
+      #city-nav .city-nav-hint { margin: 8px 0 0; font-size: 12px; color: var(--hud-dim, #6b6b70); line-height: 1.5; }
+      /* 点选信息卡：右侧中部，避免压住导航与说明。 */
+      #city-pick { top: 96px; right: 16px; width: min(320px, calc(100vw - 32px)); }
+      #city-pick .city-pick-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+      #city-pick .city-pick-meta { margin-top: 4px; color: var(--hud-dim, #6b6b70); font-size: 12px; }
+      #city-pick .city-pick-img { display: block; width: 100%; margin-top: 8px; border-radius: 10px; }
+      #city-pick .city-pick-id { margin-top: 6px; color: var(--hud-dim, #6b6b70); font-size: 11px; word-break: break-all; }
+      #world-scenes { top: 16px; right: 16px; display: flex; gap: 4px; padding: 4px; border-radius: 12px; }
+      #city-info button { min-height: 40px; padding: 6px 12px; margin: 8px 0; }
+      #world-scenes a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 10px; border-radius: 9px;
+        color: var(--hud-ink, #1c1c1e); text-decoration: none; transition: background-color var(--hud-dur-fast, 160ms) ease; }
+      #world-scenes a:hover { background: var(--hud-control, #eef1f5); }
+      /* 说明卡放在雷达右侧（雷达 216px + 边距），不再压住雷达的按键提示。 */
+      #city-info { bottom: 16px; left: 252px; max-width: min(520px, calc(100vw - 280px));
+        animation: city-info-in var(--hud-dur-slow, 480ms) var(--hud-ease-out, ease);
+        transition: opacity var(--hud-dur-mid, 280ms) var(--hud-ease-out, ease), transform var(--hud-dur-mid, 280ms) var(--hud-ease-out, ease),
+          background-color var(--hud-dur-slow, 480ms) ease, color var(--hud-dur-slow, 480ms) ease; }
+      #city-info[data-collapsed='true'] { opacity: 0; transform: translateY(14px); pointer-events: none;
+        transition-timing-function: var(--hud-ease-in, ease); }
+      @media (max-width: 720px) { #city-info { left: 16px; max-width: calc(100vw - 32px); } }
+      #city-info .city-info-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+      #city-info .city-info-close { min-height: 32px; padding: 2px 10px; margin: 0; font-size: 12px; }
+      #city-info-reopen {
+        position: fixed; left: 252px; bottom: 16px; z-index: 3;
+        min-height: 36px; padding: 4px 14px;
+        border: 1px solid var(--hud-edge, rgba(0, 0, 0, 0.08)); border-radius: 999px;
+        background: var(--hud-surface, rgba(255, 255, 255, 0.9)); color: var(--hud-ink, #1c1c1e);
+        box-shadow: var(--hud-shadow, 0 10px 30px rgba(0, 0, 0, 0.16));
+        backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+        font: 600 13px/1.4 -apple-system, 'PingFang SC', system-ui, sans-serif;
+        cursor: pointer;
+      }
+      @media (max-width: 720px) { #city-info-reopen { left: 16px; } }
+      #fly-hint {
+        position: fixed; top: 16px; left: 50%; transform: translateX(-50%);
+        z-index: 3; padding: 6px 12px;
+        border: 1px solid var(--hud-edge, rgba(0, 0, 0, 0.08)); border-radius: 999px;
+        background: var(--hud-surface, rgba(255, 255, 255, 0.9)); color: var(--hud-ink, #1c1c1e);
+        box-shadow: var(--hud-shadow, 0 10px 30px rgba(0, 0, 0, 0.16));
+        backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+        font: 12px/1.4 -apple-system, 'PingFang SC', system-ui, sans-serif;
+        white-space: nowrap; pointer-events: auto;
+        display: flex; align-items: center; gap: 10px;
+      }
+      #fly-hint button { min-height: 28px; padding: 2px 10px; border-radius: 999px; }
+      @keyframes city-info-in {
+        from { opacity: 0; transform: translateY(18px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      #city-info p { margin: 4px 0; }
+      #city-info details a { display: block; margin-top: 8px; }
+      #city-info summary { cursor: pointer; min-height: 32px; }
+      a { color: var(--hud-accent, #0a84ff); }
+      #boot-error {
+        position: fixed;
+        inset: 0;
+        display: none;
+        place-content: center;
+        padding: 2rem;
+        text-align: center;
+        font-size: 0.95rem;
+        line-height: 1.7;
+      }
+      /* 加载画面（src/render/loading.ts 写进度）：浅米色，与 HUD 主题同口径；失败时 #boot-error 盖在上面。 */
+      #boot-loading { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center;
+        background: #f2efe6; color: #1c1c1e; opacity: 1; transition: opacity 480ms cubic-bezier(.4,0,.8,.6);
+        font: 14px/1.5 -apple-system, 'SF Pro Text', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif; }
+      #boot-loading[data-on='false'] { opacity: 0; pointer-events: none; }
+      #boot-loading .bl-card { width: min(360px, calc(100vw - 48px)); display: grid; gap: 14px; }
+      #boot-loading .bl-kicker { font-size: 12px; letter-spacing: .12em; color: #6b6b70; }
+      #boot-loading .bl-scene { font-size: 26px; font-weight: 700; }
+      #boot-loading .bl-track { height: 4px; border-radius: 2px; background: rgba(0,0,0,.08); overflow: hidden; }
+      #boot-loading .bl-bar { width: 4%; height: 100%; border-radius: 2px; background: #0a84ff;
+        transition: width 480ms cubic-bezier(.2,.9,.25,1); }
+      /* 流光：只动 transform（合成线程跑），主线程被着色器编译占满时也照样在走，玩家知道没卡死。 */
+      #boot-loading .bl-track { position: relative; }
+      #boot-loading .bl-track::after { content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 30%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent);
+        animation: bl-shimmer 1.4s linear infinite; will-change: transform; }
+      @keyframes bl-shimmer { from { transform: translateX(-100%); } to { transform: translateX(340%); } }
+      #boot-loading .bl-label { font-size: 13px; color: #6b6b70; }
+      #boot-loading .bl-keys { margin-top: 18px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: #6b6b70; }
+      #boot-loading kbd { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; margin-right: 5px;
+        border-radius: 6px; background: #1c1c1e; color: #fff; font: 700 11px/1 -apple-system, system-ui, sans-serif; }
+      @media (prefers-color-scheme: dark) { #boot-loading { background: #1b1f24; color: #f2f2f7; }
+        #boot-loading .bl-track { background: rgba(255,255,255,.12); } #boot-loading kbd { background: #f2f2f7; color: #1c1c1e; } }
+      @media (prefers-reduced-motion: reduce) { #boot-loading, #boot-loading .bl-bar { transition: none; } #boot-loading .bl-track::after { animation: none; display: none; } }
+      #boot-error { z-index: 41; }
+      #boot-error[data-visible='true'] {
+        display: grid;
+      }
+      #boot-error code {
+        background: #1b2029;
+        padding: 0.1rem 0.35rem;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <nav id="world-scenes" aria-label="选择场景">
+      <a href="?">原房间</a>
+      <a href="?scene=futian">福田街区</a>
+      <a href="?scene=nanshan">南山街区</a>
+      <a href="?scene=nanshan-wide">南山全域</a>
+      <a href="?scene=baoan-pilot">宝安试点</a>
+      <a href="?scene=szbay">深圳湾大桥</a>
+      <a href="?scene=shenzhen-central">中央走廊</a>
+      <a href="?scene=luohu">罗湖</a>
+      <a href="?scene=baoan">宝安</a>
+      <a href="?scene=qianhai">前海</a>
+      <a href="?scene=longhua">龙华</a>
+      <a href="?scene=longgang">龙岗</a>
+    </nav>
+    <div id="boot-loading" data-on="true" data-stage="fetch" role="status" aria-live="polite">
+      <div class="bl-card">
+        <span class="bl-kicker">网上深圳 · 正在进入</span>
+        <span class="bl-scene" id="boot-loading-scene">原房间</span>
+        <span class="bl-track"><i class="bl-bar" id="boot-loading-bar"></i></span>
+        <span class="bl-label" id="boot-loading-label">准备中</span>
+        <span class="bl-keys"><span><kbd>WASD</kbd>走动</span><span><kbd>V</kbd>手机</span><span><kbd>Tab</kbd>地图</span><span><kbd>K</kbd>模型</span><span><kbd>P</kbd>设置</span></span>
+      </div>
+    </div>
+    <script>
+      // 首帧就写对场景名（主模块还没下载完时加载卡已经可见，不能先显示"原房间"再跳）。
+      // 名字表与 src/render/loading.ts 的 SCENE_NAMES 同源；那边 bootStart 还会再写一次。
+      (function () {
+        var names = { futian: '福田 · 中心区', nanshan: '南山 · 后海', 'nanshan-wide': '南山全域', 'baoan-pilot': '宝安 · 试点',
+          szbay: '深圳湾大桥', 'shenzhen-central': '深圳 · 中央走廊',
+          luohu: '罗湖 · 东门', baoan: '宝安 · 中心区', qianhai: '前海 · 桂湾', longhua: '龙华 · 民治', longgang: '龙岗 · 中心城' };
+        var key = new URLSearchParams(location.search).get('scene');
+        var el = document.getElementById('boot-loading-scene');
+        if (el) el.textContent = names[key] || '原房间';
+      })();
+    </script>
+    <div id="boot-error">
+      <div>
+        <strong>3D 世界启动失败</strong>
+        <p id="boot-error-msg"></p>
+        <p>这个页面需要 WebGL2。<code>chrome://gpu</code> 可以看硬件加速是否被关掉了。</p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

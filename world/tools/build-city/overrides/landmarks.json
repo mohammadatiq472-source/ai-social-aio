@@ -1,0 +1,1100 @@
+{
+  "version": 2,
+  "source": "photo-analysis",
+  "generatedBy": "landmark-shape（照片解析）",
+  "photoRoot": "local:workbuddy/shenzhen-refs/深圳南山福田高楼参考图",
+  "notes": [
+    "所有 massing 的第一权威是照片；照片读不出的参数（背面/剖面/被遮挡段）用合理推断补齐，并在 inferred 里列出字段名。",
+    "height/levels 优先用 CTBUH 口径（heightSource=ctbuh），读不到用 OSM 标签（heightSource=osm），都没有才估算并标 inferred。",
+    "tiers 从下到上必须无缝覆盖 [0, height]：tiers[0].bottom=0、相邻 top==下一段 bottom、最后一段 top==height。",
+    "出界地标（赛格/深业上城/大疆天空之城/前海世茂）照常写 location，outsideScene=true，渲染落位另案。"
+  ],
+  "buildings": [
+    {
+      "scene": "futian",
+      "match": {
+        "name": "平安金融中心"
+      },
+      "osmWayId": "way/535860513",
+      "name": "平安金融中心",
+      "nameEn": "Ping An Finance Center",
+      "height": 599.1,
+      "heightSource": "ctbuh",
+      "levels": 115,
+      "kind": "office",
+      "location": {
+        "lon": 114.050326,
+        "lat": 22.536667,
+        "outsideScene": false
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 52,
+            "scale": 1.04,
+            "rotate": 0
+          },
+          {
+            "bottom": 52,
+            "top": 300,
+            "scale": 1.0,
+            "rotate": 0
+          },
+          {
+            "bottom": 300,
+            "top": 450,
+            "scale": 0.95,
+            "rotate": 0
+          },
+          {
+            "bottom": 450,
+            "top": 573.1,
+            "scale": 0.88,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "slope",
+          "height": 26,
+          "scale": 0.62
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01/02/03 仰视全景：方形平面 + 四角斜切巨型角柱（chevron corner columns，斜向 V 撑贯穿全高），收分是连续锥形、没有阶梯退台；顶部多面金字塔状收顶并内倾收束，无桅杆（原设计 60m 尖塔 2015 年初因宝安机场限高取消）。底部 11 层裙房与塔身近同轮廓（略外扩），照片 04 才看得到；幕墙为蓝绿玻璃 + 竖向密肋 + 银色角柱贴面。"
+      },
+      "evidence": [
+        "local:福田_平安金融中心_01.jpg",
+        "local:福田_平安金融中心_02.jpg",
+        "local:福田_平安金融中心_03.jpg",
+        "local:福田_平安金融中心_04.jpg",
+        "https://www.skyscrapercenter.com/building/ping-an-finance-centre/54"
+      ],
+      "confidence": "high",
+      "inferred": [
+        "tiers[0].top",
+        "crown.height"
+      ]
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "深圳证券交易所"
+      },
+      "osmWayId": "way/923157986",
+      "name": "深圳证券交易所",
+      "nameEn": "Shenzhen Stock Exchange",
+      "height": 245.8,
+      "heightSource": "osm",
+      "levels": 46,
+      "kind": "office",
+      "location": {
+        "lon": 114.048854,
+        "lat": 22.544312,
+        "outsideScene": false
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 34,
+            "scale": 1.5,
+            "rotate": 0
+          },
+          {
+            "bottom": 34,
+            "top": 241.8,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "flat",
+          "height": 4.0,
+          "scale": 1.0
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01/02/03：下部是**抬起的悬挑基座**——3–4 层高的整块水平板浮在地面上，底下是空的柱廊（照片 01 里 LED 跑马灯带在板边上），板上再立细方塔；塔身是深灰石材/密肋方窗（不是玻璃幕墙，方格窗阵很密），塔顶**绝对平**、只有薄压顶，无塔冠无退台。基座实际外扩远大于塔身（照片里约 3–4 倍边长），受 pipeline 裙房 1.5× 上限约束先取 1.5；真正的悬挑平台 + 底部架空需要 CustomGeometry，已在该条目备注。"
+      },
+      "needsCustomGeometry": false,
+      "customGeometryNote": "悬挑基座（整块水平板 + 底部架空柱廊）超出 tiers 表达能力，1.5× 只是近似。",
+      "evidence": [
+        "local:福田_深圳证券交易所_01.jpg",
+        "local:福田_深圳证券交易所_02.jpg",
+        "local:福田_深圳证券交易所_03.jpg"
+      ],
+      "confidence": "high",
+      "inferred": [
+        "tiers[0].top",
+        "tiers[0].scale",
+        "crown.height"
+      ]
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "卓越世纪中心"
+      },
+      "osmWayId": "way/546581818",
+      "name": "卓越世纪中心",
+      "nameEn": "Excellence Century Center",
+      "height": 280.0,
+      "heightSource": "osm",
+      "levels": 64,
+      "kind": "office",
+      "location": {
+        "lon": 114.058798,
+        "lat": 22.53491,
+        "outsideScene": false
+      },
+      "needsTowerGroup": true,
+      "towerGroup": [
+        {
+          "name": "1 号楼",
+          "height": 280.0,
+          "levels": 64,
+          "osmWayId": "way/546581818"
+        },
+        {
+          "name": "3 号楼",
+          "height": 185.0,
+          "levels": null
+        },
+        {
+          "name": "4 号楼",
+          "height": 156.0,
+          "levels": null
+        },
+        {
+          "name": "皇岗商务中心",
+          "height": 250.0,
+          "levels": null
+        }
+      ],
+      "massing": {
+        "source": "photo",
+        "appliesTo": "1 号楼",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 30,
+            "scale": 1.1,
+            "rotate": 0
+          },
+          {
+            "bottom": 30,
+            "top": 258,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "slope",
+          "height": 22.0,
+          "scale": 0.88
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01：**塔群**，不只是一栋。近处两栋（1 号楼最高）立面是绿色玻璃 + 大 X 形斜撑网格，顶部是**斜切面**（顶边一侧高一侧低，像被斜着削掉），无桅杆；右侧灰蓝色那栋带竖向条纹冠框。本条目 massing 只描述 1 号楼（最高那栋），其余塔的高度见 towerGroup，不要用同一份 tiers 复制。"
+      },
+      "evidence": [
+        "local:福田_卓越世纪中心_01.jpg",
+        "local:福田_卓越世纪中心_02.jpg",
+        "local:福田_卓越世纪中心_03.jpg",
+        "local:福田_卓越世纪中心_04.jpg",
+        "local:福田_卓越世纪中心_05.jpg"
+      ],
+      "confidence": "medium",
+      "inferred": [
+        "levels",
+        "crown.height",
+        "crown.scale",
+        "tiers[0].top"
+      ]
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "招商银行深圳分行大厦"
+      },
+      "osmWayId": "way/529086139",
+      "name": "招商银行大厦",
+      "nameEn": "China Merchants Bank Tower",
+      "height": 178.9,
+      "heightSource": "osm",
+      "levels": 35,
+      "kind": "office",
+      "location": {
+        "lon": 114.047243,
+        "lat": 22.543799,
+        "outsideScene": false
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 26,
+            "scale": 1.08,
+            "rotate": 0
+          },
+          {
+            "bottom": 26,
+            "top": 150,
+            "scale": 1.0,
+            "rotate": 0
+          },
+          {
+            "bottom": 150,
+            "top": 169.9,
+            "scale": 0.94,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "step",
+          "height": 9.0,
+          "scale": 1.12
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01 仰拍：塔顶是**外挑檐口**——顶部有一圈挑出塔身的平板檐（像张开的盖子），檐下内凹一段玻璃灯箱带（招行 logo 就在这条带上），这是全楼最醒目的形体特征。塔身是薄板式，竖向密肋 + 明显水平遮阳肋，整体轻微收分（不是阶梯退台）；底部 26m 内裙房略外扩。crown.scale=1.12 表达外挑檐（>1）；塔冠高度与内凹颈的高度照片估，标在 inferred。"
+      },
+      "evidence": [
+        "local:福田_招商银行大厦_01.jpg",
+        "local:福田_招商银行大厦_02.jpg",
+        "local:福田_招商银行大厦_03.jpg",
+        "local:福田_招商银行大厦_04.jpg"
+      ],
+      "confidence": "high",
+      "inferred": [
+        "crown.height",
+        "crown.scale",
+        "tiers[0].top"
+      ]
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "中洲大厦"
+      },
+      "osmWayId": "way/270044910",
+      "name": "中洲控股金融中心",
+      "nameEn": "Zhongzhou Holdings Financial Center",
+      "height": 200.0,
+      "heightSource": "osm",
+      "levels": 43,
+      "kind": "office",
+      "location": {
+        "lon": 114.058645,
+        "lat": 22.540072,
+        "outsideScene": false
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 36,
+            "scale": 1.28,
+            "rotate": 0
+          },
+          {
+            "bottom": 36,
+            "top": 194,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "flat",
+          "height": 6.0,
+          "scale": 0.96
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01 是**施工期**拍摄：塔冠还是裸露钢架 + 塔吊，最终形态是平顶 + 薄压顶（本条目按平顶写）。塔身极瘦长、几乎等截面（无明显收分），深蓝灰玻璃 + 极密水平层间线 + 竖肋；底部连着 4F 商业裙房（照片里是 AEON/天虹 的广告），裙房是独立体块、外扩明显。"
+      },
+      "evidence": [
+        "local:福田_中洲控股金融中心_01.jpg"
+      ],
+      "confidence": "medium",
+      "inferred": [
+        "crown.height",
+        "tiers[0].top",
+        "tiers[0].scale"
+      ]
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "大百汇广场"
+      },
+      "osmWayId": "way/612997286",
+      "name": "深圳中心·大百汇广场",
+      "nameEn": "Shenzhen Center",
+      "height": 375.6,
+      "heightSource": "osm",
+      "levels": 77,
+      "kind": "office",
+      "location": {
+        "lon": 114.058646,
+        "lat": 22.539137,
+        "outsideScene": false
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 30,
+            "scale": 1.12,
+            "rotate": 0
+          },
+          {
+            "bottom": 30,
+            "top": 200,
+            "scale": 1.0,
+            "rotate": 0
+          },
+          {
+            "bottom": 200,
+            "top": 367.6,
+            "scale": 0.97,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "flat",
+          "height": 8.0,
+          "scale": 0.96
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01 鸟瞰：几乎**等截面的方柱**，没有退台也没有收分节奏，只在最顶上一圈有浅色（银白）压顶框 —— 远看像画框，屋面上有设备开口；塔身蓝绿玻璃 + 竖向密肋，立面上有几道深色竖向凹槽（设备/避难层）。底部 30m 内是商业裙房，与塔身近同轮廓、只略微外扩。高度/层数取 OSM（375.6 / 77）；CTBUH 口径可能记 388.3m，两说并存，先按 OSM。"
+      },
+      "evidence": [
+        "local:福田_深圳中心·大百汇广场_01.jpg"
+      ],
+      "confidence": "high",
+      "inferred": [
+        "crown.height",
+        "tiers[0].top",
+        "tiers[0].scale"
+      ]
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "深圳能源大厦"
+      },
+      "name": "深圳能源大厦",
+      "nameEn": "Shenzhen Energy Mansion",
+      "height": 220.0,
+      "heightSource": "estimate",
+      "levels": 44,
+      "kind": "office",
+      "location": {
+        "lon": 114.062,
+        "lat": 22.538,
+        "outsideScene": false,
+        "confidence": "low"
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 24,
+            "scale": 1.05,
+            "rotate": 0
+          },
+          {
+            "bottom": 24,
+            "top": 214,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "flat",
+          "height": 6.0,
+          "scale": 0.97
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 48,
+          "depth": 1.3
+        },
+        "notes": "照片 01：BIG 设计的**褶皱立面**——两栋板楼（高塔约 220m、矮塔约 110m）+ L 形裙房围合。最醒目的特征是整面竖向鳍片在立面中部**向内弯折**（形成一条透镜状的内凹玻璃缝），用 fin{depth} 表达竖鳍、内凹缝本版做不出来（需要真实曲面）。塔顶平、无塔冠，鳍片一直包到顶。高度 220m/44 层是**估算**（本地 OSM 无此楼），location 也是近似（深南大道岗厦一带），均标 inferred。"
+      },
+      "evidence": [
+        "local:福田_深圳能源大厦_01.jpg"
+      ],
+      "confidence": "medium",
+      "inferred": [
+        "height",
+        "levels",
+        "location",
+        "crown.height",
+        "fin.count",
+        "fin.depth"
+      ]
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "赛格广场"
+      },
+      "name": "赛格广场",
+      "nameEn": "SEG Plaza",
+      "height": 355.8,
+      "heightSource": "estimate",
+      "levels": 72,
+      "kind": "office",
+      "location": {
+        "lon": 114.0875,
+        "lat": 22.5465,
+        "outsideScene": true,
+        "confidence": "low"
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 42,
+            "scale": 1.38,
+            "rotate": 0
+          },
+          {
+            "bottom": 42,
+            "top": 300,
+            "scale": 1.0,
+            "rotate": 0
+          },
+          {
+            "bottom": 300,
+            "top": 345.8,
+            "scale": 0.86,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "step",
+          "height": 10.0,
+          "scale": 0.62
+        },
+        "spire": {
+          "height": 24.0,
+          "radius": 0.7
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 1,
+          "depth": 2.2
+        },
+        "notes": "照片 01/02/03：底部是**约 10 层的赛格电子市场大裙房**（外扩远大于塔身，受 1.5× 上限取 1.38），塔身是等截面方柱、蓝灰玻璃 + 银白层间带（横向条带节奏很明显），没有收分也没有退台；顶部是**台阶式收顶**：先收一圈浅色颈带，其上一个小顶层体块 + 薄挑檐，再往上**两根细桅杆**（照片 02 顶部两根白杆很清楚，高度含在 355.8m 防空灯高内）；照片 01 还能看到塔体一侧的**外挂观光电梯筒**（分段圆筒贴着立面往上跑），用 fin{count:1} 近似。高度取 355.8m（含桅杆的常用口径），本地 OSM 没有该楼，标高/坐标均标 inferred；华强北在样区外（东出界约 2.3km），建议单独场景或远景层。"
+      },
+      "evidence": [
+        "local:福田_赛格广场_01.jpg",
+        "local:福田_赛格广场_02.jpg",
+        "local:福田_赛格广场_03.jpg"
+      ],
+      "confidence": "high",
+      "inferred": [
+        "height",
+        "levels",
+        "location",
+        "tiers[0].top",
+        "tiers[0].scale",
+        "crown.height",
+        "spire.height"
+      ]
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "市民中心"
+      },
+      "osmWayId": "relation/10837975",
+      "name": "深圳市民中心",
+      "nameEn": "Shenzhen Civic Center",
+      "height": 84.7,
+      "heightSource": "estimate",
+      "levels": 15,
+      "kind": "civic",
+      "location": {
+        "lon": 114.054576,
+        "lat": 22.546145,
+        "outsideScene": false
+      },
+      "existingLandmark": "roofwave/civic-center",
+      "needsCustomGeometry": false,
+      "customGeometryNote": "**不要为它生成塔身**：大屋顶（大鹏展翅）已由 CityLandmark.kind='roofWave' 表达（486m 长 × 154m 宽曲面、拱顶 62m、檐口 24m）。本条目只补事实与坐标。",
+      "massing": null,
+      "shapeNote": "照片 01/02/03/04：整体是**东西向长条**——西翼红体块（斜面）+ 东翼金色弧形体块，两者之间架一整片**双曲浅拱大屋盖**，两端起翘、形似展翅；拱下有巨大的通透门洞，人可以从屋顶下穿行到莲花山轴线；拱顶中段有一对 A 形桁架柱托住屋盖（照片 01 正中那根黑色桅架）。基底 435×145m、地上 15 层（方塔 15 / 圆塔 12）、建筑总高 84.7m。",
+      "evidence": [
+        "local:福田_深圳市民中心_01.jpg",
+        "local:福田_深圳市民中心_02.jpg",
+        "local:福田_深圳市民中心_03.jpg",
+        "local:福田_深圳市民中心_04.jpg"
+      ],
+      "confidence": "high",
+      "inferred": [
+        "height"
+      ],
+      "heightNote": "84.7m 来自中文维基/百科的「中区主体总高度」口径，**不是 CTBUH 值**（CTBUH 未收录该建筑）；因此 heightSource=estimate。"
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "深圳图书馆"
+      },
+      "osmWayId": "way/146867406",
+      "name": "深圳音乐厅·图书馆",
+      "nameEn": "Shenzhen Concert Hall & Library",
+      "height": 42.0,
+      "heightSource": "estimate",
+      "levels": 6,
+      "kind": "civic",
+      "location": {
+        "lon": 114.052217,
+        "lat": 22.548613,
+        "outsideScene": false,
+        "confidence": "medium"
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 30,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "step",
+          "height": 12.0,
+          "scale": 0.88
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01/02/03：这一组是**低层文化建筑**，不是塔楼。图书馆主体是深灰石材（近黑）方盒子，最醒目的是屋顶上一组**三角玻璃折板（像几片尖顶帆/金字塔）**，玻璃幕墙一直包到折板下沿；东侧（照片右侧）立着一片**深色窄高板**（竖向玻璃缝），是这组建筑的最高点；西侧有悬挑的深色雨棚 + 入口平台（照片 01 左上）。tiers 只覆盖 30m 的方盒主体，12m 的 crown 用 step 近似三角折板顶（真实折板需 CustomGeometry）。照片里同时出现音乐厅与图书馆两栋，本条目 massing 描述**图书馆**；音乐厅在其西侧约 300m，高度更低（约 30m），坐标是估算。"
+      },
+      "needsCustomGeometry": true,
+      "customGeometryNote": "屋面是多片三角玻璃折板（每片带独立脊线与玻璃幕），tiers+crown 只能近似成收分台阶。",
+      "evidence": [
+        "local:福田_深圳音乐厅·图书馆_01.jpg",
+        "local:福田_深圳音乐厅·图书馆_02.jpg",
+        "local:福田_深圳音乐厅·图书馆_03.jpg"
+      ],
+      "confidence": "medium",
+      "inferred": [
+        "height",
+        "levels",
+        "location",
+        "crown.height",
+        "crown.scale"
+      ]
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "深圳市当代艺术与城市规划馆"
+      },
+      "osmWayId": "way/456331569",
+      "name": "当代艺术与城市规划馆 MOCAPE",
+      "nameEn": "Museum of Contemporary Art and Planning Exhibition",
+      "height": 40.0,
+      "heightSource": "osm",
+      "levels": 5,
+      "kind": "civic",
+      "location": {
+        "lon": 114.056368,
+        "lat": 22.548443,
+        "outsideScene": false
+      },
+      "needsCustomGeometry": true,
+      "customGeometryNote": "自由曲面异形壳体，**超出 tiers 表达能力**，不要硬塞：① 两个体块（当代艺术馆 / 城市规划馆）**扭转咬合**成一团，外形没有一条直棱，② 底部有一个贯穿的**大弧形洞口**（人从洞里穿进广场），洞口上方是一道曲面「眼睑」悬挑，③ 表皮是灰白石材折板（大三角面板拼出多面体感）+ 银色金属包边，④ 西侧有一段漏斗状/锥状曲面把两个体块接起来。建议：要么本版先用「低矮大体量 + 平顶」占位（避免出现假塔楼），要么等 CustomGeometry 支持。",
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 34,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "flat",
+          "height": 6.0,
+          "scale": 0.95
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01/02/03/04/05：占位用 massing（低矮大体量 + 平顶），只为让场景里有个 40m 的体块；真实形体见 customGeometryNote，任何角度都不该被当成塔楼或方盒子。照片 01 还能读出广场关系：建筑浮在一片浅水池后面，水池倒影是它的第二立面。"
+      },
+      "evidence": [
+        "local:福田_当代艺术与城市规划馆MOCAPE_01.jpg",
+        "local:福田_当代艺术与城市规划馆MOCAPE_02.jpg",
+        "local:福田_当代艺术与城市规划馆MOCAPE_03.jpg",
+        "local:福田_当代艺术与城市规划馆MOCAPE_04.jpg",
+        "local:福田_当代艺术与城市规划馆MOCAPE_05.jpg"
+      ],
+      "confidence": "medium",
+      "inferred": [
+        "crown.height",
+        "tiers[0].top"
+      ]
+    },
+    {
+      "scene": "nanshan",
+      "match": {
+        "name": "中国华润大厦"
+      },
+      "osmWayId": "way/529272473",
+      "name": "中国华润大厦-春笋",
+      "nameEn": "China Resources Tower",
+      "height": 392.5,
+      "heightSource": "ctbuh",
+      "levels": 66,
+      "kind": "office",
+      "location": {
+        "lon": 113.941611,
+        "lat": 22.517785,
+        "outsideScene": false
+      },
+      "existingLandmark": "taper/way-529272473",
+      "massing": {
+        "source": "photo",
+        "spire": {
+          "height": 0,
+          "radius": 1
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "roofMast": false,
+        "notes": "2026-11-24 显式压掉 hash 附加件（用户实测第 4 条）：锥形收分由 landmark.profile 负责；塔冠/桅杆/竖鳍一律不要，roofMast=false 去掉锥顶的擦窗机桅杆。"
+      },
+      "profileReview": {
+        "current": [
+          [
+            0,
+            1
+          ],
+          [
+            20,
+            0.99
+          ],
+          [
+            100,
+            0.95
+          ],
+          [
+            200,
+            0.86
+          ],
+          [
+            300,
+            0.7
+          ],
+          [
+            360,
+            0.45
+          ],
+          [
+            392.5,
+            0.08
+          ]
+        ],
+        "photoVerdict": "整体锥形收分 + 针尖收顶是对的，与照片 01/03 一致，不必推翻。",
+        "differences": [
+          "① 底部 0–24m 照片里**明显外撇**：一圈斜向 X 撑（'笋根'）把塔身从地面撑出来，最宽处比标准层宽约 6–10%，现有曲线 0.99→1.0 把这个外撇抹平了。",
+          "② 中段收分节奏：照片里最宽的'腰'在约 1/3 高度（~120–140m），不是 0m；现有曲线从 0 起就单调收，视觉上会比真实略'瘦'。",
+          "③ 针尖段（360m 以上）照片里最后约 30m 几乎收成一条线，现有 0.45→0.08 偏钝一点点，可改 0.40→0.04。"
+        ],
+        "suggested": [
+          [
+            0,
+            1.06
+          ],
+          [
+            24,
+            1.02
+          ],
+          [
+            100,
+            0.97
+          ],
+          [
+            200,
+            0.88
+          ],
+          [
+            300,
+            0.72
+          ],
+          [
+            360,
+            0.4
+          ],
+          [
+            392.5,
+            0.04
+          ]
+        ],
+        "decisionBy": "lead（我不改 profile，等你拍板）"
+      },
+      "evidence": [
+        "local:南山_中国华润大厦-春笋_01.jpg",
+        "local:南山_中国华润大厦-春笋_02.jpg",
+        "local:南山_中国华润大厦-春笋_03.jpg",
+        "local:南山_中国华润大厦-春笋_04.jpg"
+      ],
+      "confidence": "high",
+      "inferred": []
+    },
+    {
+      "scene": "nanshan",
+      "match": {
+        "name": "腾讯滨海大厦"
+      },
+      "name": "腾讯滨海大厦",
+      "nameEn": "Tencent Seafront Towers",
+      "height": 245.8,
+      "heightSource": "osm",
+      "levels": 50,
+      "kind": "office",
+      "location": {
+        "lon": 113.930594,
+        "lat": 22.525523,
+        "outsideScene": false
+      },
+      "needsLandmarkKind": "towers",
+      "towersSpec": {
+        "towers": [
+          {
+            "name": "南塔",
+            "height": 245.8,
+            "levels": 50,
+            "role": "south",
+            "osmWayId": "way/694152192"
+          },
+          {
+            "name": "北塔",
+            "height": 194.8,
+            "levels": 38,
+            "role": "north",
+            "osmWayId": "way/694152193"
+          }
+        ],
+        "bridges": [
+          {
+            "name": "文化连接层",
+            "floors": [
+              3,
+              5
+            ],
+            "width": 16.0
+          },
+          {
+            "name": "健康连接层",
+            "floors": [
+              22,
+              25
+            ],
+            "width": 20.0
+          },
+          {
+            "name": "知识连接层",
+            "floors": [
+              35,
+              37
+            ],
+            "width": 14.0
+          }
+        ],
+        "needsLandmarkKind": "towers"
+      },
+      "towerShapeNote": "照片 01/02/04/05 复核：两塔都是**矩形板楼**（不是方塔），南塔高、北塔矮，塔间**三座连廊**清晰可数——① 低区连廊贴着 3–4 层裙房顶，② 中区连廊是**铜色包边的大盒子**（照片里最厚、最抢眼，白/亮面板 + 深色铜框，比另两座明显宽），③ 高区连廊靠近南塔顶部、体量中等。塔顶不是尖顶也不是纯平：都有**角部切口**——角上削掉一块，形成 'L' 形轮廓与深色凹口（照片 01 两塔都可见）；南塔顶口更明显，凹口下方还有一段内收的设备层。裙房 3–4 层贯通两塔，铜色框 + 竖向密肋；塔身蓝灰玻璃 + 竖向细肋 + 局部像素化面板带。bridge width 是我按照片比例估的（中区明显比另两座厚），标 inferred。",
+      "evidence": [
+        "local:南山_腾讯滨海大厦_01.jpg",
+        "local:南山_腾讯滨海大厦_02.jpg",
+        "local:南山_腾讯滨海大厦_03.jpg",
+        "local:南山_腾讯滨海大厦_04.jpg",
+        "local:南山_腾讯滨海大厦_05.jpg",
+        "local:南山_腾讯滨海大厦_06.jpg"
+      ],
+      "confidence": "high",
+      "inferred": [
+        "towersSpec.bridges[0].width",
+        "towersSpec.bridges[1].width",
+        "towersSpec.bridges[2].width"
+      ],
+      "needsTowerGroup": true
+    },
+    {
+      "scene": "nanshan",
+      "match": {
+        "name": "深圳湾体育馆"
+      },
+      "name": "深圳湾体育中心-春茧",
+      "nameEn": "Shenzhen Bay Sports Center",
+      "height": 40.0,
+      "heightSource": "osm",
+      "levels": null,
+      "kind": "civic",
+      "location": {
+        "lon": 113.944322,
+        "lat": 22.520979,
+        "outsideScene": false
+      },
+      "existingLandmark": "shell/spring-cocoon",
+      "needsLandmarkKind": "shell",
+      "massing": null,
+      "shellReview": {
+        "current": {
+          "shellFrom": [
+            "way/665408865",
+            "way/665408866"
+          ],
+          "ribs": 28,
+          "height": 40.0
+        },
+        "photoVerdict": "椭球壳的方向对（横向包裹两馆），但照片 01/02/04/05 显示它不是规则椭球：① 壳的长轴沿两馆连线（东北—西南），且**两端不等高**——体育馆那端拱起更高、游泳馆那端压低；② 网格是**菱形斜交网格**（两族斜肋），不是经纬线；照片里菱形边长约 3–4m，28 条/族偏稀，视觉上 36–44 条更接近；③ 广场一侧有一个**漏斗形内凹洞口**（像眼睛/蚕茧的破口），人从这里进馆，椭球壳表达不了；④ 壳体边缘落到一圈浅水面与台阶看台上，壳与地面之间是通透的玻璃幕。",
+        "suggested": {
+          "ribs": 40,
+          "elongate": "长轴沿两馆连线，高差 8–12m（体育馆端高）"
+        },
+        "decisionBy": "lead（我不改 shell 参数，等你拍板）"
+      },
+      "evidence": [
+        "local:南山_深圳湾体育中心-春茧_01.jpg",
+        "local:南山_深圳湾体育中心-春茧_02.jpg",
+        "local:南山_深圳湾体育中心-春茧_03.jpg",
+        "local:南山_深圳湾体育中心-春茧_04.jpg",
+        "local:南山_深圳湾体育中心-春茧_05.jpg"
+      ],
+      "confidence": "medium",
+      "inferred": [],
+      "needsShell": true
+    },
+    {
+      "scene": "nanshan",
+      "match": {
+        "name": "汉京中心"
+      },
+      "osmWayId": "way/707365790",
+      "name": "汉京中心",
+      "nameEn": "Hanking Center",
+      "height": 350.0,
+      "heightSource": "estimate",
+      "levels": 62,
+      "kind": "office",
+      "location": {
+        "lon": 113.9316,
+        "lat": 22.54361,
+        "outsideScene": false
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 24,
+            "scale": 1.02,
+            "rotate": 0
+          },
+          {
+            "bottom": 24,
+            "top": 295,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "slope",
+          "height": 55.0,
+          "scale": 0.6
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 10,
+          "depth": 0.9
+        },
+        "notes": "2026-11-24 用户实测第 4 条：30m/0.8 的斜冠在 350m 上读不出来、立面太平 → 斜冠加高到 55m/0.60，补 10 条 0.9m 竖肋做形体识别（照片本身没有竖鳍，这是按用户要求加的）。照片 01/02/03/04：**等截面瘦高板楼**，最鲜明的特征是**两处斜切**——① 顶部一个角被一大块斜面向下切掉（切面从塔顶一角斜贯约 25–30 层），形成不对称的'平顶+斜肩'；② 底部同侧也有一个方向相反的斜切，让整栋楼在读图时像'被斜着削过两次'的长方体。立面是蓝灰玻璃 + 极密水平层间线（每层一条亮线，远看像琴键），西/南面有大面积 LED 媒体幕（照片里是 'I ❤ SZ'），幕墙本身没有竖鳍。tiers 表达不了这种'角部斜切'，slope 塔冠只近似顶部斜面；真正的双斜切要 CustomGeometry。"
+      },
+      "needsCustomGeometry": true,
+      "customGeometryNote": "顶部大斜面（切掉一个角、约塔顶 25–30 层）+ 底部反向斜切，是这栋楼的识别性来源；tiers/scale 只能做等截面长方体，slope 冠只近似顶面倾斜。",
+      "evidence": [
+        "local:南山_汉京中心_01.jpg",
+        "local:南山_汉京中心_02.jpg",
+        "local:南山_汉京中心_03.jpg",
+        "local:南山_汉京中心_04.jpg"
+      ],
+      "confidence": "high",
+      "inferred": [
+        "height",
+        "levels",
+        "crown.height",
+        "crown.scale",
+        "tiers[1].top"
+      ]
+    },
+    {
+      "scene": "futian",
+      "match": {
+        "name": "深业上城"
+      },
+      "name": "深业上城",
+      "nameEn": "UpperHills",
+      "height": 388.0,
+      "heightSource": "estimate",
+      "levels": 80,
+      "kind": "office",
+      "location": {
+        "lon": 114.07,
+        "lat": 22.56,
+        "outsideScene": true,
+        "confidence": "low"
+      },
+      "needsTowerGroup": true,
+      "towerGroup": [
+        {
+          "name": "主塔（南塔）",
+          "height": 388.0,
+          "levels": 80,
+          "confidence": "low"
+        },
+        {
+          "name": "副塔（北塔）",
+          "height": 285.0,
+          "levels": 60,
+          "confidence": "low",
+          "note": "照片 01/02 里左塔顶约在主塔 0.72 高度处，按主塔 388m 反推 ≈ 279–285m"
+        }
+      ],
+      "massing": {
+        "source": "photo",
+        "appliesTo": "主塔（南塔）",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 28,
+            "scale": 1.06,
+            "rotate": 0
+          },
+          {
+            "bottom": 28,
+            "top": 372,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "flat",
+          "height": 16.0,
+          "scale": 0.94
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01/02（沿街远景 + 双塔轮廓）：**两栋等高比悬殊的板楼**并排（照片里左矮右高，左塔顶约在主塔 0.72 高度），都是等截面矩形板，没有退台、没有扭转；立面是蓝灰玻璃 + **极强水平条带**（每层一道银白水平遮阳/层间带，远看是密集横线），立面上有几道深色竖向凹槽（设备层/避难层）。主塔顶部平，顶部 15m 内有一段**轻微内收**（照片 01 右塔顶那道浅色带），无桅杆。底部是深业上城商业裙房（照片里被行道树挡住，只能看出体量很大）。高度 388m/80F 与副塔 285m **都是估算**（本地 OSM 无此楼，公开资料两说不一致，取 388/285 与照片比值自洽）；深业上城在福田样区东北出界约 2–3km，`outsideScene: true`，**建议单独场景或远景层**。"
+      },
+      "evidence": [
+        "local:福田_深业上城_01.jpg",
+        "local:福田_深业上城_02.jpg"
+      ],
+      "confidence": "medium",
+      "inferred": [
+        "height",
+        "levels",
+        "location",
+        "towerGroup",
+        "crown.height",
+        "crown.scale"
+      ]
+    },
+    {
+      "scene": "zhongshan",
+      "match": {
+        "name": "中山纪念图书馆"
+      },
+      "osmWayId": "way/639608108",
+      "name": "中山纪念图书馆",
+      "nameEn": "Sun Yat-sen Memorial Library",
+      "height": 31.5,
+      "heightSource": "official",
+      "levels": 7,
+      "kind": "civic",
+      "evidence": {
+        "height": "官方馆介 https://www.zslib.cn/gywm/bgjs.htm：地上 7 层；按 4.5m/层 = 31.5m（原 GloBFP 估算 10.0m 明显偏低）",
+        "levels": "同上（地上 7 层，地下 2 层）",
+        "kind": "OSM amenity=library + 官方馆介；kind=civic 归市政文教类",
+        "footprint": "zhongshan.json rings 实测 87.0 × 157.6m（包围盒），鞋带面积 10,916 m²；官方建筑面积 57,660 m²（含地下 2 层）",
+        "reference": "world/assets/city/reference/guangdong-libraries/zhongshan-memorial/",
+        "spec": "docs/world/规格-中山纪念图书馆.md"
+      },
+      "confidence": "high",
+      "inferred": []
+    }
+  ]
+}

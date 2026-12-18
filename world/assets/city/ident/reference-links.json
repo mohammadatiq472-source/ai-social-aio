@@ -1,0 +1,913 @@
+{
+  "version": 1,
+  "generatedBy": "world/tools/build-city/imagery/link_refs.py",
+  "note": "建筑 → 参考图目录的挂接表。单独成文件而不写进 ident/*.json：reference/ 已 gitignore，写进 ident 会让\"识别产物\"依赖本地语料，换机器后字节合同与 verify 全部漂移。",
+  "links": {
+    "futian": {
+      "globfp:2265:100068:0": {
+        "name": "兴业银行大厦",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100069:0": {
+        "name": "兴业银行大厦",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100096:0": {
+        "name": "招商银行大厦",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100104:0": {
+        "name": "深圳证券交易所",
+        "referenceName": "深圳证券交易所",
+        "dir": "assets/city/reference/futian/深圳证券交易所",
+        "bestImage": "assets/city/reference/futian/深圳证券交易所/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "自由许可": 3
+        }
+      },
+      "globfp:2265:100105:0": {
+        "name": "深圳证券交易所",
+        "referenceName": "深圳证券交易所",
+        "dir": "assets/city/reference/futian/深圳证券交易所",
+        "bestImage": "assets/city/reference/futian/深圳证券交易所/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "自由许可": 3
+        }
+      },
+      "globfp:2265:100106:0": {
+        "name": "深圳证券交易所",
+        "referenceName": "深圳证券交易所",
+        "dir": "assets/city/reference/futian/深圳证券交易所",
+        "bestImage": "assets/city/reference/futian/深圳证券交易所/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "自由许可": 3
+        }
+      },
+      "globfp:2265:100107:0": {
+        "name": "招商银行大厦",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100110:0": {
+        "name": "招商银行大厦",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100116:0": {
+        "name": "广电金融中心",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100147:0": {
+        "name": "广电金融中心东辅楼",
+        "referenceName": "中洲控股金融中心",
+        "dir": "assets/city/reference/futian/中洲控股金融中心",
+        "bestImage": "assets/city/reference/futian/中洲控股金融中心/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:100297:0": {
+        "name": "国银金融中心大厦",
+        "referenceName": "中洲控股金融中心",
+        "dir": "assets/city/reference/futian/中洲控股金融中心",
+        "bestImage": "assets/city/reference/futian/中洲控股金融中心/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:100315:0": {
+        "name": "深圳市民中心",
+        "referenceName": "深圳市民中心",
+        "dir": "assets/city/reference/futian/深圳市民中心",
+        "bestImage": "assets/city/reference/futian/深圳市民中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100360:0": {
+        "name": "深圳市民中心",
+        "referenceName": "深圳市民中心",
+        "dir": "assets/city/reference/futian/深圳市民中心",
+        "bestImage": "assets/city/reference/futian/深圳市民中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100361:0": {
+        "name": "深圳市民中心",
+        "referenceName": "深圳市民中心",
+        "dir": "assets/city/reference/futian/深圳市民中心",
+        "bestImage": "assets/city/reference/futian/深圳市民中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100362:0": {
+        "name": "深圳市民中心",
+        "referenceName": "深圳市民中心",
+        "dir": "assets/city/reference/futian/深圳市民中心",
+        "bestImage": "assets/city/reference/futian/深圳市民中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100363:0": {
+        "name": "深圳市民中心",
+        "referenceName": "深圳市民中心",
+        "dir": "assets/city/reference/futian/深圳市民中心",
+        "bestImage": "assets/city/reference/futian/深圳市民中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100364:0": {
+        "name": "深圳市民中心",
+        "referenceName": "深圳市民中心",
+        "dir": "assets/city/reference/futian/深圳市民中心",
+        "bestImage": "assets/city/reference/futian/深圳市民中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:100366:0": {
+        "name": "深圳音乐厅·图书馆",
+        "referenceName": "深圳音乐厅·图书馆",
+        "dir": "assets/city/reference/futian/深圳音乐厅-图书馆",
+        "bestImage": "assets/city/reference/futian/深圳音乐厅-图书馆/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "自由许可": 3
+        }
+      },
+      "globfp:2265:100596:0": {
+        "name": "当代艺术与城市规划馆 MOCAPE",
+        "referenceName": "当代艺术与城市规划馆MOCAPE",
+        "dir": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE",
+        "bestImage": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE/01.webp",
+        "imageCount": 5,
+        "licenseMix": {
+          "版权受限·仅参考": 5
+        }
+      },
+      "globfp:2265:100617:0": {
+        "name": "当代艺术与城市规划馆 MOCAPE",
+        "referenceName": "当代艺术与城市规划馆MOCAPE",
+        "dir": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE",
+        "bestImage": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE/01.webp",
+        "imageCount": 5,
+        "licenseMix": {
+          "版权受限·仅参考": 5
+        }
+      },
+      "globfp:2265:100618:0": {
+        "name": "当代艺术与城市规划馆 MOCAPE",
+        "referenceName": "当代艺术与城市规划馆MOCAPE",
+        "dir": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE",
+        "bestImage": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE/01.webp",
+        "imageCount": 5,
+        "licenseMix": {
+          "版权受限·仅参考": 5
+        }
+      },
+      "globfp:2265:100623:0": {
+        "name": "当代艺术与城市规划馆 MOCAPE",
+        "referenceName": "当代艺术与城市规划馆MOCAPE",
+        "dir": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE",
+        "bestImage": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE/01.webp",
+        "imageCount": 5,
+        "licenseMix": {
+          "版权受限·仅参考": 5
+        }
+      },
+      "globfp:2265:100624:0": {
+        "name": "当代艺术与城市规划馆 MOCAPE",
+        "referenceName": "当代艺术与城市规划馆MOCAPE",
+        "dir": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE",
+        "bestImage": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE/01.webp",
+        "imageCount": 5,
+        "licenseMix": {
+          "版权受限·仅参考": 5
+        }
+      },
+      "globfp:2265:100626:0": {
+        "name": "当代艺术与城市规划馆 MOCAPE",
+        "referenceName": "当代艺术与城市规划馆MOCAPE",
+        "dir": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE",
+        "bestImage": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE/01.webp",
+        "imageCount": 5,
+        "licenseMix": {
+          "版权受限·仅参考": 5
+        }
+      },
+      "globfp:2265:100637:0": {
+        "name": "深圳音乐厅·图书馆",
+        "referenceName": "深圳音乐厅·图书馆",
+        "dir": "assets/city/reference/futian/深圳音乐厅-图书馆",
+        "bestImage": "assets/city/reference/futian/深圳音乐厅-图书馆/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "自由许可": 3
+        }
+      },
+      "globfp:2265:100639:0": {
+        "name": "深圳音乐厅·图书馆",
+        "referenceName": "深圳音乐厅·图书馆",
+        "dir": "assets/city/reference/futian/深圳音乐厅-图书馆",
+        "bestImage": "assets/city/reference/futian/深圳音乐厅-图书馆/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "自由许可": 3
+        }
+      },
+      "globfp:2265:100641:0": {
+        "name": "深圳音乐厅·图书馆",
+        "referenceName": "深圳音乐厅·图书馆",
+        "dir": "assets/city/reference/futian/深圳音乐厅-图书馆",
+        "bestImage": "assets/city/reference/futian/深圳音乐厅-图书馆/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "自由许可": 3
+        }
+      },
+      "globfp:2265:100642:0": {
+        "name": "深圳音乐厅·图书馆",
+        "referenceName": "深圳音乐厅·图书馆",
+        "dir": "assets/city/reference/futian/深圳音乐厅-图书馆",
+        "bestImage": "assets/city/reference/futian/深圳音乐厅-图书馆/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "自由许可": 3
+        }
+      },
+      "globfp:2265:100643:0": {
+        "name": "深圳音乐厅·图书馆",
+        "referenceName": "深圳音乐厅·图书馆",
+        "dir": "assets/city/reference/futian/深圳音乐厅-图书馆",
+        "bestImage": "assets/city/reference/futian/深圳音乐厅-图书馆/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "自由许可": 3
+        }
+      },
+      "globfp:2265:100647:0": {
+        "name": "当代艺术与城市规划馆 MOCAPE",
+        "referenceName": "当代艺术与城市规划馆MOCAPE",
+        "dir": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE",
+        "bestImage": "assets/city/reference/futian/当代艺术与城市规划馆MOCAPE/01.webp",
+        "imageCount": 5,
+        "licenseMix": {
+          "版权受限·仅参考": 5
+        }
+      },
+      "globfp:2265:91918:0": {
+        "name": "深圳能源大厦",
+        "referenceName": "深圳能源大厦",
+        "dir": "assets/city/reference/futian/深圳能源大厦",
+        "bestImage": "assets/city/reference/futian/深圳能源大厦/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:91960:0": {
+        "name": "卓越世纪中心",
+        "referenceName": "卓越世纪中心",
+        "dir": "assets/city/reference/futian/卓越世纪中心",
+        "bestImage": "assets/city/reference/futian/卓越世纪中心/01.webp",
+        "imageCount": 5,
+        "licenseMix": {
+          "自由许可": 5
+        }
+      },
+      "globfp:2265:92207:0": {
+        "name": "平安金融中心南塔",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:92639:0": {
+        "name": "中信银行大厦",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:95253:0": {
+        "name": "时代金融中心",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:95254:0": {
+        "name": "时代金融中心",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:95258:0": {
+        "name": "时代金融中心",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:95259:0": {
+        "name": "时代金融中心",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:95260:0": {
+        "name": "时代金融中心",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:95261:0": {
+        "name": "时代金融中心",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:95262:0": {
+        "name": "时代金融中心",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:95263:0": {
+        "name": "时代金融中心",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:95394:0": {
+        "name": "深圳中心·大百汇广场",
+        "referenceName": "深圳中心·大百汇广场",
+        "dir": "assets/city/reference/futian/深圳中心-大百汇广场",
+        "bestImage": "assets/city/reference/futian/深圳中心-大百汇广场/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:95396:0": {
+        "name": "深圳中心·大百汇广场",
+        "referenceName": "深圳中心·大百汇广场",
+        "dir": "assets/city/reference/futian/深圳中心-大百汇广场",
+        "bestImage": "assets/city/reference/futian/深圳中心-大百汇广场/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:95412:0": {
+        "name": "中洲控股金融中心",
+        "referenceName": "中洲控股金融中心",
+        "dir": "assets/city/reference/futian/中洲控股金融中心",
+        "bestImage": "assets/city/reference/futian/中洲控股金融中心/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:95420:0": {
+        "name": "中洲控股金融中心",
+        "referenceName": "中洲控股金融中心",
+        "dir": "assets/city/reference/futian/中洲控股金融中心",
+        "bestImage": "assets/city/reference/futian/中洲控股金融中心/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "way/535860513": {
+        "name": "平安金融中心",
+        "referenceName": "平安金融中心",
+        "dir": "assets/city/reference/futian/平安金融中心",
+        "bestImage": "assets/city/reference/futian/平安金融中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      }
+    },
+    "nanshan": {
+      "globfp:2265:30571:0": {
+        "name": "深湾汇云中心",
+        "referenceName": "深湾汇云中心",
+        "dir": "assets/city/reference/nanshan/深湾汇云中心",
+        "bestImage": "assets/city/reference/nanshan/深湾汇云中心/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:54966:0": {
+        "name": "SIC深湾睿云中心",
+        "referenceName": "SIC深湾睿云中心",
+        "dir": "assets/city/reference/nanshan/SIC深湾睿云中心",
+        "bestImage": "assets/city/reference/nanshan/SIC深湾睿云中心/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "版权受限·仅参考": 3
+        }
+      },
+      "globfp:2265:55345:0": {
+        "name": "新能源大厦",
+        "referenceName": "深圳能源大厦",
+        "dir": "assets/city/reference/futian/深圳能源大厦",
+        "bestImage": "assets/city/reference/futian/深圳能源大厦/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:55348:0": {
+        "name": "新能源大厦",
+        "referenceName": "深圳能源大厦",
+        "dir": "assets/city/reference/futian/深圳能源大厦",
+        "bestImage": "assets/city/reference/futian/深圳能源大厦/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:71863:0": {
+        "name": "北京银行大厦",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72115:0": {
+        "name": "汉京中心",
+        "referenceName": "汉京中心",
+        "dir": "assets/city/reference/nanshan/汉京中心",
+        "bestImage": "assets/city/reference/nanshan/汉京中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72153:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72155:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72156:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72689:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72690:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72691:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72695:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72707:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72708:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72718:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72729:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "way/529272473": {
+        "name": "春笋（中国华润大厦）",
+        "referenceName": "中国华润大厦-春笋",
+        "dir": "assets/city/reference/nanshan/中国华润大厦-春笋",
+        "bestImage": "assets/city/reference/nanshan/中国华润大厦-春笋/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "way/665408865": {
+        "name": "春茧·深圳湾体育馆",
+        "referenceName": "深圳湾体育中心-春茧",
+        "dir": "assets/city/reference/nanshan/深圳湾体育中心-春茧",
+        "bestImage": "assets/city/reference/nanshan/深圳湾体育中心-春茧/01.webp",
+        "imageCount": 5,
+        "licenseMix": {
+          "自由许可": 5
+        }
+      },
+      "way/694152192": {
+        "name": "腾讯滨海大厦·南塔",
+        "referenceName": "腾讯滨海大厦",
+        "dir": "assets/city/reference/nanshan/腾讯滨海大厦",
+        "bestImage": "assets/city/reference/nanshan/腾讯滨海大厦/01.webp",
+        "imageCount": 6,
+        "licenseMix": {
+          "自由许可": 6
+        }
+      },
+      "way/694152193": {
+        "name": "腾讯滨海大厦·北塔",
+        "referenceName": "腾讯滨海大厦",
+        "dir": "assets/city/reference/nanshan/腾讯滨海大厦",
+        "bestImage": "assets/city/reference/nanshan/腾讯滨海大厦/01.webp",
+        "imageCount": 6,
+        "licenseMix": {
+          "自由许可": 6
+        }
+      }
+    },
+    "nanshan-wide": {
+      "globfp:2265:30620:0": {
+        "name": "深湾汇云中心",
+        "referenceName": "深湾汇云中心",
+        "dir": "assets/city/reference/nanshan/深湾汇云中心",
+        "bestImage": "assets/city/reference/nanshan/深湾汇云中心/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:54966:0": {
+        "name": "SIC深湾睿云中心",
+        "referenceName": "SIC深湾睿云中心",
+        "dir": "assets/city/reference/nanshan/SIC深湾睿云中心",
+        "bestImage": "assets/city/reference/nanshan/SIC深湾睿云中心/01.webp",
+        "imageCount": 3,
+        "licenseMix": {
+          "版权受限·仅参考": 3
+        }
+      },
+      "globfp:2265:55345:0": {
+        "name": "新能源大厦",
+        "referenceName": "深圳能源大厦",
+        "dir": "assets/city/reference/futian/深圳能源大厦",
+        "bestImage": "assets/city/reference/futian/深圳能源大厦/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:55348:0": {
+        "name": "新能源大厦",
+        "referenceName": "深圳能源大厦",
+        "dir": "assets/city/reference/futian/深圳能源大厦",
+        "bestImage": "assets/city/reference/futian/深圳能源大厦/01.webp",
+        "imageCount": 1,
+        "licenseMix": {
+          "自由许可": 1
+        }
+      },
+      "globfp:2265:71863:0": {
+        "name": "北京银行大厦",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72106:0": {
+        "name": "汉京中心",
+        "referenceName": "汉京中心",
+        "dir": "assets/city/reference/nanshan/汉京中心",
+        "bestImage": "assets/city/reference/nanshan/汉京中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72115:0": {
+        "name": "汉京中心",
+        "referenceName": "汉京中心",
+        "dir": "assets/city/reference/nanshan/汉京中心",
+        "bestImage": "assets/city/reference/nanshan/汉京中心/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72153:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72155:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72156:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72689:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72690:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72691:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72695:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72707:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72708:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72718:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "globfp:2265:72729:0": {
+        "name": "招商银行金融电子研发中心",
+        "referenceName": "招商银行大厦",
+        "dir": "assets/city/reference/futian/招商银行大厦",
+        "bestImage": "assets/city/reference/futian/招商银行大厦/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "way/529272473": {
+        "name": "春笋（中国华润大厦）",
+        "referenceName": "中国华润大厦-春笋",
+        "dir": "assets/city/reference/nanshan/中国华润大厦-春笋",
+        "bestImage": "assets/city/reference/nanshan/中国华润大厦-春笋/01.webp",
+        "imageCount": 4,
+        "licenseMix": {
+          "自由许可": 4
+        }
+      },
+      "way/665408865": {
+        "name": "春茧·深圳湾体育馆",
+        "referenceName": "深圳湾体育中心-春茧",
+        "dir": "assets/city/reference/nanshan/深圳湾体育中心-春茧",
+        "bestImage": "assets/city/reference/nanshan/深圳湾体育中心-春茧/01.webp",
+        "imageCount": 5,
+        "licenseMix": {
+          "自由许可": 5
+        }
+      },
+      "way/694152192": {
+        "name": "腾讯滨海大厦·南塔",
+        "referenceName": "腾讯滨海大厦",
+        "dir": "assets/city/reference/nanshan/腾讯滨海大厦",
+        "bestImage": "assets/city/reference/nanshan/腾讯滨海大厦/01.webp",
+        "imageCount": 6,
+        "licenseMix": {
+          "自由许可": 6
+        }
+      },
+      "way/694152193": {
+        "name": "腾讯滨海大厦·北塔",
+        "referenceName": "腾讯滨海大厦",
+        "dir": "assets/city/reference/nanshan/腾讯滨海大厦",
+        "bestImage": "assets/city/reference/nanshan/腾讯滨海大厦/01.webp",
+        "imageCount": 6,
+        "licenseMix": {
+          "自由许可": 6
+        }
+      }
+    }
+  }
+}

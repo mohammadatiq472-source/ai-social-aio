@@ -1,0 +1,414 @@
+{
+  "version": 2,
+  "source": "photo-analysis",
+  "generatedBy": "lead（landmark-south 因并发上限未能启动，由 Lead 接手）",
+  "notes": "本文件只负责南山 5 栋（深圳湾1号 / SIC深湾睿云 / 深湾汇云 / 前海世茂 / 大疆天空之城）；福田 12 栋 + 春笋/腾讯滨海/春茧/汉京/深业上城在 landmarks.json。所有 height 若不是公开值一律标 inferred。",
+  "buildings": [
+    {
+      "scene": "nanshan",
+      "match": {
+        "name": "前海世茂金融中心"
+      },
+      "name": "前海世茂金融中心",
+      "nameEn": "Shimao Qianhai Financial Center",
+      "height": 294.5,
+      "heightSource": "estimate",
+      "levels": 62,
+      "kind": "office",
+      "location": {
+        "lon": 113.8887,
+        "lat": 22.533,
+        "outsideScene": true,
+        "source": "estimate",
+        "confidence": "low"
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 38,
+            "scale": 1.22,
+            "rotate": 0
+          },
+          {
+            "bottom": 38,
+            "top": 150,
+            "scale": 1.0,
+            "rotate": 0
+          },
+          {
+            "bottom": 150,
+            "top": 276,
+            "scale": 0.94,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "slope",
+          "height": 18.5,
+          "scale": 0.9
+        },
+        "twist": {
+          "totalDeg": 38,
+          "fromTier": 1
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01（街道全塔·扭转清晰）+ 02（黄昏仰拍）：① **扭转是整段连续**——立面上的竖向缝从裙房顶一路螺旋到屋顶，中途没有反向段、没有'镜像折返'，所以 twist 用 totalDeg 一条连续量（≈35–40°，照片估 38°），不是分两段反向；② **顶部是双折面**：顶边有两峰一谷（左角高、中间凹、右角略低），不是单斜面 —— 本版用 crown.form='slope' 近似，真实双折面需要 CustomGeometry；③ **裙房是铜色竖向百叶**（照片 02 里那圈红棕色竖鳍，绕塔一圈、平面略外弧），按层数数约 8–9 层 → 取 38m（原写 24m 只相当于 6 层，与照片里能数到的层数不符）；④ 塔身银蓝反射玻璃 + 竖向密肋，裙房顶到塔顶之间有明显的'腰'（150m 附近略收）。"
+      },
+      "evidence": [
+        "local:南山_前海世茂金融中心_01.jpg",
+        "local:南山_前海世茂金融中心_02.jpg"
+      ],
+      "confidence": "high",
+      "inferred": [
+        "levels",
+        "crown.height",
+        "crown.scale",
+        "twist.totalDeg",
+        "tiers[0].top"
+      ]
+    },
+    {
+      "scene": "nanshan",
+      "match": {
+        "name": "大疆天空之城"
+      },
+      "name": "大疆天空之城",
+      "nameEn": "DJI Sky City",
+      "height": 211,
+      "heightSource": "estimate",
+      "levels": 40,
+      "kind": "office",
+      "location": {
+        "lon": 113.9387,
+        "lat": 22.5902,
+        "outsideScene": true,
+        "source": "estimate",
+        "confidence": "low"
+      },
+      "needsLandmarkKind": "towers",
+      "needsTowerGroup": true,
+      "towersSpec": {
+        "towers": [
+          {
+            "name": "天空之城·东塔",
+            "height": 211,
+            "levels": 40,
+            "role": "east"
+          },
+          {
+            "name": "天空之城·西塔",
+            "height": 211,
+            "levels": 40,
+            "role": "west"
+          }
+        ],
+        "bridges": [
+          {
+            "name": "空中连桥",
+            "height": 92,
+            "width": 12,
+            "span": 90,
+            "floors": [
+              16,
+              18
+            ]
+          }
+        ],
+        "notes": "照片 01 复核：**只有一座连桥**（两塔之间），桥面高度约在塔高 42% 处（按图面量算 ≈ 88–92m，采纳 92m）；桥体是浅色桁架 + 玻璃，跨度约 90m 量级。照片 02/03 复核：连桥接在两塔**第 2 与第 3 个盒子之间的桁架缝**上，不是接在盒子中部。"
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 42,
+            "scale": 1.0,
+            "rotate": 0
+          },
+          {
+            "bottom": 42,
+            "top": 50,
+            "scale": 0.72,
+            "rotate": 0
+          },
+          {
+            "bottom": 50,
+            "top": 88,
+            "scale": 1.0,
+            "rotate": 0
+          },
+          {
+            "bottom": 88,
+            "top": 96,
+            "scale": 0.72,
+            "rotate": 0
+          },
+          {
+            "bottom": 96,
+            "top": 142,
+            "scale": 1.0,
+            "rotate": 0
+          },
+          {
+            "bottom": 142,
+            "top": 150,
+            "scale": 0.72,
+            "rotate": 0
+          },
+          {
+            "bottom": 150,
+            "top": 185,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "step",
+          "height": 26,
+          "scale": 0.5
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01/02/03 三张一起数：**每塔 = 4 个玻璃盒子 + 3 道外露钢桁架缝 + 1 段开敞钢架塔冠**，不是等距的 7 段（原写法把缝隙和盒子写成同宽交替，缝隙实际明显更窄）。① 盒子是玻璃幕（深色，横竖分格清晰），缝里能看穿——露出深色钢桁架与 V 形斜撑；② 盒子**交替悬挑**：相邻两个盒子向相反方向挑出（照片 02 左侧轮廓能看到错台），所以用 scale 1.0（盒）/ 0.72（缝）交替近似，而不是把盒子放大到 1.09–1.12；③ 每塔还有一根**通高的外露核心筒/边柱**（照片 02/03 左侧那条深色竖板），从地面贯到塔冠；④ 塔冠是**开敞钢架**（不是玻璃盒子）：顶盒之上还有一段 V 撑钢架 + 小桅杆，用 crown{step,26,0.50} 近似；⑤ 盒子高度不完全均分：中间两个盒子略高，顶部盒子略矮（按图面比例取 42/38/46/35）。"
+      },
+      "evidence": [
+        "local:南山_大疆天空之城_01.jpg",
+        "local:南山_大疆天空之城_02.jpg",
+        "local:南山_大疆天空之城_03.jpg"
+      ],
+      "confidence": "medium",
+      "inferred": [
+        "tiers",
+        "crown.height",
+        "crown.scale",
+        "levels",
+        "towersSpec.bridges[0].floors",
+        "towersSpec.bridges[0].width"
+      ]
+    },
+    {
+      "scene": "nanshan",
+      "match": {
+        "name": "深圳湾1号"
+      },
+      "name": "深圳湾1号",
+      "nameEn": "Shenzhen Bay No.1",
+      "height": 342,
+      "heightSource": "estimate",
+      "levels": 68,
+      "kind": "residential",
+      "location": {
+        "lon": 113.933,
+        "lat": 22.5145,
+        "outsideScene": false,
+        "source": "estimate",
+        "confidence": "low"
+      },
+      "needsTowerGroup": true,
+      "towerGroup": [
+        {
+          "name": "深圳湾1号·主塔（莱佛士）",
+          "height": 342,
+          "levels": 68,
+          "role": "main"
+        },
+        {
+          "name": "深圳湾1号·T2",
+          "height": 240,
+          "levels": 48,
+          "role": "secondary"
+        },
+        {
+          "name": "深圳湾1号·T3",
+          "height": 200,
+          "levels": 40,
+          "role": "secondary"
+        }
+      ],
+      "massing": {
+        "source": "photo",
+        "appliesTo": "主塔（莱佛士）",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 18,
+            "scale": 1.16,
+            "rotate": 0
+          },
+          {
+            "bottom": 18,
+            "top": 150,
+            "scale": 1.0,
+            "rotate": 0
+          },
+          {
+            "bottom": 150,
+            "top": 316,
+            "scale": 0.94,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "step",
+          "height": 26,
+          "scale": 0.78
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 01（黄昏正立面）+ 02（片区鸟瞰）+ 03（水岸远景）三张一起读：① 主塔是**细长板楼**，收分**不对称**——右侧边缘基本笔直到顶，左侧边缘在上部 1/3 明显内倾，形成一块长斜切面（不是四边等量收分）；tiers 用 0.94 近似，真实是单边斜切，需要 CustomGeometry；② **塔冠**：平顶 + 一圈浅色压顶，**两个角各起一个小尖/薄鳍**，中间是凹的（照片 01 顶部轮廓）；③ **立面主特征是水平阳台板**——一层一块挑出的水平板，层层叠（照片 01/03 里像鱼鳍/百叶），这是水平构件，**不是竖鳍**，所以 fin 记 0，本版表达不出来；④ **裙房**是沿水岸铺开的低矮平台（约 4–5 层，18m 量级）+ 一处向水面悬挑的盒子（照片 01 中下方那个出挑体量）；⑤ 塔群还有 3 栋以上同类板楼（照片 02 里能数出），高度 150–250m 之间，用 towerGroup 记高度，不复制 tiers。"
+      },
+      "evidence": [
+        "local:南山_深圳湾1号_01.jpg",
+        "local:南山_深圳湾1号_02.jpg",
+        "local:南山_深圳湾1号_03.jpg"
+      ],
+      "confidence": "medium",
+      "inferred": [
+        "height",
+        "levels",
+        "crown.height",
+        "crown.scale",
+        "tiers[0].top",
+        "towerGroup[1].height",
+        "towerGroup[2].height"
+      ]
+    },
+    {
+      "scene": "nanshan",
+      "match": {
+        "name": "SIC深湾睿云中心"
+      },
+      "name": "SIC深湾睿云中心",
+      "nameEn": "SIC Shenzhen Bay Raycloud Center",
+      "height": 300,
+      "heightSource": "estimate",
+      "levels": 60,
+      "kind": "office",
+      "location": {
+        "lon": 113.9518,
+        "lat": 22.5228,
+        "outsideScene": false,
+        "source": "estimate",
+        "confidence": "low"
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 30,
+            "scale": 1.15,
+            "rotate": 0
+          },
+          {
+            "bottom": 30,
+            "top": 282,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "step",
+          "height": 18,
+          "scale": 0.9
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "照片 02（首层入口）+ 03（屋顶观景平台）能读出的三件事，已写进 tiers：① **入口是凸出的梯形门框**——上宽下窄的白色金属框，从幕墙里挑出来（SIC 标识就挂在框内），这个门框是它最好认的近景特征；② **低区（约 3–6 层）是 X 斜撑玻璃盒子**：照片 03 前景那圈白色大斜撑（明框 X 撑）托起上部塔身，对应 tiers[0]（30m 内 1.15 略外扩）；③ **屋顶是平顶 + 观景平台/浅水池**（照片 03 从屋顶俯拍，能看到水池与台阶），没有桅杆；塔身幕墙是竖向密肋 + 横向层间带。**仍然缺**：没有一张正立面全景（清单自己标了这个短板）→ 收分、塔冠真实形态、立面分段都读不出来，height 300 / levels 60 仍是估算。补图要求：任意一张**从街道或对岸拍的全塔正立面**（能看全塔顶）；拿到后要改的是 tiers 的段数/收分节奏 + crown.form（现在用 step 是占位）+ height/levels 换实测值。"
+      },
+      "evidence": [
+        "local:南山_SIC深湾睿云中心_01.jpg",
+        "local:南山_SIC深湾睿云中心_02.jpg",
+        "local:南山_SIC深湾睿云中心_03.jpg"
+      ],
+      "confidence": "medium",
+      "inferred": [
+        "height",
+        "levels",
+        "crown.height",
+        "crown.scale",
+        "tiers[0].top"
+      ]
+    },
+    {
+      "scene": "nanshan",
+      "match": {
+        "name": "深湾汇云中心"
+      },
+      "name": "深湾汇云中心",
+      "nameEn": "Shenzhen Bay Huiyun Center",
+      "height": 250,
+      "heightSource": "estimate",
+      "levels": 50,
+      "kind": "office",
+      "location": {
+        "lon": 113.9487,
+        "lat": 22.5198,
+        "outsideScene": false,
+        "source": "estimate",
+        "confidence": "low"
+      },
+      "massing": {
+        "source": "photo",
+        "tiers": [
+          {
+            "bottom": 0,
+            "top": 24,
+            "scale": 1.12,
+            "rotate": 0
+          },
+          {
+            "bottom": 24,
+            "top": 228,
+            "scale": 1.0,
+            "rotate": 0
+          }
+        ],
+        "crown": {
+          "form": "step",
+          "height": 22,
+          "scale": 0.92
+        },
+        "twist": {
+          "totalDeg": 0
+        },
+        "fin": {
+          "count": 0,
+          "depth": 0
+        },
+        "notes": "只有 1 张 674×873 远景（清单标注「塔楼远景·塔冠造型」），但这张恰好把**塔冠**拍清楚了：① 塔身是**等截面方柱**，蓝玻璃 + 密集水平层间带（横向条带节奏明显），看不到退台；② **塔冠 = 一圈浅色冠框 + 冠面中央一个 V 形（人字形）凹槽**，冠框两角微微起翘——这是它最好认的特征，用 crown{step,22,0.92} 近似（V 凹槽表达不出来）；③ 冠框下方有一道深色收进带（设备层）。**仍然缺**：分辨率太低，看不到收分细节、裙房、幕墙竖肋与入口；height 250 / levels 50 仍是估算。补图要求：一张**塔冠特写 + 一张正立面全景**；拿到后要改 tiers 段数、crown 的 V 凹槽（需 CustomGeometry）与 height/levels。"
+      },
+      "evidence": [
+        "local:南山_深湾汇云中心_01.jpg"
+      ],
+      "confidence": "low",
+      "inferred": [
+        "height",
+        "levels",
+        "crown.height",
+        "crown.scale",
+        "tiers[0].top"
+      ]
+    }
+  ]
+}

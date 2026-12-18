@@ -1,0 +1,14 @@
+id: no-process-env-in-browser-code
+language: TypeScript
+severity: error
+message: src/ 是浏览器代码，不能读 process.env（只有 vite 构建期与 node 工具能读）。要读配置请用 import.meta.env。
+note: |
+  为什么：`process` 在浏览器里不存在；Vite 只会替换 `import.meta.env.*`。
+  写了 process.env 的代码在 dev 下可能被 esbuild 的 define 蒙混过去，打包后直接 ReferenceError。
+rule:
+  pattern: process.env
+files:
+  - 'src/**/*.ts'
+  - 'src/**/*.tsx'
+ignores:
+  - 'src/**/*.test.ts'

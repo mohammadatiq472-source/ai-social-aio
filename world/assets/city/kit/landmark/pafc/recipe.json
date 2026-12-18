@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "pafc",
+  "name": "平安金融中心",
+  "buildingId": "way/535860513",
+  "height": 599.1,
+  "bay": 3.6,
+  "floor": 4.2,
+  "lobby": {
+    "module": "tw_lobby",
+    "variant": "v2",
+    "floors": 2
+  },
+  "corner": {
+    "module": "lm_pafc_pillar",
+    "variant": "v1",
+    "size": 3.6
+  },
+  "taper": {
+    "module": "lm_pafc_taper",
+    "variant": "v1"
+  },
+  "mullion": {
+    "module": "lm_pafc_mullion",
+    "variant": "v1"
+  },
+  "crown": {
+    "module": "lm_pafc_spire",
+    "variant": "v1",
+    "height": 50,
+    "baseWidth": 43.2
+  },
+  "band": {
+    "every": 15,
+    "module": "tw_spandrel",
+    "variant": "v2"
+  },
+  "tiers": [
+    {
+      "floors": 69,
+      "bays": 16,
+      "topBays": 15,
+      "facade": {
+        "module": "tw_curtain",
+        "variant": "v2"
+      }
+    },
+    {
+      "floors": 35,
+      "bays": 15,
+      "topBays": 13,
+      "facade": {
+        "module": "tw_curtain",
+        "variant": "v2"
+      }
+    },
+    {
+      "floors": 25,
+      "bays": 13,
+      "topBays": 11,
+      "facade": {
+        "module": "tw_curtain",
+        "variant": "v2"
+      }
+    }
+  ]
+}

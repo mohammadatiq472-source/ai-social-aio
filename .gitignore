@@ -1,0 +1,73 @@
+node_modules/
+web/node_modules/
+dist/
+web/dist/
+.preview/
+*.log
+tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+.tmp/
+
+# 本地调试产物（含一次性 agent token），不入库
+_aio/
+
+# 视频/渲染产物（宣传片、逐帧图等，体积大且可重出），不入库
+out/
+
+# 独立 git 仓库：世界引擎 fork（不嵌入 AIO 仓库管理）
+aio-world/
+
+# 大件工作产物（第三方工具缓存 / 视频素材，数百 MB），不入库
+.workbuddy/
+AIO-宣传片-独立新版/
+tmp_*.py
+world/public/tmp-fbx/
+
+# 2026-12-09 检查点：以下目录体积 ~9GB 且可重出，入库会把 push 拖成小时级。
+# 需要时：`python world/tools/build-city/build_city.py --scene <name>` 重烘 assets，
+# 参考图/成片在 art/、deliverables/ 本地保留。
+art/
+deliverables/
+promo/
+output/
+plugins-src/
+trae-images/
+.agents/
+.learnings/
+# 城市静态构建产物（vite build 输出）
+world/public/
+# 2026-12-15 D1：不再整目录吞 source/。只忽略真正的原始大件/中间物，
+# 让 *.geojson / *.json 构建输入可正常跟踪（这类已配 LFS，见 .gitattributes；
+# 新增源文件以后不再需要 `git add -f`，也不会静默不入库）。
+# 原始抓取（单省 20–90MB，可由 tools/build-city 的 pbf_to_osm / crop_globfp 重新裁）：
+world/tools/build-city/source/*.pbf
+world/tools/build-city/source/*.zip
+world/tools/build-city/source/*-raw/
+# identify/data：只放行 manual-landmarks.json（16KB 需入库，W-036 丢过一次），
+# 其余 data json（如 650KB 的 nanshan-landuse-osm.json）继续忽略。
+# 注：原来靠全局 `data/`（第 6 行，已删）吞这个目录，现改显式路径。
+world/tools/build-city/identify/data/*.json
+!world/tools/build-city/identify/data/manual-landmarks.json
+
+# 参考图语料（本地 WorkBuddy 库 + 外网 Commons 采集；含版权受限素材、体积 ~11MB）
+# 只作建模参考，不再分发；重新生成：python world/tools/build-city/imagery/import_local.py
+world/assets/city/reference/
+
+# 建模参考图语料（21MB，按 AGENTS「只作参考、不再分发」本地保留）
+docs/reference/
+
+# 本地生成产物 / 参考图语料 / 临时解包（体积大，不入库）
+vibe_images/
+doubao-output/
+tmp_qoder_asar/
+tmp_asar_*
+三个模型对照_标注.png
+Claude娘*/
+Gemini娘*/
+Claude娘*.zip
+Gemini娘*.zip
+
+# 本地商业地图 POI 缓存（高德/腾讯/百度，仅限本机个人测试，禁止入库或进入公开仓）
+world/tools/build-city/local-poi/

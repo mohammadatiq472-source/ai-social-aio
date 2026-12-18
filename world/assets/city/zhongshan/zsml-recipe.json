@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "id": "zsml-zhongshan-memorial",
+  "name": "中山纪念图书馆整栋拼装配方",
+  "kind": "slab",
+  "task": "W-009",
+  "createdAt": "2026-12-09",
+  "author": "zsml-building",
+  "target": {
+    "scene": "zhongshan",
+    "buildingId": "way/639608108",
+    "heightInScene": 31.5,
+    "heightSourceInScene": "official"
+  },
+  "footprint": {
+    "source": "zhongshan.json buildings[way/639608108].rings[0] 包围盒。OSM 环共 11 点、不规则（鞋带面积 10,916 m²，包围盒 13,711 m²）；外壳按包围盒参数化，环点原文随附供接线时贴合",
+    "bbox": { "xSpan": 87.0, "zSpan": 157.6, "perimeter": 489.2 },
+    "axisNote": "长立面沿 Z（南北向 157.6，东西两面），短立面沿 X（东西向 87.0，南北两面）",
+    "center": { "x": -1659.58, "z": 3287.19 },
+    "ring": [
+      [-1702.24, 3208.38],
+      [-1700.97, 3228.71],
+      [-1701.22, 3331.83],
+      [-1703.07, 3364.74],
+      [-1637.43, 3366.0],
+      [-1639.51, 3310.68],
+      [-1634.92, 3282.82],
+      [-1627.39, 3257.45],
+      [-1619.44, 3235.41],
+      [-1616.09, 3218.36],
+      [-1616.09, 3210.47]
+    ]
+  },
+  "levels": {
+    "podiumTop": 7.54,
+    "roofTop": 31.5,
+    "floorsAboveGround": 7,
+    "louverZone": 23.96,
+    "louverBands": 20,
+    "louverBandPitch": 1.198,
+    "note": "基座件 zsml_podium_stone 原生高 7.54m（registry bounds）≈ 地上 2 层；上部百叶区 23.96m 由 20 道 × 1.198m 覆盖（百叶件原生 1.2m 高，scaleY=0.99833 视觉无差）。7.54 + 23.96 = 31.5 = 官方地上 7 层 × 4.5m。"
+  },
+  "massing": {
+    "podiumInset": 1.5,
+    "overhangNote": "上部深色体量取包围盒外轮廓，白色基座四面内缩 1.5m → 深色体量相对基座外挑 1.5m，表达实拍 exterior-2024.jpg 最显著的悬挑特征，同时不越出 OSM 地块。"
+  },
+  "shell": [
+    {
+      "step": "podium",
+      "module": "zsml_podium_stone",
+      "variant": "v1",
+      "rule": "ring-rows",
+      "ring": "podium-inset",
+      "y": 0.0,
+      "rows": 1,
+      "rowHeight": 7.54,
+      "sides": [
+        { "side": "east(+X 法线·长边沿 Z)", "length": 154.6, "count": 26, "scaleX": 0.9716 },
+        { "side": "west(−X 法线·长边沿 Z)", "length": 154.6, "count": 26, "scaleX": 0.9716 },
+        { "side": "south(−Z 法线·短边沿 X)", "length": 84.0, "count": 14, "scaleX": 0.9804 },
+        { "side": "north(+Z 法线·短边沿 X)", "length": 84.0, "count": 14, "scaleX": 0.9804 }
+      ],
+      "count": 80,
+      "moduleOrigin": "X 居中、Y=0 底、Z ±1.26（2.52m 厚墙板），贴内缩环中线摆放",
+      "note": "单件原生 6.12×7.54m，一件覆盖基座全高；四面内缩 1.5m 后周长 477.2m。"
+    },
+    {
+      "step": "louver",
+      "module": "zsml_facade_louver_panel",
+      "variant": "v1",
+      "rule": "band-rows",
+      "ring": "outer-bbox",
+      "yFrom": 7.54,
+      "bands": 20,
+      "bandPitch": 1.198,
+      "scaleY": 0.99833,
+      "skipCorners": 4.02,
+      "sides": [
+        { "side": "east(长边直线段·沿 Z)", "length": 149.56, "count": 50, "scaleX": 0.9971 },
+        { "side": "west(长边直线段·沿 Z)", "length": 149.56, "count": 50, "scaleX": 0.9971 },
+        { "side": "south(短边直线段·沿 X)", "length": 78.96, "count": 27, "scaleX": 0.9748 },
+        { "side": "north(短边直线段·沿 X)", "length": 78.96, "count": 27, "scaleX": 0.9748 }
+      ],
+      "perBand": 154,
+      "count": 3080,
+      "moduleOrigin": "X 居中、Y=0 底、Z 0..0.02（贴图薄板贴外墙面，正面朝外；W-018 由立体百叶改平面贴图）",
+      "note": "W-018：立体百叶 zsml_facade_louver（72 三角）换成贴图平面 zsml_facade_louver_panel（2 三角），单件三角 72→2，观感靠贴图条纹代替凹凸。直线段铺百叶、四角让位给 corner_curve（各角 4.02m 不铺）；每道一行、共 20 道；y_i = 7.54 + i×1.198。"
+    },
+    {
+      "step": "corner",
+      "module": "zsml_corner_curve",
+      "variant": "v1",
+      "rule": "corners-stacked",
+      "yFrom": 7.54,
+      "zoneHeight": 23.96,
+      "perCorner": 4,
+      "stackPitch": 5.99,
+      "scaleY": 0.99833,
+      "count": 16,
+      "moduleOrigin": "原生 bounds min=[0,0,0] max=[4.02,6,4.02]，原点在本件角点 → 摆放时向楼内偏移 +2.01/+2.01 使其居中于环角",
+      "note": "四角贯通上部体量（7.54→31.5m）。Lead 2026-12-09 复核后取方案 (b)：每角竖向叠 4 件原生 6m 弧段（4×6=24m，stackPitch=5.99、scaleY=0.99833 压入 23.96m），保持原生分段节奏；不用 4 件竖拉 4 倍的方案 (a)——水平分段细节会被拉稀 4 倍。规格里只有东南角是圆弧，按 Lead 指示四角统一（航拍四角均非直角）。"
+    },
+    {
+      "step": "entrance",
+      "module": "zsml_entrance",
+      "variant": "v1",
+      "rule": "points",
+      "y": 0.0,
+      "positions": [
+        { "side": "south(主入口，广场侧)", "along": 0.0, "yaw": "面南" },
+        { "side": "east(东门)", "along": 0.0, "yaw": "面东" },
+        { "side": "north(北门)", "along": 0.0, "yaw": "面北" }
+      ],
+      "count": 3,
+      "moduleOrigin": "X 居中、Y=0、Z −0.3..1.7（门斗向外凸出），贴基座内缩环，墙面局部重叠属有意（门斗包住基座窗带）",
+      "note": "任务书要求的 2–3 处取 3 处：主入口/东门/北门。朝向为名义罗盘（按 bbox 轴），精确朝向可对照 exterior-1.jpg 广场总平面图校准。"
+    },
+    {
+      "step": "roof",
+      "module": "zsml_roof_garden",
+      "variant": "v1",
+      "rule": "grid",
+      "y": 31.5,
+      "tile": 6.0,
+      "grid": { "alongZ": 27, "alongX": 15, "scaleAlongZ": 0.9728, "scaleAlongX": 0.9667 },
+      "count": 405,
+      "moduleOrigin": "平面居中、Y=0（种植池/光伏高出屋面 1.05m）",
+      "note": "27×15=405 件整铺 157.6×87m 屋顶。备选（Lead 决定）：单件放大到 20×20m 只需 8×5=40 件、省约 12.2 万三角，但种植池/光伏图案放大 3.3 倍失真；6m 原生平铺保留实拍细节且 405 件仍是一个 InstancedMesh。"
+    },
+    {
+      "step": "plaza",
+      "module": "zsml_plaza_paving",
+      "variant": "v1",
+      "rule": "grid-apron",
+      "y": 0.0,
+      "tile": 6.0,
+      "margin": 12.0,
+      "grid": { "alongZ": 31, "alongX": 19 },
+      "exclude": "格中心落在建筑包围盒(87×157.6, 内缩 0.05m)内者剔除",
+      "count": 225,
+      "moduleOrigin": "平面居中、Y=0（树池凸起 1.35m）",
+      "note": "楼四周 12m 裙边广场铺装+树池，589 格剔楼内 364 格剩 225 件。"
+    },
+    {
+      "step": "sign",
+      "module": "zsml_sign_corten",
+      "variant": "v1",
+      "rule": "points",
+      "y": 0.0,
+      "positions": [
+        { "where": "主入口广场（南侧裙边中带）", "offset": [0.0, -19.0] },
+        { "where": "东门侧（东侧裙边中带）", "offset": [19.0, 0.0] },
+        { "where": "北侧裙边西段", "offset": [-30.0, 19.0] }
+      ],
+      "count": 3,
+      "moduleOrigin": "Y=0、牌面法线朝外，offset 为相对楼中心的 [dx,dz]",
+      "note": "任务书 2–3 处取 3 处；实拍 exterior-1.jpg 广场总平面图牌为原型。"
+    }
+  ],
+  "interiorPlan": {
+    "wiring": "室内件走 zhongshan.json interiors[]（房间局部坐标），接线由 Lead 执行；interiors[0] 已挂本楼 62 条家具（zsml_book_row ×60 + zsml_stack_tall ×2）。本节只给分区依据，不产生外壳实例。",
+    "zones": [
+      {
+        "zone": "主阅读区（低层南翼）",
+        "refs": "规格 §2.1 reading-main.jpg",
+        "modules": ["zsml_stack_tall", "zsml_book_row", "zsml_chair_round", "zsml_table_drum", "zsml_floor_wood", "zsml_ceiling_spot", "zsml_curtain_wall"]
+      },
+      {
+        "zone": "中庭大台阶（北侧中庭）",
+        "refs": "规格 §2.2 interior-stairs.jpg",
+        "modules": ["zsml_stair_big", "zsml_atrium_col", "zsml_railing_glass", "zsml_locker", "zsml_sign_stand"]
+      },
+      {
+        "zone": "儿童区（低层东翼）",
+        "refs": "规格 §2.3 children-07.jpg",
+        "modules": ["zsml_stack_child", "zsml_book_child", "zsml_floor_child"]
+      }
+    ]
+  },
+  "budget": {
+    "unitTrianglesFrom": "registry.json modules[*].triangles",
+    "perModule": {
+      "zsml_podium_stone": { "count": 80, "unit": 264, "triangles": 21120 },
+      "zsml_facade_louver_panel": { "count": 3080, "unit": 2, "triangles": 6160 },
+      "zsml_corner_curve": { "count": 16, "unit": 228, "triangles": 3648 },
+      "zsml_entrance": { "count": 3, "unit": 144, "triangles": 432 },
+      "zsml_roof_garden": { "count": 405, "unit": 336, "triangles": 136080 },
+      "zsml_plaza_paving": { "count": 225, "unit": 88, "triangles": 19800 },
+      "zsml_sign_corten": { "count": 3, "unit": 62, "triangles": 186 }
+    },
+    "totalTriangles": 187426,
+    "drawCalls": 7,
+    "drawCallNote": "同模块实例合并为一个 InstancedMesh（variant 均 v1），drawCall = 模块种类数 7，与实例数 3812 无关",
+    "perfBudget": 12000000,
+    "perfSharePct": 3.36
+  },
+  "recommendation": {
+    "louverPanelModule": "建议（超出本任务写域，Lead 决定）：把 zsml_facade_louver 合成 3m 宽 × 20 道整片（3×23.96m），实例从 3,080 降到 200、三角从 22.2 万降到 1.44 万；代价是组件重做（W-008 产物）+ GLB 变大。当前 3,080 实例单 drawCall、40 万三角在 12M 预算内（3.34%），不阻塞。"
+  }
+}

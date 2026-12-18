@@ -1,0 +1,6209 @@
+{
+  "version": 2,
+  "generatedBy": "export_kit.py",
+  "modules": {
+    "facade_fin": {
+      "category": "facade",
+      "fits": [
+        "tower",
+        "office",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/facade_fin.png",
+      "file": {
+        "v1": "facade/facade_fin/v1.glb",
+        "v2": "facade/facade_fin/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -4.5,
+          -0.65,
+          0.0
+        ],
+        "max": [
+          4.5,
+          0.06,
+          9.0
+        ]
+      },
+      "materials": [
+        "MAT_0.24_0.25_0.26"
+      ],
+      "source": "KIT_facade_fin"
+    },
+    "shopfront_a": {
+      "category": "ground",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/shopfront_a.png",
+      "file": {
+        "v1": "ground/shopfront_a/v1.glb",
+        "v2": "ground/shopfront_a/v2.glb",
+        "v3": "ground/shopfront_a/v3.glb",
+        "v4": "ground/shopfront_a/v4.glb"
+      },
+      "variants": 4,
+      "triangles": 240,
+      "bounds": {
+        "min": [
+          -2.105,
+          -1.08,
+          0.0
+        ],
+        "max": [
+          2.105,
+          0.1,
+          3.56
+        ]
+      },
+      "materials": [
+        "MAT_0.09_0.10_0.11"
+      ],
+      "source": "KIT_shopfront_a"
+    },
+    "roof_ac": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/roof_ac.png",
+      "file": {
+        "v1": "roof/roof_ac/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 84,
+      "bounds": {
+        "min": [
+          -2.3,
+          -0.85,
+          0.0
+        ],
+        "max": [
+          2.3,
+          0.85,
+          1.29
+        ]
+      },
+      "materials": [
+        "MAT_0.46_0.48_0.50"
+      ],
+      "source": "KIT_roof_ac"
+    },
+    "roof_sign": {
+      "category": "roof",
+      "fits": [
+        "office",
+        "residential",
+        "urban_village",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/roof_sign.png",
+      "file": {
+        "v1": "roof/roof_sign/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 48,
+      "bounds": {
+        "min": [
+          -2.7,
+          -0.08,
+          0.0
+        ],
+        "max": [
+          2.95,
+          1.15,
+          3.05
+        ]
+      },
+      "materials": [
+        "MAT_0.72_0.52_0.24"
+      ],
+      "source": "KIT_roof_sign"
+    },
+    "roof_solar": {
+      "category": "roof",
+      "fits": [
+        "residential",
+        "industrial",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/roof_solar.png",
+      "file": {
+        "v1": "roof/roof_solar/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 28,
+      "bounds": {
+        "min": [
+          -1.7,
+          -2.0,
+          0.25
+        ],
+        "max": [
+          1.7,
+          2.0,
+          1.0
+        ]
+      },
+      "materials": [
+        "MAT_0.16_0.24_0.34"
+      ],
+      "source": "KIT_roof_solar"
+    },
+    "roof_stair": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/roof_stair.png",
+      "file": {
+        "v1": "roof/roof_stair/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -1.65,
+          -1.45,
+          0.0
+        ],
+        "max": [
+          1.65,
+          1.45,
+          3.03
+        ]
+      },
+      "materials": [
+        "MAT_0.58_0.59_0.60"
+      ],
+      "source": "KIT_roof_stair"
+    },
+    "roof_tank": {
+      "category": "roof",
+      "fits": [
+        "residential",
+        "urban_village",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/roof_tank.png",
+      "file": {
+        "v1": "roof/roof_tank/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 84,
+      "bounds": {
+        "min": [
+          -1.05,
+          -1.05,
+          0.0
+        ],
+        "max": [
+          1.05,
+          1.05,
+          1.93
+        ]
+      },
+      "materials": [
+        "MAT_0.70_0.71_0.70"
+      ],
+      "source": "KIT_roof_tank"
+    },
+    "bench": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/bench.png",
+      "variants": 1,
+      "triangles": 72,
+      "bounds": {
+        "min": [
+          -0.9,
+          -0.3,
+          0.0
+        ],
+        "max": [
+          0.9,
+          0.3,
+          0.93
+        ]
+      },
+      "materials": [
+        "CityKit_BenchWood"
+      ],
+      "source": "KIT_bench",
+      "file": {
+        "v1": "street/bench/v1.glb"
+      }
+    },
+    "bin": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/bin.png",
+      "variants": 4,
+      "triangles": 24,
+      "bounds": {
+        "min": [
+          -0.52,
+          -0.25,
+          0.0
+        ],
+        "max": [
+          0.52,
+          0.25,
+          0.9
+        ]
+      },
+      "materials": [
+        "CityKit_BinBrushed"
+      ],
+      "source": "KIT_bin",
+      "file": {
+        "v1": "street/bin/v1.glb",
+        "v2": "street/bin/v2.glb",
+        "v3": "street/bin/v3.glb",
+        "v4": "street/bin/v4.glb"
+      }
+    },
+    "crown_dome": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office",
+        "landmark"
+      ],
+      "budget": 800,
+      "preview": "catalog/crown_dome.png",
+      "file": {
+        "v1": "roof/crown_dome/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 34,
+      "bounds": {
+        "min": [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          1.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_crown_dome"
+    },
+    "crown_fin": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office",
+        "landmark"
+      ],
+      "budget": 800,
+      "preview": "catalog/crown_fin.png",
+      "file": {
+        "v1": "roof/crown_fin/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 6,
+      "bounds": {
+        "min": [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          1.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_crown_fin"
+    },
+    "crown_flat": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/crown_flat.png",
+      "file": {
+        "v1": "roof/crown_flat/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 10,
+      "bounds": {
+        "min": [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          1.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_crown_flat"
+    },
+    "crown_mast": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office",
+        "landmark"
+      ],
+      "budget": 800,
+      "preview": "catalog/crown_mast.png",
+      "file": {
+        "v1": "roof/crown_mast/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 10,
+      "bounds": {
+        "min": [
+          -0.09,
+          -0.09,
+          0.0
+        ],
+        "max": [
+          0.09,
+          0.09,
+          1.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_crown_mast"
+    },
+    "crown_pyramid": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office",
+        "landmark"
+      ],
+      "budget": 800,
+      "preview": "catalog/crown_pyramid.png",
+      "file": {
+        "v1": "roof/crown_pyramid/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 18,
+      "bounds": {
+        "min": [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          1.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_crown_pyramid"
+    },
+    "crown_slope": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office",
+        "landmark",
+        "residential",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/crown_slope.png",
+      "file": {
+        "v1": "roof/crown_slope/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 18,
+      "bounds": {
+        "min": [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          1.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_crown_slope"
+    },
+    "crown_spire": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office",
+        "landmark"
+      ],
+      "budget": 800,
+      "preview": "catalog/crown_spire.png",
+      "file": {
+        "v1": "roof/crown_spire/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 18,
+      "bounds": {
+        "min": [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          1.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_crown_spire"
+    },
+    "crown_step": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office",
+        "landmark",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/crown_step.png",
+      "file": {
+        "v1": "roof/crown_step/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 42,
+      "bounds": {
+        "min": [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          1.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_crown_step"
+    },
+    "hydrant": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/hydrant.png",
+      "file": {
+        "v1": "street/hydrant/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 86,
+      "bounds": {
+        "min": [
+          -0.22,
+          -0.14,
+          0.0
+        ],
+        "max": [
+          0.22,
+          0.14,
+          0.75
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_hydrant"
+    },
+    "lamp": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/lamp.png",
+      "file": {
+        "v1": "street/lamp/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 56,
+      "bounds": {
+        "min": [
+          -1.875,
+          -0.14,
+          0.0
+        ],
+        "max": [
+          0.07,
+          0.14,
+          8.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_lamp"
+    },
+    "pole": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/pole.png",
+      "file": {
+        "v1": "street/pole/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 128,
+      "bounds": {
+        "min": [
+          -0.9,
+          -0.16,
+          0.0
+        ],
+        "max": [
+          0.9,
+          0.16,
+          10.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_pole"
+    },
+    "tree": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/tree.png",
+      "file": {
+        "v1": "street/tree/v1.glb",
+        "v2": "street/tree/v2.glb",
+        "v3": "street/tree/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 320,
+      "bounds": {
+        "min": [
+          -2.711,
+          -2.313,
+          0.0
+        ],
+        "max": [
+          2.711,
+          2.313,
+          7.307
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.88"
+      ],
+      "source": "KIT_tree"
+    },
+    "tw_corner": {
+      "category": "facade",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 1200,
+      "preview": "catalog/tw_corner.png",
+      "file": {
+        "v1": "facade/tw_corner/v1.glb",
+        "v10": "facade/tw_corner/v10.glb",
+        "v11": "facade/tw_corner/v11.glb",
+        "v2": "facade/tw_corner/v2.glb"
+      },
+      "variants": 4,
+      "triangles": 40,
+      "bounds": {
+        "min": [
+          -0.3,
+          -1.0,
+          0.0
+        ],
+        "max": [
+          1.0,
+          0.3,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_corner"
+    },
+    "tw_crown_frame": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 800,
+      "preview": "catalog/tw_crown_frame.png",
+      "file": {
+        "v1": "roof/tw_crown_frame/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.4,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.4,
+          6.0
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_crown_frame"
+    },
+    "tw_curtain": {
+      "category": "facade",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 1200,
+      "preview": "catalog/tw_curtain.png",
+      "file": {
+        "v1": "facade/tw_curtain/v1.glb",
+        "v10": "facade/tw_curtain/v10.glb",
+        "v2": "facade/tw_curtain/v2.glb",
+        "v3": "facade/tw_curtain/v3.glb",
+        "v4": "facade/tw_curtain/v4.glb",
+        "v5": "facade/tw_curtain/v5.glb",
+        "v6": "facade/tw_curtain/v6.glb",
+        "v7": "facade/tw_curtain/v7.glb",
+        "v8": "facade/tw_curtain/v8.glb",
+        "v9": "facade/tw_curtain/v9.glb"
+      },
+      "variants": 10,
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.15,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.15,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_curtain"
+    },
+    "tw_fin_strip": {
+      "category": "facade",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 1200,
+      "preview": "catalog/tw_fin_strip.png",
+      "file": {
+        "v1": "facade/tw_fin_strip/v1.glb",
+        "v10": "facade/tw_fin_strip/v10.glb",
+        "v2": "facade/tw_fin_strip/v2.glb"
+      },
+      "variants": 3,
+      "triangles": 132,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.75,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.15,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_fin_strip"
+    },
+    "tw_lobby": {
+      "category": "ground",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 600,
+      "preview": "catalog/tw_lobby.png",
+      "file": {
+        "v1": "ground/tw_lobby/v1.glb",
+        "v2": "ground/tw_lobby/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 192,
+      "bounds": {
+        "min": [
+          -3.6,
+          -1.5,
+          0.0
+        ],
+        "max": [
+          3.6,
+          0.05,
+          8.4
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_lobby"
+    },
+    "tw_mech_band": {
+      "category": "facade",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 1200,
+      "preview": "catalog/tw_mech_band.png",
+      "file": {
+        "v1": "facade/tw_mech_band/v1.glb",
+        "v10": "facade/tw_mech_band/v10.glb"
+      },
+      "variants": 2,
+      "triangles": 204,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.2,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.2,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_mech_band"
+    },
+    "tw_parapet": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 800,
+      "preview": "catalog/tw_parapet.png",
+      "file": {
+        "v1": "roof/tw_parapet/v1.glb",
+        "v10": "roof/tw_parapet/v10.glb"
+      },
+      "variants": 2,
+      "triangles": 60,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.22,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.18,
+          1.6
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_parapet"
+    },
+    "tw_podium_glass": {
+      "category": "ground",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 600,
+      "preview": "catalog/tw_podium_glass.png",
+      "file": {
+        "v1": "ground/tw_podium_glass/v1.glb",
+        "v10": "ground/tw_podium_glass/v10.glb",
+        "v2": "ground/tw_podium_glass/v2.glb"
+      },
+      "variants": 3,
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.95,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.21,
+          5.0
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_podium_glass"
+    },
+    "tw_setback": {
+      "category": "structure",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 1200,
+      "preview": "catalog/tw_setback.png",
+      "file": {
+        "v1": "structure/tw_setback/v1.glb",
+        "v10": "structure/tw_setback/v10.glb",
+        "v2": "structure/tw_setback/v2.glb"
+      },
+      "variants": 3,
+      "triangles": 48,
+      "bounds": {
+        "min": [
+          -1.8,
+          -2.03,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.0,
+          0.6
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_setback"
+    },
+    "tw_spandrel": {
+      "category": "facade",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 1200,
+      "preview": "catalog/tw_spandrel.png",
+      "file": {
+        "v1": "facade/tw_spandrel/v1.glb",
+        "v10": "facade/tw_spandrel/v10.glb",
+        "v2": "facade/tw_spandrel/v2.glb"
+      },
+      "variants": 3,
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.2,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.15,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_spandrel"
+    },
+    "tw_balcony_office": {
+      "category": "facade",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 1200,
+      "preview": "catalog/tw_balcony_office.png",
+      "file": {
+        "v1": "facade/tw_balcony_office/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 120,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.16,
+          0.0
+        ],
+        "max": [
+          1.8,
+          1.35,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_balcony_office"
+    },
+    "tw_band": {
+      "category": "facade",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 1200,
+      "preview": "catalog/tw_band.png",
+      "file": {
+        "v1": "facade/tw_band/v1.glb",
+        "v2": "facade/tw_band/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 108,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.17,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.15,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_band"
+    },
+    "tw_entrance_canopy": {
+      "category": "ground",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 600,
+      "preview": "catalog/tw_entrance_canopy.png",
+      "file": {
+        "v1": "ground/tw_entrance_canopy/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 72,
+      "bounds": {
+        "min": [
+          -3.6,
+          -3.89,
+          0.0
+        ],
+        "max": [
+          3.6,
+          0.2,
+          4.35
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_entrance_canopy"
+    },
+    "tw_helipad": {
+      "category": "roof",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 800,
+      "preview": "catalog/tw_helipad.png",
+      "file": {
+        "v1": "roof/tw_helipad/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 408,
+      "bounds": {
+        "min": [
+          -9.0,
+          -9.0,
+          0.0
+        ],
+        "max": [
+          9.0,
+          9.0,
+          0.44
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_helipad"
+    },
+    "tw_vertical": {
+      "category": "facade",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 1200,
+      "preview": "catalog/tw_vertical.png",
+      "file": {
+        "v1": "facade/tw_vertical/v1.glb",
+        "v2": "facade/tw_vertical/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 84,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.5,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.15,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_vertical"
+    },
+    "uv_balcony": {
+      "category": "facade",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/uv_balcony.png",
+      "file": {
+        "v1": "facade/uv_balcony/v1.glb",
+        "v2": "facade/uv_balcony/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 144,
+      "bounds": {
+        "min": [
+          -1.5,
+          -0.767,
+          0.0
+        ],
+        "max": [
+          1.5,
+          0.14,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityVillage_MatteVertex"
+      ],
+      "source": "KIT_uv_balcony"
+    },
+    "uv_blank": {
+      "category": "facade",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/uv_blank.png",
+      "file": {
+        "v1": "facade/uv_blank/v1.glb",
+        "v2": "facade/uv_blank/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 80,
+      "bounds": {
+        "min": [
+          -1.5,
+          -0.215,
+          0.0
+        ],
+        "max": [
+          1.5,
+          0.14,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityVillage_MatteVertex"
+      ],
+      "source": "KIT_uv_blank"
+    },
+    "uv_roof_shed": {
+      "category": "roof",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/uv_roof_shed.png",
+      "file": {
+        "v1": "roof/uv_roof_shed/v1.glb",
+        "v2": "roof/uv_roof_shed/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 132,
+      "bounds": {
+        "min": [
+          -1.575,
+          -1.075,
+          0.0
+        ],
+        "max": [
+          1.575,
+          1.275,
+          2.36
+        ]
+      },
+      "materials": [
+        "CityVillage_MatteVertex"
+      ],
+      "source": "KIT_uv_roof_shed"
+    },
+    "uv_roof_tank": {
+      "category": "roof",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/uv_roof_tank.png",
+      "file": {
+        "v1": "roof/uv_roof_tank/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 132,
+      "bounds": {
+        "min": [
+          -0.75,
+          -0.75,
+          0.0
+        ],
+        "max": [
+          0.75,
+          0.75,
+          2.08
+        ]
+      },
+      "materials": [
+        "CityVillage_MatteVertex"
+      ],
+      "source": "KIT_uv_roof_tank"
+    },
+    "uv_shop": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/uv_shop.png",
+      "file": {
+        "v1": "ground/uv_shop/v1.glb",
+        "v2": "ground/uv_shop/v2.glb",
+        "v3": "ground/uv_shop/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 180,
+      "bounds": {
+        "min": [
+          -1.5,
+          -0.32,
+          0.0
+        ],
+        "max": [
+          1.5,
+          0.14,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityVillage_MatteVertex"
+      ],
+      "source": "KIT_uv_shop"
+    },
+    "uv_stair_door": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/uv_stair_door.png",
+      "file": {
+        "v1": "ground/uv_stair_door/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 108,
+      "bounds": {
+        "min": [
+          -1.5,
+          -0.37,
+          0.0
+        ],
+        "max": [
+          1.5,
+          0.17,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityVillage_MatteVertex"
+      ],
+      "source": "KIT_uv_stair_door"
+    },
+    "uv_window": {
+      "category": "facade",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/uv_window.png",
+      "file": {
+        "v1": "facade/uv_window/v1.glb",
+        "v2": "facade/uv_window/v2.glb",
+        "v3": "facade/uv_window/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 180,
+      "bounds": {
+        "min": [
+          -1.5,
+          -0.24,
+          0.0
+        ],
+        "max": [
+          1.5,
+          0.14,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityVillage_MatteVertex"
+      ],
+      "source": "KIT_uv_window"
+    },
+    "uv_window_ac": {
+      "category": "facade",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/uv_window_ac.png",
+      "file": {
+        "v1": "facade/uv_window_ac/v1.glb",
+        "v2": "facade/uv_window_ac/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 216,
+      "bounds": {
+        "min": [
+          -1.5,
+          -0.41,
+          0.0
+        ],
+        "max": [
+          1.5,
+          0.14,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityVillage_MatteVertex"
+      ],
+      "source": "KIT_uv_window_ac"
+    },
+    "uv_wire": {
+      "category": "street",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/uv_wire.png",
+      "file": {
+        "v1": "street/uv_wire/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 192,
+      "bounds": {
+        "min": [
+          -1.502,
+          -0.06,
+          -0.22
+        ],
+        "max": [
+          1.502,
+          0.11,
+          0.13
+        ]
+      },
+      "materials": [
+        "CityVillage_MatteVertex"
+      ],
+      "source": "KIT_uv_wire"
+    },
+    "tw_curtain_x3": {
+      "category": "facade",
+      "fits": [
+        "tower",
+        "office"
+      ],
+      "budget": 1200,
+      "preview": "catalog/tw_curtain_x3.png",
+      "file": {
+        "v1": "facade/tw_curtain_x3/v1.glb",
+        "v10": "facade/tw_curtain_x3/v10.glb",
+        "v2": "facade/tw_curtain_x3/v2.glb",
+        "v3": "facade/tw_curtain_x3/v3.glb"
+      },
+      "variants": 4,
+      "triangles": 18,
+      "bounds": {
+        "min": [
+          -5.4,
+          -0.004,
+          0.0
+        ],
+        "max": [
+          5.4,
+          0.0,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_tw_curtain_x3"
+    },
+    "of_desk": {
+      "category": "ground",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/of_desk.png",
+      "file": {
+        "v1": "interior/of_desk/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 86,
+      "bounds": {
+        "min": [
+          -0.75,
+          0.0,
+          -0.38
+        ],
+        "max": [
+          0.75,
+          1.31,
+          0.375
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_of_desk"
+    },
+    "of_chair": {
+      "category": "ground",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/of_chair.png",
+      "file": {
+        "v1": "interior/of_chair/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 60,
+      "bounds": {
+        "min": [
+          -0.31,
+          0.005,
+          -0.31
+        ],
+        "max": [
+          0.31,
+          0.97,
+          0.31
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_of_chair"
+    },
+    "of_meeting": {
+      "category": "ground",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/of_meeting.png",
+      "file": {
+        "v1": "interior/of_meeting/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 240,
+      "bounds": {
+        "min": [
+          -1.2,
+          0.0,
+          -1.125
+        ],
+        "max": [
+          1.2,
+          1.7,
+          1.08
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_of_meeting"
+    },
+    "of_pantry": {
+      "category": "ground",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/of_pantry.png",
+      "file": {
+        "v1": "interior/of_pantry/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 84,
+      "bounds": {
+        "min": [
+          -1.1,
+          0.0,
+          -0.4
+        ],
+        "max": [
+          1.92,
+          1.93,
+          0.325
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_of_pantry"
+    },
+    "of_elevator": {
+      "category": "ground",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/of_elevator.png",
+      "file": {
+        "v1": "interior/of_elevator/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 132,
+      "bounds": {
+        "min": [
+          -2.04,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          2.32,
+          2.56,
+          0.07
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_of_elevator"
+    },
+    "rs_ac_louver": {
+      "category": "facade",
+      "fits": [
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/rs_ac_louver.png",
+      "file": {
+        "v1": "facade/rs_ac_louver/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 168,
+      "bounds": {
+        "min": [
+          -1.65,
+          -0.655,
+          0.0
+        ],
+        "max": [
+          1.65,
+          0.12,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityResidential_MatteVertex"
+      ],
+      "source": "KIT_rs_ac_louver"
+    },
+    "rs_balcony": {
+      "category": "facade",
+      "fits": [
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/rs_balcony.png",
+      "file": {
+        "v1": "facade/rs_balcony/v1.glb",
+        "v2": "facade/rs_balcony/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 108,
+      "bounds": {
+        "min": [
+          -1.65,
+          -1.12,
+          0.0
+        ],
+        "max": [
+          1.65,
+          0.12,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityResidential_MatteVertex"
+      ],
+      "source": "KIT_rs_balcony"
+    },
+    "rs_base": {
+      "category": "ground",
+      "fits": [
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/rs_base.png",
+      "file": {
+        "v1": "ground/rs_base/v1.glb",
+        "v2": "ground/rs_base/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 60,
+      "bounds": {
+        "min": [
+          -1.65,
+          -0.35,
+          0.0
+        ],
+        "max": [
+          1.65,
+          0.75,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityResidential_MatteVertex"
+      ],
+      "source": "KIT_rs_base"
+    },
+    "rs_bay": {
+      "category": "facade",
+      "fits": [
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/rs_bay.png",
+      "file": {
+        "v1": "facade/rs_bay/v1.glb",
+        "v2": "facade/rs_bay/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 132,
+      "bounds": {
+        "min": [
+          -1.65,
+          -0.82,
+          0.0
+        ],
+        "max": [
+          1.65,
+          0.12,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityResidential_MatteVertex"
+      ],
+      "source": "KIT_rs_bay"
+    },
+    "rs_core": {
+      "category": "facade",
+      "fits": [
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/rs_core.png",
+      "file": {
+        "v1": "facade/rs_core/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 84,
+      "bounds": {
+        "min": [
+          -1.65,
+          -0.23,
+          0.0
+        ],
+        "max": [
+          1.65,
+          0.12,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityResidential_MatteVertex"
+      ],
+      "source": "KIT_rs_core"
+    },
+    "rs_entry": {
+      "category": "ground",
+      "fits": [
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/rs_entry.png",
+      "file": {
+        "v1": "ground/rs_entry/v1.glb",
+        "v2": "ground/rs_entry/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 132,
+      "bounds": {
+        "min": [
+          -1.7,
+          -1.455,
+          -0.02
+        ],
+        "max": [
+          1.7,
+          0.15,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityResidential_MatteVertex"
+      ],
+      "source": "KIT_rs_entry"
+    },
+    "rs_lift_room": {
+      "category": "roof",
+      "fits": [
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/rs_lift_room.png",
+      "file": {
+        "v1": "roof/rs_lift_room/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -1.5,
+          -1.2,
+          0.0
+        ],
+        "max": [
+          1.5,
+          1.6,
+          2.93
+        ]
+      },
+      "materials": [
+        "CityResidential_MatteVertex"
+      ],
+      "source": "KIT_rs_lift_room"
+    },
+    "rs_roof_frame": {
+      "category": "roof",
+      "fits": [
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/rs_roof_frame.png",
+      "file": {
+        "v1": "roof/rs_roof_frame/v1.glb",
+        "v2": "roof/rs_roof_frame/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 144,
+      "bounds": {
+        "min": [
+          -1.65,
+          -1.4,
+          0.0
+        ],
+        "max": [
+          1.65,
+          1.4,
+          2.26
+        ]
+      },
+      "materials": [
+        "CityResidential_MatteVertex"
+      ],
+      "source": "KIT_rs_roof_frame"
+    },
+    "rs_window": {
+      "category": "facade",
+      "fits": [
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/rs_window.png",
+      "file": {
+        "v1": "facade/rs_window/v1.glb",
+        "v2": "facade/rs_window/v2.glb",
+        "v3": "facade/rs_window/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -1.65,
+          -0.26,
+          0.0
+        ],
+        "max": [
+          1.65,
+          0.12,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityResidential_MatteVertex"
+      ],
+      "source": "KIT_rs_window"
+    },
+    "lm_pafc_pillar": {
+      "category": "landmark",
+      "fits": [
+        "landmark"
+      ],
+      "budget": 400000,
+      "preview": "catalog/lm_pafc_pillar.png",
+      "file": {
+        "v1": "landmark/pafc/lm_pafc_pillar/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 52,
+      "bounds": {
+        "min": [
+          -1.83,
+          -1.83,
+          0.0
+        ],
+        "max": [
+          1.83,
+          1.83,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_lm_pafc_pillar"
+    },
+    "lm_pafc_taper": {
+      "category": "landmark",
+      "fits": [
+        "landmark"
+      ],
+      "budget": 400000,
+      "preview": "catalog/lm_pafc_taper.png",
+      "file": {
+        "v1": "landmark/pafc/lm_pafc_taper/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.01,
+          0.0
+        ],
+        "max": [
+          1.8,
+          3.6,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_lm_pafc_taper"
+    },
+    "lm_pafc_spire": {
+      "category": "landmark",
+      "fits": [
+        "landmark"
+      ],
+      "budget": 400000,
+      "preview": "catalog/lm_pafc_spire.png",
+      "file": {
+        "v1": "landmark/pafc/lm_pafc_spire/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 84,
+      "bounds": {
+        "min": [
+          -21.6,
+          -21.6,
+          0.0
+        ],
+        "max": [
+          21.6,
+          21.6,
+          50.0
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_lm_pafc_spire"
+    },
+    "in_dock": {
+      "category": "ground",
+      "fits": [
+        "industrial",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/in_dock.png",
+      "file": {
+        "v1": "ground/in_dock/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 324,
+      "bounds": {
+        "min": [
+          -3.0,
+          -2.05,
+          0.0
+        ],
+        "max": [
+          3.0,
+          0.32,
+          6.0
+        ]
+      },
+      "materials": [
+        "CityIndustrial_MatteVertex"
+      ],
+      "source": "KIT_in_dock"
+    },
+    "in_roof_vent": {
+      "category": "roof",
+      "fits": [
+        "industrial",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/in_roof_vent.png",
+      "file": {
+        "v1": "roof/in_roof_vent/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 204,
+      "bounds": {
+        "min": [
+          -0.86,
+          -0.86,
+          0.0
+        ],
+        "max": [
+          0.86,
+          0.86,
+          2.29
+        ]
+      },
+      "materials": [
+        "CityIndustrial_MatteVertex"
+      ],
+      "source": "KIT_in_roof_vent"
+    },
+    "in_signboard": {
+      "category": "roof",
+      "fits": [
+        "industrial",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/in_signboard.png",
+      "file": {
+        "v1": "roof/in_signboard/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 204,
+      "bounds": {
+        "min": [
+          -3.68,
+          -0.51,
+          3.99
+        ],
+        "max": [
+          3.68,
+          -0.07,
+          6.01
+        ]
+      },
+      "materials": [
+        "CityIndustrial_MatteVertex"
+      ],
+      "source": "KIT_in_signboard"
+    },
+    "in_stair_tower": {
+      "category": "structure",
+      "fits": [
+        "industrial",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/in_stair_tower.png",
+      "file": {
+        "v1": "structure/in_stair_tower/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 396,
+      "bounds": {
+        "min": [
+          -1.82,
+          -1.85,
+          0.0
+        ],
+        "max": [
+          1.82,
+          1.82,
+          13.3
+        ]
+      },
+      "materials": [
+        "CityIndustrial_MatteVertex"
+      ],
+      "source": "KIT_in_stair_tower"
+    },
+    "in_wall": {
+      "category": "facade",
+      "fits": [
+        "industrial",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/in_wall.png",
+      "file": {
+        "v1": "facade/in_wall/v1.glb",
+        "v2": "facade/in_wall/v2.glb",
+        "v3": "facade/in_wall/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 192,
+      "bounds": {
+        "min": [
+          -3.0,
+          -0.17,
+          0.0
+        ],
+        "max": [
+          3.0,
+          0.13,
+          6.0
+        ]
+      },
+      "materials": [
+        "CityIndustrial_MatteVertex"
+      ],
+      "source": "KIT_in_wall"
+    },
+    "in_window_strip": {
+      "category": "facade",
+      "fits": [
+        "industrial",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/in_window_strip.png",
+      "file": {
+        "v1": "facade/in_window_strip/v1.glb",
+        "v2": "facade/in_window_strip/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 192,
+      "bounds": {
+        "min": [
+          -3.0,
+          -0.21,
+          0.0
+        ],
+        "max": [
+          3.0,
+          0.13,
+          6.0
+        ]
+      },
+      "materials": [
+        "CityIndustrial_MatteVertex"
+      ],
+      "source": "KIT_in_window_strip"
+    },
+    "of_window": {
+      "category": "ground",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/of_window.png",
+      "file": {
+        "v1": "interior/of_window/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 4,
+      "bounds": {
+        "min": [
+          -0.8,
+          0.0,
+          0.0
+        ],
+        "max": [
+          0.8,
+          2.8,
+          0.001
+        ]
+      },
+      "materials": [
+        "CityKit_WindowVertex"
+      ],
+      "source": "KIT_of_window"
+    },
+    "of_bed": {
+      "category": "ground",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/of_bed.png",
+      "file": {
+        "v1": "interior/of_bed/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 48,
+      "bounds": {
+        "min": [
+          -1.0,
+          0.0,
+          -0.6
+        ],
+        "max": [
+          1.0,
+          1.2,
+          0.6
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_of_bed"
+    },
+    "cv_colonnade": {
+      "category": "structure",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/cv_colonnade.png",
+      "file": {
+        "v1": "structure/cv_colonnade/v1.glb",
+        "v2": "structure/cv_colonnade/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 288,
+      "bounds": {
+        "min": [
+          -3.16,
+          -0.56,
+          0.0
+        ],
+        "max": [
+          3.16,
+          0.52,
+          5.52
+        ]
+      },
+      "materials": [
+        "CityCivic_MatteVertex"
+      ],
+      "source": "KIT_cv_colonnade"
+    },
+    "cv_flagpole": {
+      "category": "street",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/cv_flagpole.png",
+      "file": {
+        "v1": "street/cv_flagpole/v1.glb",
+        "v2": "street/cv_flagpole/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 240,
+      "bounds": {
+        "min": [
+          -3.04,
+          -0.26,
+          0.0
+        ],
+        "max": [
+          2.26,
+          0.26,
+          9.36
+        ]
+      },
+      "materials": [
+        "CityCivic_MatteVertex"
+      ],
+      "source": "KIT_cv_flagpole"
+    },
+    "cv_glass_hall": {
+      "category": "ground",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/cv_glass_hall.png",
+      "file": {
+        "v1": "ground/cv_glass_hall/v1.glb",
+        "v2": "ground/cv_glass_hall/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 216,
+      "bounds": {
+        "min": [
+          -3.06,
+          -0.35,
+          0.0
+        ],
+        "max": [
+          3.06,
+          0.21,
+          5.4
+        ]
+      },
+      "materials": [
+        "CityCivic_MatteVertex"
+      ],
+      "source": "KIT_cv_glass_hall"
+    },
+    "cv_school_window": {
+      "category": "facade",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/cv_school_window.png",
+      "file": {
+        "v1": "facade/cv_school_window/v1.glb",
+        "v2": "facade/cv_school_window/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 204,
+      "bounds": {
+        "min": [
+          -3.06,
+          -0.38,
+          0.0
+        ],
+        "max": [
+          3.06,
+          0.12,
+          3.6
+        ]
+      },
+      "materials": [
+        "CityCivic_MatteVertex"
+      ],
+      "source": "KIT_cv_school_window"
+    },
+    "cv_steps": {
+      "category": "ground",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/cv_steps.png",
+      "file": {
+        "v1": "ground/cv_steps/v1.glb",
+        "v2": "ground/cv_steps/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 84,
+      "bounds": {
+        "min": [
+          -3.0,
+          -2.01,
+          0.0
+        ],
+        "max": [
+          3.0,
+          2.01,
+          1.2
+        ]
+      },
+      "materials": [
+        "CityCivic_MatteVertex"
+      ],
+      "source": "KIT_cv_steps"
+    },
+    "lm_pafc_mullion": {
+      "category": "landmark",
+      "fits": [
+        "landmark"
+      ],
+      "budget": 400000,
+      "preview": "catalog/lm_pafc_mullion.png",
+      "file": {
+        "v1": "landmark/pafc/lm_pafc_mullion/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 12,
+      "bounds": {
+        "min": [
+          -0.06,
+          0.06,
+          0.0
+        ],
+        "max": [
+          0.06,
+          0.3,
+          4.2
+        ]
+      },
+      "materials": [
+        "CityTower_MatteVertex"
+      ],
+      "source": "KIT_lm_pafc_mullion"
+    },
+    "of_bank": {
+      "category": "ground",
+      "fits": [
+        "office",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/of_bank.png",
+      "file": {
+        "v1": "ground/of_bank/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 132,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.7,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.17,
+          3.8
+        ]
+      },
+      "materials": [
+        "CityOffice_MatteVertex"
+      ],
+      "source": "KIT_of_bank"
+    },
+    "of_billboard": {
+      "category": "roof",
+      "fits": [
+        "office",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/of_billboard.png",
+      "file": {
+        "v1": "roof/of_billboard/v1.glb",
+        "v2": "roof/of_billboard/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 120,
+      "bounds": {
+        "min": [
+          -1.88,
+          -0.135,
+          0.0
+        ],
+        "max": [
+          1.88,
+          0.37,
+          3.82
+        ]
+      },
+      "materials": [
+        "CityOffice_MatteVertex"
+      ],
+      "source": "KIT_of_billboard"
+    },
+    "of_glass_mid": {
+      "category": "facade",
+      "fits": [
+        "office",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/of_glass_mid.png",
+      "file": {
+        "v1": "facade/of_glass_mid/v1.glb",
+        "v2": "facade/of_glass_mid/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 132,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.24,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.09,
+          3.8
+        ]
+      },
+      "materials": [
+        "CityOffice_MatteVertex"
+      ],
+      "source": "KIT_of_glass_mid"
+    },
+    "of_parapet": {
+      "category": "roof",
+      "fits": [
+        "office",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/of_parapet.png",
+      "file": {
+        "v1": "roof/of_parapet/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -1.86,
+          -0.2,
+          0.0
+        ],
+        "max": [
+          1.86,
+          0.2,
+          0.96
+        ]
+      },
+      "materials": [
+        "CityOffice_MatteVertex"
+      ],
+      "source": "KIT_of_parapet"
+    },
+    "of_punch": {
+      "category": "facade",
+      "fits": [
+        "office",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/of_punch.png",
+      "file": {
+        "v1": "facade/of_punch/v1.glb",
+        "v2": "facade/of_punch/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.26,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.12,
+          3.8
+        ]
+      },
+      "materials": [
+        "CityOffice_MatteVertex"
+      ],
+      "source": "KIT_of_punch"
+    },
+    "of_ribbon": {
+      "category": "facade",
+      "fits": [
+        "office",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/of_ribbon.png",
+      "file": {
+        "v1": "facade/of_ribbon/v1.glb",
+        "v2": "facade/of_ribbon/v2.glb",
+        "v3": "facade/of_ribbon/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 108,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.26,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.12,
+          3.8
+        ]
+      },
+      "materials": [
+        "CityOffice_MatteVertex"
+      ],
+      "source": "KIT_of_ribbon"
+    },
+    "of_shop": {
+      "category": "ground",
+      "fits": [
+        "office",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/of_shop.png",
+      "file": {
+        "v1": "ground/of_shop/v1.glb",
+        "v2": "ground/of_shop/v2.glb",
+        "v3": "ground/of_shop/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 120,
+      "bounds": {
+        "min": [
+          -1.8,
+          -0.87,
+          0.0
+        ],
+        "max": [
+          1.8,
+          0.15,
+          3.8
+        ]
+      },
+      "materials": [
+        "CityOffice_MatteVertex"
+      ],
+      "source": "KIT_of_shop"
+    },
+    "cs_arcade": {
+      "category": "ground",
+      "fits": [
+        "residential",
+        "urban_village",
+        "office",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/cs_arcade.png",
+      "file": {
+        "v1": "ground/cs_arcade/v1.glb",
+        "v2": "ground/cs_arcade/v2.glb",
+        "v3": "ground/cs_arcade/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 156,
+      "bounds": {
+        "min": [
+          -1.88,
+          -1.2,
+          0.0
+        ],
+        "max": [
+          1.88,
+          1.2,
+          4.6
+        ]
+      },
+      "materials": [
+        "CityKit_CsArcade"
+      ],
+      "source": "KIT_cs_arcade"
+    },
+    "cs_awning": {
+      "category": "ground",
+      "fits": [
+        "residential",
+        "urban_village",
+        "office",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/cs_awning.png",
+      "file": {
+        "v1": "ground/cs_awning/v1.glb",
+        "v2": "ground/cs_awning/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 84,
+      "bounds": {
+        "min": [
+          -1.575,
+          -0.09,
+          2.1
+        ],
+        "max": [
+          1.575,
+          1.34,
+          2.855
+        ]
+      },
+      "materials": [
+        "CityKit_CsAwning"
+      ],
+      "source": "KIT_cs_awning"
+    },
+    "cs_shop_sign": {
+      "category": "ground",
+      "fits": [
+        "residential",
+        "urban_village",
+        "office",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/cs_shop_sign.png",
+      "file": {
+        "v1": "ground/cs_shop_sign/v1.glb",
+        "v2": "ground/cs_shop_sign/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 120,
+      "bounds": {
+        "min": [
+          -1.525,
+          -0.175,
+          2.675
+        ],
+        "max": [
+          1.66,
+          0.27,
+          4.225
+        ]
+      },
+      "materials": [
+        "CityKit_CsShopSign"
+      ],
+      "source": "KIT_cs_shop_sign"
+    },
+    "cs_shutter": {
+      "category": "ground",
+      "fits": [
+        "residential",
+        "urban_village",
+        "office",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/cs_shutter.png",
+      "file": {
+        "v1": "ground/cs_shutter/v1.glb",
+        "v2": "ground/cs_shutter/v2.glb",
+        "v3": "ground/cs_shutter/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 12,
+      "bounds": {
+        "min": [
+          -1.59,
+          -0.06,
+          0.0
+        ],
+        "max": [
+          1.59,
+          0.22,
+          3.1
+        ]
+      },
+      "materials": [
+        "CityKit_ShutterLamella",
+        "CityKit_ShutterFrameDark",
+        "CityKit_ShutterSill",
+        "CityKit_ShutterLintel"
+      ],
+      "source": "KIT_cs_shutter"
+    },
+    "cs_upper_window": {
+      "category": "facade",
+      "fits": [
+        "residential",
+        "urban_village",
+        "office",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/cs_upper_window.png",
+      "file": {
+        "v1": "facade/cs_upper_window/v1.glb",
+        "v2": "facade/cs_upper_window/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 96,
+      "bounds": {
+        "min": [
+          -1.01,
+          -0.29,
+          0.36
+        ],
+        "max": [
+          1.01,
+          0.09,
+          2.51
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_cs_upper_window"
+    },
+    "or_balcony": {
+      "category": "facade",
+      "fits": [
+        "residential",
+        "urban_village",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/or_balcony.png",
+      "file": {
+        "v1": "facade/or_balcony/v1.glb",
+        "v2": "facade/or_balcony/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 276,
+      "bounds": {
+        "min": [
+          -1.5,
+          -1.08,
+          0.0
+        ],
+        "max": [
+          1.5,
+          0.12,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.94"
+      ],
+      "source": "KIT_or_balcony"
+    },
+    "or_roof_tank": {
+      "category": "roof",
+      "fits": [
+        "residential",
+        "urban_village",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/or_roof_tank.png",
+      "file": {
+        "v1": "roof/or_roof_tank/v1.glb",
+        "v2": "roof/or_roof_tank/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 264,
+      "bounds": {
+        "min": [
+          -0.76,
+          -0.73,
+          0.0
+        ],
+        "max": [
+          0.76,
+          0.73,
+          1.87
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.94"
+      ],
+      "source": "KIT_or_roof_tank"
+    },
+    "or_stair_window": {
+      "category": "facade",
+      "fits": [
+        "residential",
+        "urban_village",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/or_stair_window.png",
+      "file": {
+        "v1": "facade/or_stair_window/v1.glb",
+        "v2": "facade/or_stair_window/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 252,
+      "bounds": {
+        "min": [
+          -1.5,
+          -0.33,
+          0.0
+        ],
+        "max": [
+          1.5,
+          0.12,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.94"
+      ],
+      "source": "KIT_or_stair_window"
+    },
+    "or_wall": {
+      "category": "facade",
+      "fits": [
+        "residential",
+        "urban_village",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/or_wall.png",
+      "file": {
+        "v1": "facade/or_wall/v1.glb",
+        "v2": "facade/or_wall/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 468,
+      "bounds": {
+        "min": [
+          -1.5,
+          -0.2,
+          0.0
+        ],
+        "max": [
+          1.5,
+          0.12,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.94"
+      ],
+      "source": "KIT_or_wall"
+    },
+    "or_window": {
+      "category": "facade",
+      "fits": [
+        "residential",
+        "urban_village",
+        "generic"
+      ],
+      "budget": 1200,
+      "preview": "catalog/or_window.png",
+      "file": {
+        "v1": "facade/or_window/v1.glb",
+        "v2": "facade/or_window/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 288,
+      "bounds": {
+        "min": [
+          -1.5,
+          -0.34,
+          0.0
+        ],
+        "max": [
+          1.5,
+          0.12,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.94"
+      ],
+      "source": "KIT_or_window"
+    },
+    "st2_bike": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/st2_bike.png",
+      "file": {
+        "v1": "street/st2_bike/v1.glb",
+        "v2": "street/st2_bike/v2.glb",
+        "v3": "street/st2_bike/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 480,
+      "bounds": {
+        "min": [
+          -0.27,
+          0.0,
+          -0.89
+        ],
+        "max": [
+          0.27,
+          1.067,
+          0.89
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_st2_bike"
+    },
+    "st2_bus_stop": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/st2_bus_stop.png",
+      "file": {
+        "v1": "street/st2_bus_stop/v1.glb",
+        "v2": "street/st2_bus_stop/v2.glb",
+        "v3": "street/st2_bus_stop/v3.glb",
+        "v4": "street/st2_bus_stop/v4.glb",
+        "v5": "street/st2_bus_stop/v5.glb",
+        "v6": "street/st2_bus_stop/v6.glb"
+      },
+      "variants": 6,
+      "triangles": 346,
+      "bounds": {
+        "min": [
+          -2.7,
+          -0.981,
+          0.0
+        ],
+        "max": [
+          2.7,
+          0.981,
+          2.8
+        ]
+      },
+      "materials": [
+        "CityKit_BusStopAd_v1",
+        "CityKit_BusStopAd_v2",
+        "CityKit_BusStopAd_v3",
+        "CityKit_BusStopAd_v4",
+        "CityKit_BusStopAd_v5",
+        "CityKit_BusStopAd_v6"
+      ],
+      "source": "KIT_st2_bus_stop"
+    },
+    "st2_metro_entrance": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/st2_metro_entrance.png",
+      "file": {
+        "v1": "street/st2_metro_entrance/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 408,
+      "bounds": {
+        "min": [
+          -3.1,
+          0.0,
+          -2.1
+        ],
+        "max": [
+          3.1,
+          3.51,
+          2.1
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_st2_metro_entrance"
+    },
+    "st2_railing": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/st2_railing.png",
+      "file": {
+        "v1": "street/st2_railing/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 252,
+      "bounds": {
+        "min": [
+          -2.12,
+          0.0,
+          -0.1
+        ],
+        "max": [
+          2.12,
+          1.12,
+          0.1
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_st2_railing"
+    },
+    "st2_street_sign": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/st2_street_sign.png",
+      "file": {
+        "v1": "street/st2_street_sign/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 176,
+      "bounds": {
+        "min": [
+          -1.7,
+          0.0,
+          -0.172
+        ],
+        "max": [
+          1.7,
+          5.88,
+          0.172
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_st2_street_sign"
+    },
+    "st2_traffic_light": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "industrial",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/st2_traffic_light.png",
+      "file": {
+        "v1": "street/st2_traffic_light/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 292,
+      "bounds": {
+        "min": [
+          -1.635,
+          0.0,
+          -0.48
+        ],
+        "max": [
+          1.635,
+          5.4,
+          0.48
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_st2_traffic_light"
+    },
+    "gr_banyan": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/gr_banyan.png",
+      "file": {
+        "v1": "street/gr_banyan/v1.glb",
+        "v2": "street/gr_banyan/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 400,
+      "bounds": {
+        "min": [
+          -3.05,
+          0.0,
+          -3.279
+        ],
+        "max": [
+          3.05,
+          6.3,
+          3.279
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.94"
+      ],
+      "source": "KIT_gr_banyan"
+    },
+    "gr_bauhinia": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/gr_bauhinia.png",
+      "file": {
+        "v1": "street/gr_bauhinia/v1.glb",
+        "v2": "street/gr_bauhinia/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 396,
+      "bounds": {
+        "min": [
+          -2.5,
+          0.0,
+          -1.625
+        ],
+        "max": [
+          2.5,
+          5.35,
+          1.625
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.94"
+      ],
+      "source": "KIT_gr_bauhinia"
+    },
+    "gr_palm": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/gr_palm.png",
+      "file": {
+        "v1": "street/gr_palm/v1.glb",
+        "v2": "street/gr_palm/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 384,
+      "bounds": {
+        "min": [
+          -2.75,
+          0.0,
+          -2.75
+        ],
+        "max": [
+          2.75,
+          8.72,
+          2.75
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.94"
+      ],
+      "source": "KIT_gr_palm"
+    },
+    "gr_planter": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/gr_planter.png",
+      "file": {
+        "v1": "street/gr_planter/v1.glb",
+        "v2": "street/gr_planter/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 292,
+      "bounds": {
+        "min": [
+          -3.04,
+          0.0,
+          -0.8
+        ],
+        "max": [
+          3.04,
+          1.43,
+          0.8
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.94"
+      ],
+      "source": "KIT_gr_planter"
+    },
+    "gr_shrub": {
+      "category": "street",
+      "fits": [
+        "tower",
+        "office",
+        "residential",
+        "urban_village",
+        "civic",
+        "landmark",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/gr_shrub.png",
+      "file": {
+        "v1": "street/gr_shrub/v1.glb",
+        "v2": "street/gr_shrub/v2.glb"
+      },
+      "variants": 2,
+      "triangles": 140,
+      "bounds": {
+        "min": [
+          -3.133,
+          0.0,
+          -0.645
+        ],
+        "max": [
+          3.133,
+          1.378,
+          0.645
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.94"
+      ],
+      "source": "KIT_gr_shrub"
+    },
+    "lm_chunsun": {
+      "category": "landmark",
+      "fits": [
+        "landmark"
+      ],
+      "budget": 20000,
+      "file": {
+        "v1": "landmark/chunsun/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 15213,
+      "bounds": {
+        "min": [
+          -61.454,
+          -55.7016,
+          0.0
+        ],
+        "max": [
+          61.454,
+          55.7016,
+          392.5
+        ]
+      },
+      "materials": [
+        "tripo_mat_01a25429-fbd9-702e-ac4c-719958e40bf9"
+      ],
+      "source": "tripo:landmark-chunsun"
+    },
+    "qilou": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 15000,
+      "file": {
+        "v1": "ground/qilou/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 11202,
+      "bounds": {
+        "min": [
+          -2.9774,
+          -6.0403,
+          0.0
+        ],
+        "max": [
+          2.9774,
+          6.0403,
+          9.0
+        ]
+      },
+      "materials": [
+        "tripo_mat_01a25429-ff74-715f-aabe-eed86a540e74"
+      ],
+      "source": "tripo:street-arcade"
+    },
+    "zsml_stack_tall": {
+      "category": "ground",
+      "fits": [],
+      "budget": 400,
+      "preview": "catalog/zsml_stack_tall.png",
+      "file": {
+        "v1": "interior/zsml_stack_tall/v1.glb"
+      },
+      "variants": 1,
+      "triangles": 336,
+      "bounds": {
+        "min": [
+          -1.62,
+          0.0,
+          -0.17
+        ],
+        "max": [
+          1.62,
+          2.95,
+          0.17
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_zsml_stack_tall"
+    },
+    "zsml_book_row": {
+      "category": "ground",
+      "fits": [],
+      "budget": 12,
+      "preview": "catalog/zsml_book_row.png",
+      "file": {
+        "v1": "interior/zsml_book_row/v1.glb",
+        "v2": "interior/zsml_book_row/v2.glb",
+        "v3": "interior/zsml_book_row/v3.glb",
+        "v4": "interior/zsml_book_row/v4.glb",
+        "v5": "interior/zsml_book_row/v5.glb",
+        "v6": "interior/zsml_book_row/v6.glb"
+      },
+      "variants": 6,
+      "triangles": 12,
+      "bounds": {
+        "min": [
+          -0.189,
+          0.0,
+          -0.1
+        ],
+        "max": [
+          0.189,
+          0.26,
+          0.1
+        ]
+      },
+      "materials": [
+        "CityKit_ZsmlBookSpines"
+      ],
+      "source": "KIT_zsml_book_row"
+    },
+    "zsml_floor_wood": {
+      "category": "ground",
+      "fits": [],
+      "budget": 60,
+      "preview": "catalog/zsml_floor_wood.png",
+      "variants": 1,
+      "triangles": 52,
+      "bounds": {
+        "min": [
+          -0.9,
+          0.0,
+          -0.6
+        ],
+        "max": [
+          0.9,
+          0.022,
+          0.6
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.35"
+      ],
+      "source": "KIT_zsml_floor_wood",
+      "file": {
+        "v1": "interior/zsml_floor_wood/v1.glb"
+      }
+    },
+    "zsml_ceiling_spot": {
+      "category": "ground",
+      "fits": [],
+      "budget": 80,
+      "preview": "catalog/zsml_ceiling_spot.png",
+      "variants": 1,
+      "triangles": 34,
+      "bounds": {
+        "min": [
+          -1.25,
+          -0.004,
+          -1.25
+        ],
+        "max": [
+          1.25,
+          0.06,
+          1.25
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_zsml_ceiling_spot",
+      "file": {
+        "v1": "interior/zsml_ceiling_spot/v1.glb"
+      }
+    },
+    "zsml_atrium_col": {
+      "category": "ground",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/zsml_atrium_col.png",
+      "variants": 1,
+      "triangles": 220,
+      "bounds": {
+        "min": [
+          -0.404,
+          0.0,
+          -0.404
+        ],
+        "max": [
+          0.404,
+          6.0,
+          0.404
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.45"
+      ],
+      "source": "KIT_zsml_atrium_col",
+      "file": {
+        "v1": "interior/zsml_atrium_col/v1.glb"
+      }
+    },
+    "zsml_stair_big": {
+      "category": "ground",
+      "fits": [],
+      "budget": 500,
+      "preview": "catalog/zsml_stair_big.png",
+      "variants": 1,
+      "triangles": 160,
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          -2.0
+        ],
+        "max": [
+          6.0,
+          3.1,
+          2.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.60"
+      ],
+      "source": "KIT_zsml_stair_big",
+      "file": {
+        "v1": "interior/zsml_stair_big/v1.glb"
+      }
+    },
+    "zsml_railing_glass": {
+      "category": "ground",
+      "fits": [],
+      "budget": 120,
+      "preview": "catalog/zsml_railing_glass.png",
+      "variants": 1,
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -0.83,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          0.83,
+          1.105,
+          0.05
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.25"
+      ],
+      "source": "KIT_zsml_railing_glass",
+      "file": {
+        "v1": "interior/zsml_railing_glass/v1.glb"
+      }
+    },
+    "zsml_curtain_wall": {
+      "category": "ground",
+      "fits": [],
+      "budget": 200,
+      "preview": "catalog/zsml_curtain_wall.png",
+      "variants": 1,
+      "triangles": 108,
+      "bounds": {
+        "min": [
+          -1.53,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          1.53,
+          3.6,
+          0.05
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.20"
+      ],
+      "source": "KIT_zsml_curtain_wall",
+      "file": {
+        "v1": "interior/zsml_curtain_wall/v1.glb"
+      }
+    },
+    "zsml_locker": {
+      "category": "ground",
+      "fits": [],
+      "budget": 200,
+      "preview": "catalog/zsml_locker.png",
+      "variants": 1,
+      "triangles": 180,
+      "bounds": {
+        "min": [
+          -0.96,
+          0.0,
+          -0.225
+        ],
+        "max": [
+          0.96,
+          1.38,
+          0.244
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.50"
+      ],
+      "source": "KIT_zsml_locker",
+      "file": {
+        "v1": "interior/zsml_locker/v1.glb"
+      }
+    },
+    "zsml_sign_stand": {
+      "category": "ground",
+      "fits": [],
+      "budget": 40,
+      "preview": "catalog/zsml_sign_stand.png",
+      "variants": 1,
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -0.26,
+          0.0,
+          -0.02
+        ],
+        "max": [
+          0.26,
+          1.48,
+          0.026
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.60"
+      ],
+      "source": "KIT_zsml_sign_stand",
+      "file": {
+        "v1": "interior/zsml_sign_stand/v1.glb"
+      }
+    },
+    "zsml_facade_louver": {
+      "category": "facade",
+      "fits": [],
+      "budget": 300,
+      "preview": "catalog/zsml_facade_louver.png",
+      "variants": 1,
+      "triangles": 72,
+      "bounds": {
+        "min": [
+          -1.5,
+          0.0,
+          -0.07
+        ],
+        "max": [
+          1.5,
+          1.2,
+          0.26
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.55"
+      ],
+      "source": "KIT_zsml_facade_louver",
+      "file": {
+        "v1": "facade/zsml_facade_louver/v1.glb"
+      }
+    },
+    "zsml_podium_stone": {
+      "category": "structure",
+      "fits": [],
+      "budget": 400,
+      "preview": "catalog/zsml_podium_stone.png",
+      "variants": 1,
+      "triangles": 264,
+      "bounds": {
+        "min": [
+          -3.06,
+          0.0,
+          -1.26
+        ],
+        "max": [
+          3.06,
+          7.54,
+          1.26
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.75"
+      ],
+      "source": "KIT_zsml_podium_stone",
+      "file": {
+        "v1": "structure/zsml_podium_stone/v1.glb"
+      }
+    },
+    "zsml_corner_curve": {
+      "category": "structure",
+      "fits": [],
+      "budget": 250,
+      "preview": "catalog/zsml_corner_curve.png",
+      "variants": 1,
+      "triangles": 228,
+      "bounds": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          4.02,
+          6.0,
+          4.02
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.55"
+      ],
+      "source": "KIT_zsml_corner_curve",
+      "file": {
+        "v1": "structure/zsml_corner_curve/v1.glb"
+      }
+    },
+    "zsml_roof_garden": {
+      "category": "roof",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/zsml_roof_garden.png",
+      "variants": 1,
+      "triangles": 336,
+      "bounds": {
+        "min": [
+          -3.0,
+          0.0,
+          -3.0
+        ],
+        "max": [
+          3.0,
+          1.05,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_zsml_roof_garden",
+      "file": {
+        "v1": "roof/zsml_roof_garden/v1.glb"
+      }
+    },
+    "zsml_entrance": {
+      "category": "ground",
+      "fits": [],
+      "budget": 200,
+      "preview": "catalog/zsml_entrance.png",
+      "variants": 1,
+      "triangles": 144,
+      "bounds": {
+        "min": [
+          -2.4,
+          0.0,
+          -0.3
+        ],
+        "max": [
+          2.4,
+          4.7,
+          1.7
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.50"
+      ],
+      "source": "KIT_zsml_entrance",
+      "file": {
+        "v1": "ground/zsml_entrance/v1.glb"
+      }
+    },
+    "zsml_plaza_paving": {
+      "category": "ground",
+      "fits": [],
+      "budget": 300,
+      "preview": "catalog/zsml_plaza_paving.png",
+      "variants": 1,
+      "triangles": 88,
+      "bounds": {
+        "min": [
+          -3.0,
+          0.0,
+          -3.0
+        ],
+        "max": [
+          3.0,
+          1.35,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.95"
+      ],
+      "source": "KIT_zsml_plaza_paving",
+      "file": {
+        "v1": "ground/zsml_plaza_paving/v1.glb"
+      }
+    },
+    "zsml_sign_corten": {
+      "category": "street",
+      "fits": [],
+      "budget": 100,
+      "preview": "catalog/zsml_sign_corten.png",
+      "variants": 1,
+      "triangles": 62,
+      "bounds": {
+        "min": [
+          -0.87,
+          0.0,
+          -0.25
+        ],
+        "max": [
+          0.87,
+          1.48,
+          0.25
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.60"
+      ],
+      "source": "KIT_zsml_sign_corten",
+      "file": {
+        "v1": "street/zsml_sign_corten/v1.glb"
+      }
+    },
+    "zsml_stack_child": {
+      "category": "ground",
+      "fits": [],
+      "budget": 350,
+      "preview": "catalog/zsml_stack_child.png",
+      "variants": 1,
+      "triangles": 244,
+      "bounds": {
+        "min": [
+          -0.91,
+          0.0,
+          1.247
+        ],
+        "max": [
+          0.91,
+          2.3,
+          1.82
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.60"
+      ],
+      "source": "KIT_zsml_stack_child",
+      "file": {
+        "v1": "interior/zsml_stack_child/v1.glb"
+      }
+    },
+    "zsml_book_child": {
+      "category": "ground",
+      "fits": [],
+      "budget": 12,
+      "preview": "catalog/zsml_book_child.png",
+      "variants": 1,
+      "triangles": 12,
+      "bounds": {
+        "min": [
+          -0.23,
+          0.0,
+          -0.125
+        ],
+        "max": [
+          0.23,
+          0.34,
+          0.125
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.55"
+      ],
+      "source": "KIT_zsml_book_child",
+      "file": {
+        "v1": "interior/zsml_book_child/v1.glb"
+      }
+    },
+    "zsml_floor_child": {
+      "category": "ground",
+      "fits": [],
+      "budget": 60,
+      "preview": "catalog/zsml_floor_child.png",
+      "variants": 1,
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -0.9,
+          0.0,
+          -0.9
+        ],
+        "max": [
+          0.9,
+          0.041,
+          0.9
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.85"
+      ],
+      "source": "KIT_zsml_floor_child",
+      "file": {
+        "v1": "interior/zsml_floor_child/v1.glb"
+      }
+    },
+    "zsml_chair_round": {
+      "category": "ground",
+      "fits": [],
+      "budget": 2000,
+      "preview": "catalog/zsml_chair_round.png",
+      "file": {
+        "v1": "interior/zsml_chair_round/v1.glb",
+        "v2": "interior/zsml_chair_round/v2.glb",
+        "v3": "interior/zsml_chair_round/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 2000,
+      "bounds": {
+        "min": [
+          -0.3301,
+          0.0,
+          -0.3428
+        ],
+        "max": [
+          0.3301,
+          0.9,
+          0.3428
+        ]
+      },
+      "materials": [
+        "tripo_mat_01a257aa-b871-75a4-a6c8-a72440c86b01"
+      ],
+      "source": "tripo_h35",
+      "note": "中式圈椅（H3.5 v3.5-20261108，原始 5,000,000 面 → remesh 2000；参考图 parts/h35-chair-round.png）",
+      "lod": {
+        "v1": 2000,
+        "v2": 798,
+        "v3": 500
+      }
+    },
+    "zsml_table_drum": {
+      "category": "ground",
+      "fits": [],
+      "budget": 12000,
+      "preview": "catalog/zsml_table_drum.png",
+      "file": {
+        "v1": "interior/zsml_table_drum/v1.glb",
+        "v2": "interior/zsml_table_drum/v2.glb",
+        "v3": "interior/zsml_table_drum/v3.glb"
+      },
+      "variants": 3,
+      "triangles": 12000,
+      "bounds": {
+        "min": [
+          -0.2922,
+          0.0,
+          -0.2664
+        ],
+        "max": [
+          0.2922,
+          0.6,
+          0.2664
+        ]
+      },
+      "materials": [
+        "tripo_mat_01a257af-53f9-7534-9971-c02d2608f1da"
+      ],
+      "source": "tripo_h35",
+      "note": "鼓形圆几（H3.5 v3.5-20261108，原始 4,934,504 面 → remesh 12000；2000 面时桌面崩坏，12000 面恢复；参考图 parts/h35-table-drum.png）",
+      "lod": {
+        "v1": 12000,
+        "v2": 6000,
+        "v3": 4000
+      }
+    },
+    "gzb_gazebo_hex": {
+      "category": "street",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/gzb_gazebo_hex.png",
+      "variants": 1,
+      "triangles": 336,
+      "bounds": {
+        "min": [
+          -2.75,
+          0.0,
+          -2.382
+        ],
+        "max": [
+          2.75,
+          4.5,
+          2.382
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.80"
+      ],
+      "source": "KIT_gzb_gazebo_hex",
+      "file": {
+        "v1": "street/gzb_gazebo_hex/v1.glb"
+      }
+    },
+    "gzb_gazebo_square": {
+      "category": "street",
+      "fits": [],
+      "budget": 500,
+      "preview": "catalog/gzb_gazebo_square.png",
+      "variants": 1,
+      "triangles": 236,
+      "bounds": {
+        "min": [
+          -2.1,
+          0.0,
+          -2.1
+        ],
+        "max": [
+          2.1,
+          4.5,
+          2.1
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.80"
+      ],
+      "source": "KIT_gzb_gazebo_square",
+      "file": {
+        "v1": "street/gzb_gazebo_square/v1.glb"
+      }
+    },
+    "gzb_pavilion_long": {
+      "category": "street",
+      "fits": [],
+      "budget": 800,
+      "preview": "catalog/gzb_pavilion_long.png",
+      "variants": 1,
+      "triangles": 666,
+      "bounds": {
+        "min": [
+          -4.5,
+          0.0,
+          -1.85
+        ],
+        "max": [
+          4.5,
+          3.66,
+          1.85
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.80"
+      ],
+      "source": "KIT_gzb_pavilion_long",
+      "file": {
+        "v1": "street/gzb_pavilion_long/v1.glb"
+      }
+    },
+    "gzb_picnic_shelter": {
+      "category": "street",
+      "fits": [],
+      "budget": 400,
+      "preview": "catalog/gzb_picnic_shelter.png",
+      "variants": 1,
+      "triangles": 228,
+      "bounds": {
+        "min": [
+          -2.5,
+          0.0,
+          -2.0
+        ],
+        "max": [
+          2.5,
+          2.85,
+          2.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.70"
+      ],
+      "source": "KIT_gzb_picnic_shelter",
+      "file": {
+        "v1": "street/gzb_picnic_shelter/v1.glb"
+      }
+    },
+    "tol_public_a": {
+      "category": "street",
+      "fits": [],
+      "budget": 500,
+      "preview": "catalog/tol_public_a.png",
+      "variants": 1,
+      "triangles": 162,
+      "bounds": {
+        "min": [
+          -3.0,
+          0.0,
+          -1.4
+        ],
+        "max": [
+          4.0,
+          3.0,
+          1.9
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.85"
+      ],
+      "source": "KIT_tol_public_a",
+      "file": {
+        "v1": "street/tol_public_a/v1.glb"
+      }
+    },
+    "tol_public_b": {
+      "category": "street",
+      "fits": [],
+      "budget": 600,
+      "preview": "catalog/tol_public_b.png",
+      "variants": 1,
+      "triangles": 306,
+      "bounds": {
+        "min": [
+          -3.2,
+          0.0,
+          -1.5
+        ],
+        "max": [
+          4.0,
+          3.02,
+          3.5
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.85"
+      ],
+      "source": "KIT_tol_public_b",
+      "file": {
+        "v1": "street/tol_public_b/v1.glb"
+      }
+    },
+    "tol_entrance_sign": {
+      "category": "street",
+      "fits": [],
+      "budget": 60,
+      "preview": "catalog/tol_entrance_sign.png",
+      "variants": 1,
+      "triangles": 60,
+      "bounds": {
+        "min": [
+          -0.26,
+          0.0,
+          -0.12
+        ],
+        "max": [
+          0.26,
+          1.55,
+          0.12
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.50"
+      ],
+      "source": "KIT_tol_entrance_sign",
+      "file": {
+        "v1": "street/tol_entrance_sign/v1.glb"
+      }
+    },
+    "tol_vent_stack": {
+      "category": "street",
+      "fits": [],
+      "budget": 40,
+      "preview": "catalog/tol_vent_stack.png",
+      "variants": 1,
+      "triangles": 30,
+      "bounds": {
+        "min": [
+          -0.26,
+          0.0,
+          -0.26
+        ],
+        "max": [
+          0.26,
+          0.89,
+          0.26
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.85"
+      ],
+      "source": "KIT_tol_vent_stack",
+      "file": {
+        "v1": "street/tol_vent_stack/v1.glb"
+      }
+    },
+    "sch_gate": {
+      "category": "street",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 400,
+      "preview": "catalog/sch_gate.png",
+      "variants": 1,
+      "triangles": 216,
+      "bounds": {
+        "min": [
+          -4.2,
+          0.0,
+          -1.3
+        ],
+        "max": [
+          7.0,
+          3.6,
+          1.3
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.70"
+      ],
+      "source": "KIT_sch_gate",
+      "file": {
+        "v1": "street/sch_gate/v1.glb"
+      }
+    },
+    "sch_classroom_wing": {
+      "category": "facade",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 900,
+      "preview": "catalog/sch_classroom_wing.png",
+      "variants": 1,
+      "triangles": 672,
+      "bounds": {
+        "min": [
+          -8.2,
+          0.0,
+          -7.3
+        ],
+        "max": [
+          10.06,
+          11.6,
+          2.4
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.85"
+      ],
+      "source": "KIT_sch_classroom_wing",
+      "file": {
+        "v1": "facade/sch_classroom_wing/v1.glb"
+      }
+    },
+    "sch_playground_floor": {
+      "category": "ground",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 120,
+      "preview": "catalog/sch_playground_floor.png",
+      "variants": 1,
+      "triangles": 76,
+      "bounds": {
+        "min": [
+          -15.5,
+          0.0,
+          -9.5
+        ],
+        "max": [
+          15.5,
+          0.09,
+          9.5
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.90"
+      ],
+      "source": "KIT_sch_playground_floor",
+      "file": {
+        "v1": "ground/sch_playground_floor/v1.glb"
+      }
+    },
+    "sch_flagpole_stand": {
+      "category": "ground",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 150,
+      "preview": "catalog/sch_flagpole_stand.png",
+      "variants": 1,
+      "triangles": 102,
+      "bounds": {
+        "min": [
+          -1.3,
+          0.0,
+          -1.3
+        ],
+        "max": [
+          1.3,
+          9.62,
+          2.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.50"
+      ],
+      "source": "KIT_sch_flagpole_stand",
+      "file": {
+        "v1": "ground/sch_flagpole_stand/v1.glb"
+      }
+    },
+    "pol_facade_block": {
+      "category": "facade",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 700,
+      "preview": "catalog/pol_facade_block.png",
+      "variants": 1,
+      "triangles": 620,
+      "bounds": {
+        "min": [
+          -7.1,
+          0.0,
+          -8.1
+        ],
+        "max": [
+          7.1,
+          11.8,
+          1.8
+        ]
+      },
+      "materials": [
+        "CityKit_PolPlaster",
+        "CityKit_PolGlass"
+      ],
+      "source": "KIT_pol_facade_block",
+      "file": {
+        "v1": "facade/pol_facade_block/v1.glb"
+      }
+    },
+    "pol_light_bar": {
+      "category": "street",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 60,
+      "preview": "catalog/pol_light_bar.png",
+      "variants": 1,
+      "triangles": 48,
+      "bounds": {
+        "min": [
+          -1.0,
+          0.0,
+          -0.2
+        ],
+        "max": [
+          1.0,
+          0.38,
+          0.2
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.50"
+      ],
+      "source": "KIT_pol_light_bar",
+      "file": {
+        "v1": "street/pol_light_bar/v1.glb"
+      }
+    },
+    "pol_sign": {
+      "category": "street",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 80,
+      "preview": "catalog/pol_sign.png",
+      "variants": 1,
+      "triangles": 68,
+      "bounds": {
+        "min": [
+          -0.65,
+          0.0,
+          -0.07
+        ],
+        "max": [
+          0.65,
+          2.35,
+          0.08
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.50"
+      ],
+      "source": "KIT_pol_sign",
+      "file": {
+        "v1": "street/pol_sign/v1.glb"
+      }
+    },
+    "crt_portico": {
+      "category": "ground",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 800,
+      "preview": "catalog/crt_portico.png",
+      "variants": 1,
+      "triangles": 452,
+      "bounds": {
+        "min": [
+          -6.2,
+          0.0,
+          -0.05
+        ],
+        "max": [
+          6.2,
+          7.8,
+          6.5
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.75"
+      ],
+      "source": "KIT_crt_portico",
+      "file": {
+        "v1": "ground/crt_portico/v1.glb"
+      }
+    },
+    "crt_facade_block": {
+      "category": "facade",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 700,
+      "preview": "catalog/crt_facade_block.png",
+      "variants": 1,
+      "triangles": 632,
+      "bounds": {
+        "min": [
+          -7.6,
+          0.0,
+          -8.1
+        ],
+        "max": [
+          7.6,
+          12.0,
+          1.9
+        ]
+      },
+      "materials": [
+        "CityKit_CourtAshlar",
+        "CityKit_CourtGlass"
+      ],
+      "source": "KIT_crt_facade_block",
+      "file": {
+        "v1": "facade/crt_facade_block/v1.glb"
+      }
+    },
+    "fir_bay": {
+      "category": "ground",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 500,
+      "preview": "catalog/fir_bay.png",
+      "variants": 1,
+      "triangles": 412,
+      "bounds": {
+        "min": [
+          -8.3,
+          0.0,
+          -5.4
+        ],
+        "max": [
+          8.3,
+          6.3,
+          3.0
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.80"
+      ],
+      "source": "KIT_fir_bay",
+      "file": {
+        "v1": "ground/fir_bay/v1.glb"
+      }
+    },
+    "fir_facade_block": {
+      "category": "facade",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 700,
+      "preview": "catalog/fir_facade_block.png",
+      "variants": 1,
+      "triangles": 504,
+      "bounds": {
+        "min": [
+          -7.1,
+          0.0,
+          -8.1
+        ],
+        "max": [
+          7.1,
+          9.1,
+          1.8
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.85"
+      ],
+      "source": "KIT_fir_facade_block",
+      "file": {
+        "v1": "facade/fir_facade_block/v1.glb"
+      }
+    },
+    "fir_tower": {
+      "category": "structure",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/fir_tower.png",
+      "variants": 1,
+      "triangles": 456,
+      "bounds": {
+        "min": [
+          -3.25,
+          0.0,
+          -6.25
+        ],
+        "max": [
+          3.25,
+          16.7,
+          1.4
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.80"
+      ],
+      "source": "KIT_fir_tower",
+      "file": {
+        "v1": "structure/fir_tower/v1.glb"
+      }
+    },
+    "fir_sign": {
+      "category": "street",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 80,
+      "preview": "catalog/fir_sign.png",
+      "variants": 1,
+      "triangles": 60,
+      "bounds": {
+        "min": [
+          -0.7,
+          0.0,
+          -0.07
+        ],
+        "max": [
+          0.7,
+          2.4,
+          0.07
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.60"
+      ],
+      "source": "KIT_fir_sign",
+      "file": {
+        "v1": "street/fir_sign/v1.glb"
+      }
+    },
+    "hos_entrance": {
+      "category": "ground",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 600,
+      "preview": "catalog/hos_entrance.png",
+      "variants": 1,
+      "triangles": 396,
+      "bounds": {
+        "min": [
+          -5.3,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          5.3,
+          3.94,
+          6.2
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.80"
+      ],
+      "source": "KIT_hos_entrance",
+      "file": {
+        "v1": "ground/hos_entrance/v1.glb"
+      }
+    },
+    "hos_facade_block": {
+      "category": "facade",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 900,
+      "preview": "catalog/hos_facade_block.png",
+      "variants": 1,
+      "triangles": 708,
+      "bounds": {
+        "min": [
+          -7.525,
+          0.0,
+          -8.225
+        ],
+        "max": [
+          7.525,
+          18.5,
+          1.8
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.85"
+      ],
+      "source": "KIT_hos_facade_block",
+      "file": {
+        "v1": "facade/hos_facade_block/v1.glb"
+      }
+    },
+    "hos_cross_sign": {
+      "category": "street",
+      "fits": [
+        "civic",
+        "generic"
+      ],
+      "budget": 80,
+      "preview": "catalog/hos_cross_sign.png",
+      "variants": 1,
+      "triangles": 60,
+      "bounds": {
+        "min": [
+          -0.65,
+          0.0,
+          -0.07
+        ],
+        "max": [
+          0.65,
+          2.3,
+          0.08
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.60"
+      ],
+      "source": "KIT_hos_cross_sign",
+      "file": {
+        "v1": "street/hos_cross_sign/v1.glb"
+      }
+    },
+    "shl_weather_a": {
+      "category": "street",
+      "fits": [],
+      "budget": 320,
+      "preview": "catalog/shl_weather_a.png",
+      "variants": 1,
+      "triangles": 258,
+      "bounds": {
+        "min": [
+          -2.15,
+          0.0,
+          -1.45
+        ],
+        "max": [
+          2.15,
+          3.06,
+          1.45
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.75"
+      ],
+      "source": "KIT_shl_weather_a",
+      "file": {
+        "v1": "street/shl_weather_a/v1.glb"
+      }
+    },
+    "shl_weather_b": {
+      "category": "street",
+      "fits": [],
+      "budget": 240,
+      "preview": "catalog/shl_weather_b.png",
+      "variants": 1,
+      "triangles": 156,
+      "bounds": {
+        "min": [
+          -1.75,
+          0.0,
+          -0.95
+        ],
+        "max": [
+          1.75,
+          2.85,
+          1.3
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.60"
+      ],
+      "source": "KIT_shl_weather_b",
+      "file": {
+        "v1": "street/shl_weather_b/v1.glb"
+      }
+    },
+    "shl_sun_a": {
+      "category": "street",
+      "fits": [],
+      "budget": 220,
+      "preview": "catalog/shl_sun_a.png",
+      "variants": 1,
+      "triangles": 188,
+      "bounds": {
+        "min": [
+          -2.25,
+          0.0,
+          -2.25
+        ],
+        "max": [
+          2.25,
+          3.38,
+          2.25
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.65"
+      ],
+      "source": "KIT_shl_sun_a",
+      "file": {
+        "v1": "street/shl_sun_a/v1.glb"
+      }
+    },
+    "shl_sun_b": {
+      "category": "street",
+      "fits": [],
+      "budget": 280,
+      "preview": "catalog/shl_sun_b.png",
+      "variants": 1,
+      "triangles": 264,
+      "bounds": {
+        "min": [
+          -1.86,
+          0.0,
+          -1.15
+        ],
+        "max": [
+          1.86,
+          2.64,
+          1.15
+        ]
+      },
+      "materials": [
+        "CityKit_MatteVertex_0.80"
+      ],
+      "source": "KIT_shl_sun_b",
+      "file": {
+        "v1": "street/shl_sun_b/v1.glb"
+      }
+    },
+    "zsml_facade_louver_panel": {
+      "category": "facade",
+      "fits": [],
+      "budget": 2,
+      "preview": "catalog/zsml_facade_louver_panel.png",
+      "variants": 1,
+      "triangles": 2,
+      "bounds": {
+        "min": [
+          -1.5,
+          0.0,
+          0.0
+        ],
+        "max": [
+          1.5,
+          1.2,
+          0.02
+        ]
+      },
+      "materials": [
+        "CityKit_ZsmlLouverBand"
+      ],
+      "source": "KIT_zsml_facade_louver_panel",
+      "file": {
+        "v1": "facade/zsml_facade_louver_panel/v1.glb"
+      }
+    },
+    "gd_qilou_front": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 12000,
+      "variants": 1,
+      "triangles": 4039,
+      "bounds": {
+        "min": [
+          -0.3855,
+          0.0,
+          -0.4568
+        ],
+        "max": [
+          0.3855,
+          0.9995,
+          0.4568
+        ]
+      },
+      "materials": [
+        "tripo_mat_01a287a3-131b-709e-ace0-8e54e65a7f85"
+      ],
+      "source": "tripo-studio:Nexus-v2.0-20260801",
+      "file": {
+        "v1": "ground/gd_qilou_front/v1.glb"
+      }
+    },
+    "gd_teahouse_front": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "office",
+        "generic"
+      ],
+      "budget": 12000,
+      "variants": 1,
+      "triangles": 3342,
+      "bounds": {
+        "min": [
+          -0.2937,
+          0.0,
+          -0.4949
+        ],
+        "max": [
+          0.2937,
+          0.9995,
+          0.4944
+        ]
+      },
+      "materials": [
+        "tripo_mat_01a287a5-702f-788e-a5cc-6921762ffec1"
+      ],
+      "source": "tripo-studio:Nexus-v2.0-20260801",
+      "file": {
+        "v1": "ground/gd_teahouse_front/v1.glb"
+      }
+    },
+    "gd_night_stall": {
+      "category": "street",
+      "fits": [
+        "urban_village",
+        "residential",
+        "generic"
+      ],
+      "budget": 12000,
+      "variants": 1,
+      "triangles": 3891,
+      "bounds": {
+        "min": [
+          -0.4119,
+          0.0,
+          -0.4998
+        ],
+        "max": [
+          0.4119,
+          0.854,
+          0.4998
+        ]
+      },
+      "materials": [
+        "tripo_mat_01a287a7-c7fc-7f2d-b474-abf31afbd363"
+      ],
+      "source": "tripo-studio:Nexus-v2.0-20260801",
+      "file": {
+        "v1": "street/gd_night_stall/v1.glb"
+      }
+    },
+    "gd_banyan_tree": {
+      "category": "street",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 12000,
+      "variants": 3,
+      "triangles": 9420,
+      "lod": {
+        "v1": 9420,
+        "v2": 3799,
+        "v3": 1200
+      },
+      "bounds": {
+        "min": [
+          -0.3914,
+          0.0,
+          -0.4792
+        ],
+        "max": [
+          0.3914,
+          1.0,
+          0.4792
+        ]
+      },
+      "materials": [
+        "tripo_mat_01a287d8-8444-7a2f-b17a-0d45de2c8545"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "street/gd_banyan_tree/v1.glb",
+        "v2": "street/gd_banyan_tree/v2.glb",
+        "v3": "street/gd_banyan_tree/v3.glb"
+      }
+    },
+    "lq_bay_mid": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 6000,
+      "variants": 3,
+      "triangles": 4200,
+      "lod": {
+        "v1": 4200,
+        "v2": 2200,
+        "v3": 750
+      },
+      "bounds": {
+        "min": [
+          -0.1053,
+          0.0,
+          -0.4999
+        ],
+        "max": [
+          0.1053,
+          1.0,
+          0.4999
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288a1-3151-7196-8084-29cc755c7db6"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "ground/lq_bay_mid/v1.glb",
+        "v2": "ground/lq_bay_mid/v2.glb",
+        "v3": "ground/lq_bay_mid/v3.glb"
+      }
+    },
+    "lq_bay_corner": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 6000,
+      "variants": 3,
+      "triangles": 4398,
+      "lod": {
+        "v1": 4398,
+        "v2": 2200,
+        "v3": 750
+      },
+      "bounds": {
+        "min": [
+          -0.4048,
+          0.0,
+          -0.4078
+        ],
+        "max": [
+          0.4048,
+          1.0,
+          0.4078
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288a1-87b4-7929-82da-be4e7bd6b720"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "ground/lq_bay_corner/v1.glb",
+        "v2": "ground/lq_bay_corner/v2.glb",
+        "v3": "ground/lq_bay_corner/v3.glb"
+      }
+    },
+    "lq_pier_end": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 3500,
+      "variants": 3,
+      "triangles": 2112,
+      "lod": {
+        "v1": 2112,
+        "v2": 1250,
+        "v3": 460
+      },
+      "bounds": {
+        "min": [
+          -0.1269,
+          0.0,
+          -0.127
+        ],
+        "max": [
+          0.1269,
+          1.0,
+          0.127
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288a1-dbb7-7b65-80ad-6ad2de1ea4bf"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "ground/lq_pier_end/v1.glb",
+        "v2": "ground/lq_pier_end/v2.glb",
+        "v3": "ground/lq_pier_end/v3.glb"
+      }
+    },
+    "lq_arch_fascia": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 3500,
+      "variants": 3,
+      "triangles": 2784,
+      "lod": {
+        "v1": 2784,
+        "v2": 1250,
+        "v3": 460
+      },
+      "bounds": {
+        "min": [
+          -0.0865,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.0865,
+          0.4184,
+          0.5
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288a2-e3fb-7c2a-86b3-4345caee11c2"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "ground/lq_arch_fascia/v1.glb",
+        "v2": "ground/lq_arch_fascia/v2.glb",
+        "v3": "ground/lq_arch_fascia/v3.glb"
+      }
+    },
+    "lq_door_wood": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 3500,
+      "variants": 3,
+      "triangles": 2360,
+      "lod": {
+        "v1": 2360,
+        "v2": 1250,
+        "v3": 460
+      },
+      "bounds": {
+        "min": [
+          -0.0916,
+          0.0,
+          -0.3313
+        ],
+        "max": [
+          0.0916,
+          1.0,
+          0.3313
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288a5-3324-791b-b899-de74edd1cd21"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "ground/lq_door_wood/v1.glb",
+        "v2": "ground/lq_door_wood/v2.glb",
+        "v3": "ground/lq_door_wood/v3.glb"
+      }
+    },
+    "lq_awning_cloth": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 3500,
+      "variants": 3,
+      "triangles": 2668,
+      "lod": {
+        "v1": 2668,
+        "v2": 1250,
+        "v3": 460
+      },
+      "bounds": {
+        "min": [
+          -0.2414,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.2414,
+          0.6885,
+          0.5
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288a5-c1b5-7479-a28f-4998f15a882d"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "ground/lq_awning_cloth/v1.glb",
+        "v2": "ground/lq_awning_cloth/v2.glb",
+        "v3": "ground/lq_awning_cloth/v3.glb"
+      }
+    },
+    "lq_sign_plaque": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 2500,
+      "variants": 3,
+      "triangles": 1602,
+      "lod": {
+        "v1": 1602,
+        "v2": 900,
+        "v3": 360
+      },
+      "bounds": {
+        "min": [
+          -0.0318,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.0318,
+          0.5959,
+          0.5
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288a6-da62-74b6-8c26-961583e78d2c"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "ground/lq_sign_plaque/v1.glb",
+        "v2": "ground/lq_sign_plaque/v2.glb",
+        "v3": "ground/lq_sign_plaque/v3.glb"
+      }
+    },
+    "lq_lamp_retro": {
+      "category": "street",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 3500,
+      "variants": 3,
+      "triangles": 2910,
+      "lod": {
+        "v1": 2910,
+        "v2": 1250,
+        "v3": 460
+      },
+      "bounds": {
+        "min": [
+          -0.0684,
+          0.0,
+          -0.1386
+        ],
+        "max": [
+          0.0684,
+          1.0,
+          0.1386
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288a9-0d15-71a3-b00f-b20414df41f1"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "street/lq_lamp_retro/v1.glb",
+        "v2": "street/lq_lamp_retro/v2.glb",
+        "v3": "street/lq_lamp_retro/v3.glb"
+      }
+    },
+    "lq_ac_utility": {
+      "category": "facade",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 3500,
+      "variants": 3,
+      "triangles": 2782,
+      "lod": {
+        "v1": 2782,
+        "v2": 1250,
+        "v3": 459
+      },
+      "bounds": {
+        "min": [
+          -0.2817,
+          0.0,
+          -0.4291
+        ],
+        "max": [
+          0.2817,
+          1.0,
+          0.4291
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288a9-f872-7c64-a0a1-de10fd6a2b5e"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "facade/lq_ac_utility/v1.glb",
+        "v2": "facade/lq_ac_utility/v2.glb",
+        "v3": "facade/lq_ac_utility/v3.glb"
+      }
+    },
+    "lq_lantern_hang": {
+      "category": "street",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 2500,
+      "variants": 3,
+      "triangles": 2200,
+      "lod": {
+        "v1": 2200,
+        "v2": 899,
+        "v3": 359
+      },
+      "bounds": {
+        "min": [
+          -0.186,
+          0.0,
+          -0.2138
+        ],
+        "max": [
+          0.186,
+          1.0,
+          0.2138
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288aa-547d-7b47-898f-10cec7cdb4ec"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "street/lq_lantern_hang/v1.glb",
+        "v2": "street/lq_lantern_hang/v2.glb",
+        "v3": "street/lq_lantern_hang/v3.glb"
+      }
+    },
+    "lq_balcony_upper": {
+      "category": "facade",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 600,
+      "variants": 1,
+      "triangles": 516,
+      "bounds": {
+        "min": [
+          -0.17,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.17,
+          0.36,
+          0.5
+        ]
+      },
+      "materials": [
+        "lq_balcony_upper_pbr"
+      ],
+      "source": "procedural:build_lq_procedural.py",
+      "file": {
+        "v1": "facade/lq_balcony_upper/v1.glb"
+      }
+    },
+    "lq_window_manchu": {
+      "category": "facade",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 600,
+      "variants": 1,
+      "triangles": 312,
+      "bounds": {
+        "min": [
+          -0.07,
+          0.0,
+          -0.36
+        ],
+        "max": [
+          0.07,
+          1.0,
+          0.36
+        ]
+      },
+      "materials": [
+        "lq_window_manchu_pbr"
+      ],
+      "source": "procedural:build_lq_procedural.py",
+      "file": {
+        "v1": "facade/lq_window_manchu/v1.glb"
+      }
+    },
+    "lq_shutter_fold": {
+      "category": "ground",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 600,
+      "variants": 1,
+      "triangles": 384,
+      "bounds": {
+        "min": [
+          -0.08,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.08,
+          0.82,
+          0.5
+        ]
+      },
+      "materials": [
+        "lq_shutter_fold_pbr"
+      ],
+      "source": "procedural:build_lq_procedural.py",
+      "file": {
+        "v1": "ground/lq_shutter_fold/v1.glb"
+      }
+    },
+    "lq_curb_planter": {
+      "category": "street",
+      "fits": [
+        "urban_village",
+        "residential",
+        "civic",
+        "generic"
+      ],
+      "budget": 600,
+      "variants": 1,
+      "triangles": 364,
+      "bounds": {
+        "min": [
+          -0.3094,
+          0.0,
+          -0.5
+        ],
+        "max": [
+          0.3094,
+          0.5944,
+          0.5
+        ]
+      },
+      "materials": [
+        "lq_curb_planter_pbr"
+      ],
+      "source": "procedural:build_lq_procedural.py",
+      "file": {
+        "v1": "street/lq_curb_planter/v1.glb"
+      }
+    },
+    "rm_au_acoustic_panel": {
+      "category": "ground",
+      "fits": [],
+      "budget": 550,
+      "variants": 1,
+      "triangles": 408,
+      "bounds": {
+        "min": [
+          -1.7,
+          0,
+          -0.07
+        ],
+        "max": [
+          1.7,
+          3.8,
+          0.07
+        ]
+      },
+      "materials": [
+        "rm_au_acoustic_panel_pbr"
+      ],
+      "source": "procedural:build_rm_procedural.py",
+      "file": {
+        "v1": "interior/rm_au_acoustic_panel/v1.glb"
+      }
+    },
+    "rm_au_carpet_aisle": {
+      "category": "ground",
+      "fits": [],
+      "budget": 250,
+      "variants": 1,
+      "triangles": 120,
+      "bounds": {
+        "min": [
+          -1.3,
+          0,
+          -1.6
+        ],
+        "max": [
+          1.3,
+          0.025,
+          1.6
+        ]
+      },
+      "materials": [
+        "rm_au_carpet_aisle_pbr"
+      ],
+      "source": "procedural:build_rm_procedural.py",
+      "file": {
+        "v1": "interior/rm_au_carpet_aisle/v1.glb"
+      }
+    },
+    "rm_au_chandelier": {
+      "category": "ground",
+      "fits": [],
+      "budget": 3500,
+      "variants": 3,
+      "triangles": 3048,
+      "lod": {
+        "v1": 3048,
+        "v2": 1350,
+        "v3": 499
+      },
+      "bounds": {
+        "min": [
+          -1.0989,
+          0,
+          -1.1
+        ],
+        "max": [
+          1.0989,
+          2.1185,
+          1.1
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288f3-7030-7e06-ae61-91a6e6c9ecd6"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_au_chandelier/v1.glb",
+        "v2": "interior/rm_au_chandelier/v2.glb",
+        "v3": "interior/rm_au_chandelier/v3.glb"
+      }
+    },
+    "rm_au_podium": {
+      "category": "ground",
+      "fits": [],
+      "budget": 2100,
+      "variants": 3,
+      "triangles": 1698,
+      "lod": {
+        "v1": 1698,
+        "v2": 1150,
+        "v3": 420
+      },
+      "bounds": {
+        "min": [
+          -0.314,
+          0,
+          -0.2285
+        ],
+        "max": [
+          0.314,
+          1.22,
+          0.2285
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288ed-5553-73c5-8e76-2b4cff9139d0"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_au_podium/v1.glb",
+        "v2": "interior/rm_au_podium/v2.glb",
+        "v3": "interior/rm_au_podium/v3.glb"
+      }
+    },
+    "rm_au_presidium_table": {
+      "category": "ground",
+      "fits": [],
+      "budget": 2300,
+      "variants": 3,
+      "triangles": 1874,
+      "lod": {
+        "v1": 1874,
+        "v2": 1150,
+        "v3": 420
+      },
+      "bounds": {
+        "min": [
+          -1.325,
+          0,
+          -0.4572
+        ],
+        "max": [
+          1.325,
+          0.9685,
+          0.4572
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288ee-970d-7f0b-97f5-eecbb4a2b213"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_au_presidium_table/v1.glb",
+        "v2": "interior/rm_au_presidium_table/v2.glb",
+        "v3": "interior/rm_au_presidium_table/v3.glb"
+      }
+    },
+    "rm_au_seat_row": {
+      "category": "ground",
+      "fits": [],
+      "budget": 3800,
+      "variants": 3,
+      "triangles": 3352,
+      "lod": {
+        "v1": 3352,
+        "v2": 1550,
+        "v3": 560
+      },
+      "bounds": {
+        "min": [
+          -0.95,
+          0,
+          -0.3033
+        ],
+        "max": [
+          0.95,
+          0.9837,
+          0.3033
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288f3-09fa-72e2-b6fe-e5405c94edd2"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_au_seat_row/v1.glb",
+        "v2": "interior/rm_au_seat_row/v2.glb",
+        "v3": "interior/rm_au_seat_row/v3.glb"
+      }
+    },
+    "rm_au_stage_riser": {
+      "category": "ground",
+      "fits": [],
+      "budget": 400,
+      "variants": 1,
+      "triangles": 252,
+      "bounds": {
+        "min": [
+          -1.8,
+          0,
+          -2.3
+        ],
+        "max": [
+          1.8,
+          0.45,
+          2.3
+        ]
+      },
+      "materials": [
+        "rm_au_stage_riser_pbr"
+      ],
+      "source": "procedural:build_rm_procedural.py",
+      "file": {
+        "v1": "interior/rm_au_stage_riser/v1.glb"
+      }
+    },
+    "rm_of_ceiling_baffle": {
+      "category": "ground",
+      "fits": [],
+      "budget": 500,
+      "variants": 1,
+      "triangles": 372,
+      "bounds": {
+        "min": [
+          -1.8,
+          0,
+          -1.8
+        ],
+        "max": [
+          1.8,
+          0.28,
+          1.8
+        ]
+      },
+      "materials": [
+        "rm_of_ceiling_baffle_pbr"
+      ],
+      "source": "procedural:build_rm_procedural.py",
+      "file": {
+        "v1": "interior/rm_of_ceiling_baffle/v1.glb"
+      }
+    },
+    "rm_of_floor_terrazzo": {
+      "category": "ground",
+      "fits": [],
+      "budget": 250,
+      "variants": 1,
+      "triangles": 144,
+      "bounds": {
+        "min": [
+          -1.6,
+          0,
+          -1.6
+        ],
+        "max": [
+          1.6,
+          0.04,
+          1.6
+        ]
+      },
+      "materials": [
+        "rm_of_floor_terrazzo_pbr"
+      ],
+      "source": "procedural:build_rm_procedural.py",
+      "file": {
+        "v1": "interior/rm_of_floor_terrazzo/v1.glb"
+      }
+    },
+    "rm_of_glass_partition": {
+      "category": "ground",
+      "fits": [],
+      "budget": 400,
+      "variants": 1,
+      "triangles": 276,
+      "bounds": {
+        "min": [
+          -1.7,
+          0,
+          -0.07
+        ],
+        "max": [
+          1.7,
+          3.2,
+          0.07
+        ]
+      },
+      "materials": [
+        "rm_of_glass_partition_pbr"
+      ],
+      "source": "procedural:build_rm_procedural.py",
+      "file": {
+        "v1": "interior/rm_of_glass_partition/v1.glb"
+      }
+    },
+    "rm_of_potted_ficus": {
+      "category": "ground",
+      "fits": [],
+      "budget": 3600,
+      "variants": 3,
+      "triangles": 3132,
+      "lod": {
+        "v1": 3132,
+        "v2": 1300,
+        "v3": 479
+      },
+      "bounds": {
+        "min": [
+          -0.5413,
+          0,
+          -0.606
+        ],
+        "max": [
+          0.5413,
+          2.15,
+          0.606
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288eb-c41b-7b17-9f6b-f39022792242"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_of_potted_ficus/v1.glb",
+        "v2": "interior/rm_of_potted_ficus/v2.glb",
+        "v3": "interior/rm_of_potted_ficus/v3.glb"
+      }
+    },
+    "rm_of_reception": {
+      "category": "ground",
+      "fits": [],
+      "budget": 2400,
+      "variants": 3,
+      "triangles": 1964,
+      "lod": {
+        "v1": 1964,
+        "v2": 1300,
+        "v3": 480
+      },
+      "bounds": {
+        "min": [
+          -1.3024,
+          0,
+          -0.4995
+        ],
+        "max": [
+          1.3024,
+          1.12,
+          0.4995
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288e9-010d-71a6-b924-cb54d5dfac0d"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_of_reception/v1.glb",
+        "v2": "interior/rm_of_reception/v2.glb",
+        "v3": "interior/rm_of_reception/v3.glb"
+      }
+    },
+    "rm_of_sofa_lounge": {
+      "category": "ground",
+      "fits": [],
+      "budget": 3400,
+      "variants": 3,
+      "triangles": 2912,
+      "lod": {
+        "v1": 2912,
+        "v2": 1449,
+        "v3": 520
+      },
+      "bounds": {
+        "min": [
+          -1.275,
+          0,
+          -1.1431
+        ],
+        "max": [
+          1.275,
+          0.9464,
+          1.1431
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288e9-7435-7c08-a185-a0b654c15247"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_of_sofa_lounge/v1.glb",
+        "v2": "interior/rm_of_sofa_lounge/v2.glb",
+        "v3": "interior/rm_of_sofa_lounge/v3.glb"
+      }
+    },
+    "rm_of_workstation": {
+      "category": "ground",
+      "fits": [],
+      "budget": 3600,
+      "variants": 3,
+      "triangles": 3114,
+      "lod": {
+        "v1": 3114,
+        "v2": 1450,
+        "v3": 520
+      },
+      "bounds": {
+        "min": [
+          -0.875,
+          0,
+          -0.6261
+        ],
+        "max": [
+          0.875,
+          1.3418,
+          0.6261
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288e9-fcee-77c0-bc7b-a61e13ee5090"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_of_workstation/v1.glb",
+        "v2": "interior/rm_of_workstation/v2.glb",
+        "v3": "interior/rm_of_workstation/v3.glb"
+      }
+    },
+    "rm_th_chair_rosewood": {
+      "category": "ground",
+      "fits": [],
+      "budget": 2900,
+      "variants": 3,
+      "triangles": 2486,
+      "lod": {
+        "v1": 2486,
+        "v2": 1150,
+        "v3": 420
+      },
+      "bounds": {
+        "min": [
+          -0.2554,
+          0,
+          -0.2831
+        ],
+        "max": [
+          0.2554,
+          0.94,
+          0.2831
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288f4-2138-70ab-99bf-13dcf2e8dc79"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_th_chair_rosewood/v1.glb",
+        "v2": "interior/rm_th_chair_rosewood/v2.glb",
+        "v3": "interior/rm_th_chair_rosewood/v3.glb"
+      }
+    },
+    "rm_th_dimsum_cart": {
+      "category": "ground",
+      "fits": [],
+      "budget": 3300,
+      "variants": 3,
+      "triangles": 2864,
+      "lod": {
+        "v1": 2864,
+        "v2": 1300,
+        "v3": 480
+      },
+      "bounds": {
+        "min": [
+          -0.4903,
+          0,
+          -0.2537
+        ],
+        "max": [
+          0.4903,
+          0.96,
+          0.2537
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288f6-bd9c-7cce-aed9-44c5c9747cc7"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_th_dimsum_cart/v1.glb",
+        "v2": "interior/rm_th_dimsum_cart/v2.glb",
+        "v3": "interior/rm_th_dimsum_cart/v3.glb"
+      }
+    },
+    "rm_th_floor_tile": {
+      "category": "ground",
+      "fits": [],
+      "budget": 300,
+      "variants": 1,
+      "triangles": 168,
+      "bounds": {
+        "min": [
+          -1.6,
+          0,
+          -1.6
+        ],
+        "max": [
+          1.6,
+          0.04,
+          1.6
+        ]
+      },
+      "materials": [
+        "rm_th_floor_tile_pbr"
+      ],
+      "source": "procedural:build_rm_procedural.py",
+      "file": {
+        "v1": "interior/rm_th_floor_tile/v1.glb"
+      }
+    },
+    "rm_th_lantern_pendant": {
+      "category": "ground",
+      "fits": [],
+      "budget": 2600,
+      "variants": 3,
+      "triangles": 2190,
+      "lod": {
+        "v1": 2190,
+        "v2": 900,
+        "v3": 360
+      },
+      "bounds": {
+        "min": [
+          -0.2281,
+          0,
+          -0.1943
+        ],
+        "max": [
+          0.2281,
+          0.85,
+          0.1943
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288f8-6cfc-771f-a8b8-396cc9323f43"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_th_lantern_pendant/v1.glb",
+        "v2": "interior/rm_th_lantern_pendant/v2.glb",
+        "v3": "interior/rm_th_lantern_pendant/v3.glb"
+      }
+    },
+    "rm_th_round_table": {
+      "category": "ground",
+      "fits": [],
+      "budget": 3200,
+      "variants": 3,
+      "triangles": 2784,
+      "lod": {
+        "v1": 2784,
+        "v2": 1149,
+        "v3": 420
+      },
+      "bounds": {
+        "min": [
+          -0.8,
+          0,
+          -0.7912
+        ],
+        "max": [
+          0.8,
+          0.8072,
+          0.7912
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288f3-c020-710a-ae44-770515de2fdf"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_th_round_table/v1.glb",
+        "v2": "interior/rm_th_round_table/v2.glb",
+        "v3": "interior/rm_th_round_table/v3.glb"
+      }
+    },
+    "rm_th_screen_carved": {
+      "category": "ground",
+      "fits": [],
+      "budget": 3600,
+      "variants": 3,
+      "triangles": 3196,
+      "lod": {
+        "v1": 3196,
+        "v2": 1299,
+        "v3": 479
+      },
+      "bounds": {
+        "min": [
+          -0.8709,
+          0,
+          -0.2011
+        ],
+        "max": [
+          0.8709,
+          2.05,
+          0.2011
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288f7-0480-7c2a-a7bc-b218eb2e5c38"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_th_screen_carved/v1.glb",
+        "v2": "interior/rm_th_screen_carved/v2.glb",
+        "v3": "interior/rm_th_screen_carved/v3.glb"
+      }
+    },
+    "rm_th_tea_counter": {
+      "category": "ground",
+      "fits": [],
+      "budget": 3000,
+      "variants": 3,
+      "triangles": 2572,
+      "lod": {
+        "v1": 2572,
+        "v2": 1300,
+        "v3": 479
+      },
+      "bounds": {
+        "min": [
+          -1.1,
+          0,
+          -0.4755
+        ],
+        "max": [
+          1.1,
+          2.0452,
+          0.4755
+        ]
+      },
+      "materials": [
+        "tripo_material_01a288f7-5d9b-740c-bf0e-3472083030a2"
+      ],
+      "source": "tripo-studio:v3.5-20261108",
+      "file": {
+        "v1": "interior/rm_th_tea_counter/v1.glb",
+        "v2": "interior/rm_th_tea_counter/v2.glb",
+        "v3": "interior/rm_th_tea_counter/v3.glb"
+      }
+    },
+    "rm_th_wall_wainscot": {
+      "category": "ground",
+      "fits": [],
+      "budget": 400,
+      "variants": 1,
+      "triangles": 276,
+      "bounds": {
+        "min": [
+          -1.7,
+          0,
+          -0.07
+        ],
+        "max": [
+          1.7,
+          2.8,
+          0.07
+        ]
+      },
+      "materials": [
+        "rm_th_wall_wainscot_pbr"
+      ],
+      "source": "procedural:build_rm_procedural.py",
+      "file": {
+        "v1": "interior/rm_th_wall_wainscot/v1.glb"
+      }
+    }
+  }
+}

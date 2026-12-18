@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "note": "网络深圳 · 玩家可选模型清单（只保留两个：Claude 娘 / DeepSeek 娘 3D）。url 指向 world/assets/characters/ 下的文件：文件放进来自动变可点，无需改代码或 registry。",
+  "fallback": "whalegirl",
+  "models": [
+    {
+      "key": "claude",
+      "name": "Claude 娘",
+      "tag": "待上传",
+      "note": "把导出的 claude.glb 放进 world/assets/characters/ 即可选用",
+      "url": "assets/characters/claude.glb"
+    },
+    {
+      "key": "deepseek",
+      "name": "DeepSeek 娘 · 3D",
+      "tag": "待上传",
+      "note": "把导出的 deepseek.glb 放进 world/assets/characters/ 即可选用",
+      "url": "assets/characters/deepseek.glb"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "generatedBy": "build_vehicles.py",
+  "models": {
+    "ebike": {
+      "file": "ebike.glb",
+      "triangles": 672,
+      "bounds": {
+        "min": [
+          -0.24,
+          -1.02,
+          -0.0
+        ],
+        "max": [
+          0.24,
+          1.02,
+          1.01
+        ]
+      }
+    },
+    "taxi": {
+      "file": "taxi.glb",
+      "triangles": 1836,
+      "bounds": {
+        "min": [
+          -1.02,
+          -2.34,
+          -0.0
+        ],
+        "max": [
+          1.02,
+          2.35,
+          1.7
+        ]
+      }
+    },
+    "van": {
+      "file": "van.glb",
+      "triangles": 1488,
+      "bounds": {
+        "min": [
+          -0.95,
+          -2.24,
+          -0.0
+        ],
+        "max": [
+          0.95,
+          2.45,
+          1.86
+        ]
+      }
+    }
+  },
+  "parkedGeneratedBy": "build_vehicles2.py",
+  "parkedModels": {
+    "bus": {
+      "file": "parked-bus.glb",
+      "triangles": 280,
+      "bounds": {
+        "min": [
+          -1.31,
+          -6.1,
+          0.0
+        ],
+        "max": [
+          1.31,
+          6.1,
+          2.884
+        ]
+      }
+    },
+    "sedan2": {
+      "file": "parked-sedan2.glb",
+      "triangles": 268,
+      "bounds": {
+        "min": [
+          -1.04,
+          -2.43,
+          0.0
+        ],
+        "max": [
+          1.04,
+          2.43,
+          1.836
+        ]
+      }
+    }
+  },
+  "tripoModels": {
+    "note": "Tripo \u751f\u6210\u7684\u9ad8\u6a21\u8f66\u8f86\uff1b\u5c1a\u672a\u63a5\u5165\u53ef\u9a7e\u9a76/\u8def\u8fb9\u505c\u8f66\u5c42\uff08\u9700\u8981\u6539 world/src\uff0cLead \u5199\u57df\uff09",
+    "sedan-tripo": {
+      "file": "sedan-tripo.glb",
+      "triangles": 9836,
+      "bounds": {
+        "min": [
+          -2.35,
+          -1.1032,
+          0.0
+        ],
+        "max": [
+          2.35,
+          1.1032,
+          1.5544
+        ]
+      },
+      "yaw": "GLB \u5185\u5df2\u7ed5 Y \u65cb\u8f6c 90\u00b0\uff1a\u957f\u5ea6\u843d\u5728 Z \u8f74\uff0c\u4e0e sedan.glb \u540c\u5411",
+      "source": "tripo:vehicle-sedan"
+    }
+  }
+}

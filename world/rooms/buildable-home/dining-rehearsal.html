@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>住宅餐区 · 动作联调</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, "Microsoft YaHei", sans-serif; background: #201d1a; color: #f8efe5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100dvh; }
+    main { display: grid; grid-template-rows: auto minmax(340px, 1fr) auto; min-height: 100dvh; }
+    header, footer { padding: 14px clamp(16px, 3vw, 44px); background: #29231e; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    h1 { margin: 0; font: 600 20px/1.4 system-ui, sans-serif; }
+    #stage { position: relative; min-height: 340px; overflow: hidden; }
+    canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+    #resident-speech { position: absolute; z-index: 1; transform: translate(-50%, -100%); pointer-events: none;
+      max-width: min(260px, 65%); padding: 7px 12px; border-radius: 10px; overflow-wrap: anywhere;
+      background: #29231e; color: #f8efe5; border: 1px solid #746557; }
+    .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    footer { display: grid; gap: 10px; }
+    button, select { min-height: 42px; padding: 6px 14px; border: 1px solid #746557; border-radius: 6px; background: #3a3129; color: inherit; font: inherit; }
+    button { cursor: pointer; }
+    button:disabled { cursor: default; opacity: .48; }
+    button:hover:not(:disabled), button[aria-pressed="true"] { background: #68492f; border-color: #c89669; }
+    :focus-visible { outline: 2px solid #ffc590; outline-offset: 2px; }
+    output { color: #e5c6a8; font-size: 14px; min-height: 1.4em; }
+    #room-state { color: #d7c3af; font-size: 13px; }
+    #room-state[data-tone="warn"] { color: #ffc590; }
+    #room-state[data-tone="error"] { color: #ff9c8a; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>住宅餐区 · 动作联调</h1>
+      <div class="row" role="group" aria-label="查看机位">
+        <button type="button" data-camera="room" aria-pressed="true">全景</button>
+        <button type="button" data-camera="side" aria-pressed="false">侧面</button>
+        <button type="button" data-camera="back" aria-pressed="false">斜后方</button>
+        <button type="button" data-camera="contact" aria-pressed="false">手部近景</button>
+      </div>
+    </header>
+    <section id="stage" aria-label="住宅餐区三维场景">
+      <div id="resident-speech" role="status" hidden></div>
+    </section>
+    <footer>
+      <div class="row" aria-label="双人联调">
+        <button type="button" id="guest" aria-pressed="false" disabled>加入第二位住客</button>
+        <label id="actor-label" hidden>当前控制 <select id="actor"><option value="resident">DeepSeek 娘</option><option value="guest">第二位住客</option></select></label>
+      </div>
+      <div id="actors" class="row" aria-label="住客控制"></div>
+      <output id="status" role="status">正在载入餐区与住客…</output>
+      <output id="room-state" role="status">本地模式</output>
+    </footer>
+  </main>
+  <!-- LOCAL_ASSETS -->
+  <!-- RESIDENT_ASSETS -->
+  <!-- SHOWROOM_SCRIPT -->
+</body>
+</html>
