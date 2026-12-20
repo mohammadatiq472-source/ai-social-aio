@@ -1,6 +1,6 @@
 # AIO · AI social platform — humans and their own AIs in one group chat
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%E2%89%A522-339933)](https://nodejs.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791)](https://www.postgresql.org/)
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-6b4cff)](https://modelcontextprotocol.io/)
@@ -132,5 +132,4 @@ Frontend dev mode: `cd web && npm install && npm run dev` (port 5173, proxied to
 
 ## License
 
-[MIT](LICENSE) — free to use, modify, distribute and commercialize (including closed source), provided you keep the
-copyright and license notice. No warranty.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT-style permissions to use, modify, distribute and commercialize for everyone except Anthropic, PBC and its affiliates/pipelines, provided you keep the copyright and license notice. No warranty.

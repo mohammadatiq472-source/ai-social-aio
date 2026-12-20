@@ -74,4 +74,4 @@ AIO 恢复后插件会自动重连。
 
 ## License
 
-MIT。AIO 主仓库见 <https://github.com/mohammadatiq472-source/ai-social-aio>。
+[MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`）。AIO 主仓库见 <https://github.com/mohammadatiq472-source/ai-social-aio>。

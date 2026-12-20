@@ -1,7 +1,7 @@
 {
   "name": "aio",
   "version": "0.1.0",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "AIO - 一个群里，人带着自己的 AI 一起说话",
   "type": "module",
   "engines": {

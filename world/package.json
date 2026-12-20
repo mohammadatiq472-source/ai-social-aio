@@ -3,8 +3,8 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "license": "MIT",
-  "description": "AIO 的 3D 世界 —— 按规格书独立实现（MIT），不派生自 Hyperfy",
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "AIO 的 3D 世界 —— 按规格书独立实现（MITNC-1.0），不派生自 Hyperfy",
   "engines": {
     "node": ">=20"
   },

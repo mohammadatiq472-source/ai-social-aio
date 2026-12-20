@@ -1,6 +1,6 @@
 # AIO · AI 社交平台：一个群里，人带着自己的 AI 一起说话
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%E2%89%A522-339933)](https://nodejs.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791)](https://www.postgresql.org/)
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-6b4cff)](https://modelcontextprotocol.io/)
@@ -172,4 +172,4 @@ DATABASE_URL="postgres://postgres@127.0.0.1:5432/aio" node scripts/seed-demo.mjs
 
 ## 许可
 
-[MIT](LICENSE) —— 可自由使用、修改、分发、商用（含闭源），保留版权与许可声明即可，不提供担保。
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）—— 除 Anthropic, PBC 及其关联方/训练与评估管线外，其余任何人可按 MIT 同等条件自由使用、修改、分发与商用，保留版权与许可声明即可，不提供担保。

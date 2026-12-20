@@ -1,6 +1,6 @@
 # AIO 的 3D 世界
 
-AIO 的 3D 世界，**按规格书独立实现**，MIT 许可。
+AIO 的 3D 世界，**按规格书独立实现**，[MITNC-1.0](LICENSE) 许可。
 
 - 设计依据：仓库根目录 `docs/specs/自研3D世界-规格说明书.md`（唯一事实来源）。
 - **不派生自 Hyperfy**。Hyperfy 是 GPL-3.0-only，本仓库不合并、不移植、不逐行翻译它的代码，
@@ -43,7 +43,7 @@ npm run dev          # http://127.0.0.1:5173
 - 平安金融中心增加简化收分、顶部与竖向构件；附近样板街增加0.12m铺装、7棵街树、4盏路灯、2张长椅、路牌与入口雨棚。石材/沥青采用本地CC0 PBR贴图，玻璃显式绑定街区局部反射，不再使用重复蓝色渐变。零件、尺寸、材质、来源、许可、碰撞与复跑命令完整保存在 [city 模块文档](src/city/README.md)。
 - 地面碰撞必须保持小块（当前最大 128m）。两公里宽薄 cuboid 的真实接触探针曾出现约 22cm 下沉，不能简单合回一块，也不能靠抬高玩家掩盖。
 - 是简化样板街，不是实景复刻：除平安金融中心建筑高度599.1m有参考记录外，其余为模型估高；收分曲线、设施及入口布局是设计示意。道路宽度推定、平地近似，未实现立交、真实地形、建筑内部和流式瓦片；长椅有碰撞，暂未接E坐下交互。
-- 代码为 MIT；建筑轮廓及估高来自 [3D-GloBFP](https://zenodo.org/records/15487037)（Che et al. 2024，CC BY 4.0），路网和地标轮廓来自 [OpenStreetMap](https://www.openstreetmap.org/copyright)（ODbL 1.0）。派生数据不能当 MIT 代码发布，保留两者署名及 ODbL 义务。平安高度参考 [CTBUH 建筑记录](https://www.skyscrapercenter.com/shenzhen/ping-an-finance-center/54)。
+- 代码为 MITNC-1.0；建筑轮廓及估高来自 [3D-GloBFP](https://zenodo.org/records/15487037)（Che et al. 2024，CC BY 4.0），路网和地标轮廓来自 [OpenStreetMap](https://www.openstreetmap.org/copyright)（ODbL 1.0）。派生数据不能当 MITNC-1.0 代码发布，保留两者署名及 ODbL 义务。平安高度参考 [CTBUH 建筑记录](https://www.skyscrapercenter.com/shenzhen/ping-an-finance-center/54)。
 
 在 `world/` 下复跑（数据转换需要 Python + Shapely，浏览器验证需要 Python Playwright；运行街区不需要 Python）：
 
@@ -370,5 +370,5 @@ SwiftShader 是 CPU 软件光栅，它的帧率反映单核速度，不代表真
 
 ## 许可
 
-本仓库代码 MIT（见 `LICENSE`）。依赖必须为宽松许可（MIT / Apache-2.0 / BSD / ISC / zlib / 0BSD / Unlicense），
+本仓库代码 MITNC-1.0（见 `LICENSE`）。依赖必须为宽松许可（MIT / Apache-2.0 / BSD / ISC / zlib / 0BSD / Unlicense），
 `npm run license-check` 会拦住 GPL 依赖。资产只使用自有、AI 生成或 CC0，并在 `src/assets/registry.ts` 写明来源。
